@@ -1,6 +1,224 @@
 {
   "saker": [
     {
+      "utgave": "2026-11-30",
+      "lagt_til": "2026-11-30T05:47:00Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": "2026-12-07",
+      "frist_tekst": "Budsjettvotering i Stortinget",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "NRK",
+          "url": "https://nrk.no/nyheter/kilder-til-nrk_-brenna-og-liland-skal-motes-1.18089667"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "id": "2026-11-30-statsbudsjett-ap-mdg-innstilling",
+      "tittel": "Statsbudsjettet: Ap jaktar fleirtal med MDG – finanskomiteen skal levere innstilling i dag",
+      "samandrag": "Etter at MDG ikkje signerte budsjettavtalen mellom Ap, SV, Sp og Raudt, har Ap og MDG halde kontakten gjennom helga. Tala i avtalen er låste, så Ap kan truleg berre tilby MDG verbale lovnader. Finanskomiteen skal etter planen avgi innstilling måndag 30. november, og rammene skal etter planen voterast over 7. desember.",
+      "kvifor": "Utfallet avgjer endelege rammer for verkemiddelapparatet, Merkur-ordninga og drivstoffavgiftene som rører ved næringslivet i Sogn.",
+      "kjelde": "Dagbladet",
+      "url": "https://www.dagbladet.no/nyheter/kilder-ap-jobber-intenst-for-flertall/85484147",
+      "publisert": "2026-11-29",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-11-30",
+      "lagt_til": "2026-11-30T05:47:00Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://laerdal.kommune.no/handlers/bv.ashx/iaf2d20b4-e9c1-4806-8ab7-60e3e774f59b/w1200/q1265/k6b1ca3691237/lo.png",
+      "bilete_kreditering": "Oleg Ovcharuk / Lærdal kommune",
+      "id": "2026-11-30-laerdal-flaumsikring-kvu",
+      "tittel": "Flaumsikringa av Lærdalsøyri får ny statleg utgreiing – reguleringsplanen blir sett på pause",
+      "samandrag": "NVE vil gjennomføre ei konseptvalutgreiing (KVU) for flaumsikringa på Lærdalsøyri, slik staten krev for store investeringsprosjekt. Prosjektet er ikkje avslutta, men det er ikkje avgjort kva løysing som blir vald. NVE har bede kommunen om å stoppe arbeidet med reguleringsplanen inntil vidare, og det kjem eit informasjonsmøte på nyåret.",
+      "kvifor": "Flaumsikringa avgjer kva som kan byggjast og utviklast på Lærdalsøyri, og ei lengre utgreiing kan forseinke nærings- og bustadplanar i sentrum.",
+      "kjelde": "Lærdal kommune",
+      "url": "https://laerdal.kommune.no/aktuelt/flaumsikringsprosjektet-held-fram-med-grundigare-statleg-utgreiing.6148.aspx",
+      "publisert": "2026-11-27",
+      "tema": [
+        "Natur, klima og fjord",
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Lærdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-11-30",
+      "lagt_til": "2026-11-30T05:47:00Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": "2026-12-14",
+      "frist_tekst": "Høyringsfrist budsjett Årdal",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Porten",
+          "url": "https://www.porten.no/nyheiter/n/4EqO6q/ber-om-innspel-no-har-dei-moglegheita"
+        },
+        {
+          "kjelde": "Porten",
+          "url": "https://www.porten.no/nyheiter/n/0vnPy0/fleire-investeringar-staar-for-tur-sjaa-lista-her"
+        },
+        {
+          "kjelde": "Porten",
+          "url": "https://www.porten.no/nyheiter/n/LoAyJQ/vil-unngaa-eit-drastisk-avgiftshopp"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/64c2b0f1-45a2-3dad-8d53-99521cfe00b0?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten",
+      "id": "2026-11-30-ardal-budsjett-2027-hoyring",
+      "tittel": "Årdal legg budsjett 2027 ut på høyring – innspel innan 14. desember",
+      "samandrag": "Årdal kommune ber om uttale til budsjett for 2027, økonomiplan 2027–2030 og prisar og gebyr. Innspel som kjem inn innan 9. desember går til formannskapet 10. desember; fristen er 14. desember, og kommunestyret handsamar saka 17. desember. Porten skriv at Ap oppmodar lag, fagforeiningar og innbyggjarar om å kome med innspel.",
+      "kvifor": "Næringslivet i Årdal kan no påverke prioriteringar, investeringar og kommunale gebyr for 2027.",
+      "kjelde": "Årdal kommune",
+      "url": "https://www.ardal.kommune.no/aktuelt/uttale-til-budsjettframlegg-2027.12521.aspx",
+      "publisert": "2026-11-27",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Høyring",
+      "prioritet": 2,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-11-30",
+      "lagt_til": "2026-11-30T05:47:00Z",
+      "betalingsmur": true,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/56eeff50-3f63-3ce3-85ff-38d3ed4011d9?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten",
+      "id": "2026-11-30-porten-faerre-turistar-satsing",
+      "tittel": "Færre turistar i år – Ingvar Laberg etterlyser ei større reiselivssatsing",
+      "samandrag": "Porten skriv at det har kome færre turistar i år, og at Ingvar Laberg etterlyser ei større satsing på reiseliv, gjerne heile året.",
+      "kvifor": "Heilårsturisme er sentralt for verdiskaping og arbeidsplassar i reiselivet i indre Sogn.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/8PmLg2/faerre-turistar-i-aar-no-etterlyser-ingvar-ei-stoerre-satsing",
+      "publisert": null,
+      "tema": [
+        "Reiseliv"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "grunnlag": "tittel"
+    },
+    {
+      "utgave": "2026-11-30",
+      "lagt_til": "2026-11-30T05:47:00Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "id": "2026-11-30-nav-ledigheit-november",
+      "tittel": "Ledigheita i Vestland fell til 1,6 prosent – Aurland blant dei tre høgaste",
+      "samandrag": "Nav Vestland melder 5 482 heilt ledige i november, 559 færre enn i fjor og 1,6 prosent av arbeidsstyrken. Aurland har 2,2 prosent og er blant dei tre kommunane med høgast ledigheit. Nav har 4 485 ledige stillingar registrerte, over 1 200 av dei i helse og omsorg.",
+      "kvifor": "Låg ledigheit og mange ledige stillingar stadfestar at rekruttering er ei hovudutfordring for bedriftene i Sogn.",
+      "kjelde": "Nav Vestland",
+      "url": "https://www.nav.no/no/lokalt/vestland/pressemeldinger/vestland-treng-fleire-unge-i-jobb",
+      "publisert": "2026-11-27",
+      "tema": [
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Vestland",
+        "Aurland"
+      ],
+      "type": "Statistikk",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-11-30",
+      "lagt_til": "2026-11-30T05:47:00Z",
+      "betalingsmur": true,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/d6f0ec8c-1a3c-3cc4-bfaa-d7491be04a0e?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Arkiv / Porten",
+      "id": "2026-11-30-hvl-sogndal-laerarutdanning",
+      "tittel": "Lærarutdanninga ved HVL i Sogndal er blant dei som slit mest",
+      "samandrag": "Porten skriv at mange lærarutdanningar slit, og at Sogndal er blant dei på botn.",
+      "kvifor": "Lærarutdanninga på campus Sogndal er viktig for rekruttering til skulane og for studentmiljøet i regionen.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/oMApzK/mange-laerarutdanningar-slit-sogndal-blant-dei-paa-botn",
+      "publisert": null,
+      "tema": [
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Sogndal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "tittel"
+    },
+    {
+      "utgave": "2026-11-30",
+      "lagt_til": "2026-11-30T05:47:00Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://www.hydro.com/globalassets/07-media/news/2026/11-november/jan-helge-maardalen-kari-ekelund-thoerud.png",
+      "bilete_kreditering": "Hydro",
+      "id": "2026-11-30-hydro-ny-leiar-aluminium-metal",
+      "tittel": "Hydro byter leiar for Aluminium Metal og Energi frå 7. desember",
+      "samandrag": "Kari Ekelund Thørud går frå å leie Energi til å bli konserndirektør for Aluminium Metal, medan Jan Helge Mårdalen tek over Energi. Endringane gjeld frå 7. desember. Anders Stenhagen, som har vore konstituert, går attende til rolla som leiar for primærproduksjonen.",
+      "kvifor": "Aluminium Metal har ansvar for metallverka, mellom anna Hydro Årdal, og ny leiing kan prege prioriteringane for verket.",
+      "kjelde": "Hydro",
+      "url": "https://www.hydro.com/en/global/media/news/2026/changes-in-hydros-executive-leadership-team/",
+      "publisert": "2026-11-27",
+      "tema": [
+        "Næringsliv og industri",
+        "Energi og kraft"
+      ],
+      "omrade": [
+        "Årdal",
+        "Nasjonalt"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
       "id": "2026-11-27-highsoft-vik-ny-sjef",
       "tittel": "Highsoft i Vik leitar etter ny toppsjef – vil doble omsetninga på nytt",
       "samandrag": "Programvareselskapet Highsoft i Vik er på jakt etter ein ny sjef, og målet er å doble omsetninga igjen, melder Porten.",
@@ -84,7 +302,12 @@
       "frist": null,
       "frist_tekst": "",
       "fra_tips": false,
-      "relaterte": [],
+      "relaterte": [
+        {
+          "kjelde": "Porten",
+          "url": "https://www.porten.no/nyheiter/n/xJPaGB/sjukefraavaeret-i-aardal-er-blant-dei-laagaste-i-nabokommunen-er-biletet-eit-anna"
+        }
+      ],
       "bilete": null,
       "bilete_kreditering": null
     },

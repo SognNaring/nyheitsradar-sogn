@@ -704,6 +704,35 @@
       ],
       "tal_nye": 3,
       "laga": "2026-11-27T05:46:58Z"
+    },
+    {
+      "dato": "2026-11-30",
+      "nr": 26,
+      "merknad": "Måndagsutgåva dekkjer helga.",
+      "viktigast": [
+        {
+          "sak": "2026-11-30-statsbudsjett-ap-mdg-innstilling",
+          "tekst": "Finanskomiteen skal levere budsjettinnstillinga i dag, men Ap manglar framleis fleirtal – votering 7. desember."
+        },
+        {
+          "sak": "2026-11-17-vik-budsjett-2027-hoyring",
+          "tekst": "Fristen for innspel til budsjettet i Vik går ut i morgon, 1. desember."
+        },
+        {
+          "sak": "2026-11-27-landstraum-flam-vangen-hoyring",
+          "tekst": "Høyringa om utviding av Vangen transformatorstasjon for landstraum i Flåm har frist 4. desember."
+        },
+        {
+          "sak": "2026-11-30-laerdal-flaumsikring-kvu",
+          "tekst": "Flaumsikringa av Lærdalsøyri får ei ny statleg utgreiing, og reguleringsplanen blir sett på pause."
+        },
+        {
+          "sak": "2026-11-30-ardal-budsjett-2027-hoyring",
+          "tekst": "Årdal og Luster ber òg om budsjettinnspel – fristane er 14. og 7. desember."
+        }
+      ],
+      "tal_nye": 7,
+      "laga": "2026-11-30T05:47:00Z"
     }
   ]
 }
