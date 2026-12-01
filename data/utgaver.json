@@ -733,6 +733,35 @@
       ],
       "tal_nye": 7,
       "laga": "2026-11-30T05:47:00Z"
+    },
+    {
+      "dato": "2026-12-01",
+      "nr": 27,
+      "merknad": "Ein roleg dag med få nye saker – fleire frister nærmar seg.",
+      "viktigast": [
+        {
+          "sak": "2026-12-01-statsbudsjett-innstilling-utan-fleirtal",
+          "tekst": "Statsbudsjettet manglar framleis fleirtal – Ap og MDG forhandlar fram mot debatten 7. desember."
+        },
+        {
+          "sak": "2026-11-27-landstraum-flam-vangen-hoyring",
+          "tekst": "Høyringsfristen for utvidinga av Vangen transformatorstasjon (landstraum i Flåm) er fredag 4. desember."
+        },
+        {
+          "sak": "2026-12-01-luster-budsjett-gjeld-utviklingsmidlar",
+          "tekst": "Luster set av ekstra utviklingsmidlar, men gjelda veks – innspel til budsjettet innan 7. desember."
+        },
+        {
+          "sak": "2026-12-01-sande-vil-ha-hovudkontor-til-sogn",
+          "tekst": "Erling Sande vil ha eit hovudkontor til Sogn – verdt å følgje."
+        },
+        {
+          "sak": "2026-11-26-norges-bank-regionalt-nettverk-desember",
+          "tekst": "Norges Bank publiserer Regionalt nettverk 10. desember og har rentemøte 17. desember."
+        }
+      ],
+      "tal_nye": 4,
+      "laga": "2026-12-01T05:45:59Z"
     }
   ]
 }

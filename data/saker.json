@@ -1,6 +1,130 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-01",
+      "lagt_til": "2026-12-01T05:45:59Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": "2026-12-07",
+      "frist_tekst": "Budsjettdebatt i Stortinget",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "NRK",
+          "url": "https://www.nrk.no/artikkel/budsjettkaoset-fortsetter-ap-mangler-flertall-1534340"
+        }
+      ],
+      "bilete": "https://premium.vgc.no/v2/images/cfbd8228-6744-3399-83c3-6f8f965319fb?fit=crop&format=auto&h=1365&w=2048&s=2d6bf8e505e525ce33fb0287cf116d5ace3cea3e",
+      "bilete_kreditering": "Ole Berg-Rusten / NTB",
+      "id": "2026-12-01-statsbudsjett-innstilling-utan-fleirtal",
+      "tittel": "Budsjettinnstillinga er levert utan fleirtal – MDG står framleis utanfor avtalen",
+      "samandrag": "Finanskomiteen fekk måndag budsjettinnstillinga frå Ap, SV, Raudt og Sp, men utan fleirtal på Stortinget sidan MDG ikkje stiller seg bak avtalen. No kan berre verbalforslag utan pengar leggjast til. Ap-forhandlar Tuva Moflag held fram samtalane med MDG, og Stortinget skal debattere budsjettet 7. desember.",
+      "kvifor": "Til fleirtalet er på plass er det uvisst korleis endelege rammer for verkemiddelapparatet og drivstoffavgiftene blir, noko som rører ved næringslivet i Sogn.",
+      "kjelde": "Aftenposten",
+      "url": "https://www.aftenposten.no/norge/politikk/i/yzR6E2/budsjettavtalen-avgitt-uten-flertall-moflag-gir-ikke-opp",
+      "publisert": "2026-11-30",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-01",
+      "lagt_til": "2026-12-01T05:45:59Z",
+      "betalingsmur": true,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/ede0227c-c271-3bce-b753-b489d2d5a58d?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten",
+      "id": "2026-12-01-sande-vil-ha-hovudkontor-til-sogn",
+      "tittel": "Erling Sande (Sp) vil ha eit hovudkontor til Sogn",
+      "samandrag": "Porten melder at stortingsrepresentant Erling Sande (Sp) vil ha hovudkontoret til Sogn. Saka er bak betalingsmur, og vi har berre lese overskrifta.",
+      "kvifor": "Statlege og private hovudkontor gir kompetansearbeidsplassar og gjer Sogn meir attraktivt for arbeidstakarar – verdt å følgje opp kva verksemd det gjeld.",
+      "kjelde": "Porten",
+      "url": "https://porten.no/nyheiter/n/JnJxwJ/vil-ha-hovudkontoret-til-sogn",
+      "publisert": null,
+      "tema": [
+        "Politikk og rammevilkår",
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "grunnlag": "tittel"
+    },
+    {
+      "utgave": "2026-12-01",
+      "lagt_til": "2026-12-01T05:45:59Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": "2026-12-07",
+      "frist_tekst": "Innspel til budsjett 2027 i Luster",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Luster kommune: Høyring – budsjett 2027",
+          "url": "https://www.luster.kommune.no/nyheiter/hoyring-budsjett-2027.13586.aspx"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "id": "2026-12-01-luster-budsjett-gjeld-utviklingsmidlar",
+      "tittel": "Luster-budsjettet: gjelda veks kraftig, men kommunen set av ekstra midlar til utvikling frå 2027",
+      "samandrag": "Kommunedirektøren i Luster ventar at 2027 blir om lag som 2026, men pensjonskostnader og konsesjonskraftinntekter er usikre. Nytt helse- og omsorgssenter i Gaupne til om lag 500 mill. kr gjer at netto gjeld per innbyggjar kan nå om lag 169 000 kr i 2030. Næringsutvikling er nemnd som prioritet, og det blir sett av ekstra ressursar til utviklingsarbeid frå 2027.",
+      "kvifor": "Ekstra utviklingsmidlar og næringsutvikling som prioritet kan opne for samarbeid med Sogn Næring, medan stram økonomi kan gi mindre rom for næringsretta tiltak seinare.",
+      "kjelde": "Luster kommune",
+      "url": "https://www.luster.kommune.no/nyheiter/budsjett-okonomi.13603.aspx",
+      "publisert": null,
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 2,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-01",
+      "lagt_til": "2026-12-01T05:45:59Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "id": "2026-12-01-vega-besoksbidrag",
+      "tittel": "Vega får innføre besøksbidrag – fleire reiselivskommunar har no fått ja",
+      "samandrag": "Nærings- og fiskeridepartementet har godkjent at Vega kommune kan innføre besøksbidrag på overnattingar. Departementet viser til verdsarvstatus og mange verneområde som grunn. Vega kjem etter mellom anna Tromsø, Vågan og Lyngen, som alt har fått godkjenning.",
+      "kvifor": "Ordninga kan vere aktuell for verdsarvområdet i Aurland og andre reiselivskommunar i Sogn som ønskjer inntekter til fellesgode.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/vega-kommune-far-innfore-besoksbidrag/id3195291/",
+      "publisert": "2026-11-30",
+      "tema": [
+        "Reiseliv",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 3,
+      "grunnlag": "ingress"
+    },
+    {
       "utgave": "2026-11-30",
       "lagt_til": "2026-11-30T05:47:00Z",
       "betalingsmur": false,
@@ -41,7 +165,12 @@
       "frist": null,
       "frist_tekst": "",
       "fra_tips": false,
-      "relaterte": [],
+      "relaterte": [
+        {
+          "kjelde": "Porten: Undra seg over vending frå NVE (berre overskrift)",
+          "url": "https://porten.no/nyheiter/n/Ebp44l/undra-seg-over-vending-fraa-nve-utruleg-at-dette-no-er-eit-problem"
+        }
+      ],
       "bilete": "https://laerdal.kommune.no/handlers/bv.ashx/iaf2d20b4-e9c1-4806-8ab7-60e3e774f59b/w1200/q1265/k6b1ca3691237/lo.png",
       "bilete_kreditering": "Oleg Ovcharuk / Lærdal kommune",
       "id": "2026-11-30-laerdal-flaumsikring-kvu",
