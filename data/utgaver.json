@@ -762,6 +762,35 @@
       ],
       "tal_nye": 4,
       "laga": "2026-12-01T05:45:59Z"
+    },
+    {
+      "dato": "2026-12-02",
+      "nr": 28,
+      "merknad": "Ein roleg dag – få nye saker, men fleire frister og budsjettdebatten nærmar seg.",
+      "viktigast": [
+        {
+          "sak": "2026-12-01-statsbudsjett-innstilling-utan-fleirtal",
+          "tekst": "Statsbudsjettet manglar framleis fleirtal – MDG trugar med kabinettspørsmål før debatten 7. desember."
+        },
+        {
+          "sak": "2026-11-27-landstraum-flam-vangen-hoyring",
+          "tekst": "Høyringsfristen for utvidinga av Vangen transformatorstasjon (landstraum i Flåm) er fredag 4. desember."
+        },
+        {
+          "sak": "2026-12-01-luster-budsjett-gjeld-utviklingsmidlar",
+          "tekst": "Siste frist for innspel til Luster-budsjettet er måndag 7. desember."
+        },
+        {
+          "sak": "2026-11-24-skjolden-cruisekai-planoppstart",
+          "tekst": "Innspel til planarbeidet for cruisekai i Skjolden innan 16. desember."
+        },
+        {
+          "sak": "2026-12-02-fv55-hoyheimsvik-nes-vegarbeid",
+          "tekst": "Vegarbeid på fv. 55 ved Høyheimsvik gir ventetid på opptil 20 minutt ut året."
+        }
+      ],
+      "tal_nye": 2,
+      "laga": "2026-12-02T05:46:42Z"
     }
   ]
 }
