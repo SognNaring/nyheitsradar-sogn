@@ -791,6 +791,35 @@
       ],
       "tal_nye": 2,
       "laga": "2026-12-02T05:46:42Z"
+    },
+    {
+      "dato": "2026-12-03",
+      "nr": 29,
+      "merknad": "Ein roleg nyheitsdag – budsjettstriden på Stortinget og fleire frister pregar utgåva.",
+      "viktigast": [
+        {
+          "sak": "2026-12-03-budsjettstrid-havvern-klima",
+          "tekst": "Budsjettstriden står om havvern og klima – utan semje før vedtaket måndag 7. desember kan regjeringa falle."
+        },
+        {
+          "sak": "2026-11-27-landstraum-flam-vangen-hoyring",
+          "tekst": "Høyringsfristen for utvidinga av Vangen transformatorstasjon (landstraum i Flåm) er i morgon, fredag 4. desember."
+        },
+        {
+          "sak": "2026-12-01-luster-budsjett-gjeld-utviklingsmidlar",
+          "tekst": "Siste frist for innspel til Luster-budsjettet er måndag 7. desember."
+        },
+        {
+          "sak": "2026-11-30-ardal-budsjett-2027-hoyring",
+          "tekst": "Årdal tek imot innspel til budsjettet for 2027 fram til 14. desember."
+        },
+        {
+          "sak": "2026-11-24-skjolden-cruisekai-planoppstart",
+          "tekst": "Innspel til planarbeidet for cruisekai i Skjolden innan 16. desember."
+        }
+      ],
+      "tal_nye": 4,
+      "laga": "2026-12-03T05:48:18Z"
     }
   ]
 }

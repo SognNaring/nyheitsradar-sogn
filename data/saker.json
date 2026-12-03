@@ -1,6 +1,125 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-03",
+      "lagt_til": "2026-12-03T05:48:18Z",
+      "nemner_sn": false,
+      "frist": "2026-12-07",
+      "frist_tekst": "Budsjettvedtak i Stortinget",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "NRK",
+          "url": "https://www.nrk.no/artikkel/dette-vet-vi-om-budsjettkrisen-mdg-grasrota-vil-sette-hardt-mot-hardt-1534611"
+        }
+      ],
+      "bilete": "https://akamai.vgc.no/v2/images/61c2f183-730b-3c2c-9c25-aea3245a4e01",
+      "bilete_kreditering": "Ronja Sagstuen Larsen / VG",
+      "id": "2026-12-03-budsjettstrid-havvern-klima",
+      "tittel": "Budsjettstriden: havvern og klimakutt er kjernen – regjeringa kan falle om det ikkje er semje innan måndag",
+      "samandrag": "Ifølgje VG er marint vern og klimakutt dei sentrale stridstemaa i budsjettforhandlingane. Dei raudgrøne har einast om å lage ein ny havvernplan innan sommaren 2029 og eit mellombels forbod mot ny petroleumsaktivitet ved iskanten og Bjørnøya, medan klima og avgifter framleis er uavklart. Budsjettet skal vedtakast måndag 7. desember, og utan budsjett stoppar mykje av dei statlege utbetalingane ved nyttår.",
+      "kvifor": "Utfallet avgjer verkemiddelapparatet, distriktsmidlar og drivstoffavgifter for næringslivet i Sogn frå 1. januar.",
+      "kjelde": "VG",
+      "url": "https://www.vg.no/nyheter/i/mMBMw1/klimakutt-og-vern-av-havomraader-sentralt-i-budsjettstriden",
+      "publisert": "2026-12-02",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Natur, klima og fjord"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "betalingsmur": false,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-03",
+      "lagt_til": "2026-12-03T05:48:18Z",
+      "nemner_sn": false,
+      "frist": "2027-02-01",
+      "frist_tekst": "Høyringsfrist skogvern Tero",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://www.statsforvalteren.no/contentassets/dda501f2f65c4851b16accb76bb11451/tero2.jpeg",
+      "bilete_kreditering": "Dokkadeltaet nasjonale våtmarkssenter AS / Statsforvaltaren i Vestland",
+      "id": "2026-12-03-tero-skogvern-aurland",
+      "tittel": "Frivillig skogvern: Tero ved Vassbygdevatnet i Aurland foreslått som naturreservat – frist 1. februar",
+      "samandrag": "Statsforvaltaren har sendt på høyring eit forslag om å verne om lag 3 744 dekar ved Tero, i lia mellom Vassbygdevatnet og høgfjellet mellom Vassbygdi og Aurlandsvangen. Grunneigarane har sjølve tilbode området gjennom ordninga for frivillig skogvern. Høyringsfristen er 1. februar 2027.",
+      "kvifor": "Verneforskrifta kan påverke arealbruk, hytte- og reiselivsutvikling i Aurlandsdalen, så grunneigarar og reiselivsaktørar bør sjå på forslaget.",
+      "kjelde": "Statsforvaltaren i Vestland",
+      "url": "https://www.statsforvalteren.no/nn/vestland/hoyringar/2027/02/frivillig-skogvern-for-tero-teraasen-naturreservat-i-aurland/",
+      "publisert": "2026-11-24",
+      "tema": [
+        "Natur, klima og fjord"
+      ],
+      "omrade": [
+        "Aurland"
+      ],
+      "type": "Høyring",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-03",
+      "lagt_til": "2026-12-03T05:48:18Z",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/1e67e459-f88c-30a5-8cc6-c71c41bfb981?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten",
+      "id": "2026-12-03-formuelista-indre-sogn",
+      "tittel": "Skattelistene for 2025: næringslivstoppar dominerer formuelista i Indre Sogn",
+      "samandrag": "Porten har gått gjennom skattelistene for 2025 og finn store formuar blant næringslivstoppane i Indre Sogn. Arne Slinde Ahlin toppar lista med ein likna formue på i underkant av 118 millionar kroner.",
+      "kvifor": "Oversikta syner kvar den private kapitalen i regionen ligg – nyttig når ein leitar etter lokale investorar til nye prosjekt.",
+      "kjelde": "Porten",
+      "url": "https://porten.no/nyheiter/n/z0g4Q1/desse-toppar-formuelista-i-indre-sogn",
+      "publisert": "2026-12-02",
+      "tema": [
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Statistikk",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-03",
+      "lagt_til": "2026-12-03T05:48:18Z",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "id": "2026-12-03-sognavis-arleg-kraftdebatt",
+      "tittel": "Berre overskrift: Sogn Avis-innlegg etterlyser ein årleg kraftdebatt",
+      "samandrag": "Sogn Avis har eit meiningsinnlegg under overskrifta «Vi treng ein årleg kraftdebatt». Berre overskrifta er lesen.",
+      "kvifor": "Kraftfordeling mellom industri, datasenter og nye etableringar er avgjerande for næringsutviklinga i Sogn.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/vi-treng-ein-arleg-kraftdebatt/o/5-115-1472849",
+      "publisert": null,
+      "tema": [
+        "Energi og kraft",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Debatt",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "tittel"
+    },
+    {
       "id": "2026-12-02-fv55-hoyheimsvik-nes-vegarbeid",
       "tittel": "Vegarbeid på fv. 55 mellom Høyheimsvik og Nes ut året – venting på opptil 20 minutt",
       "samandrag": "Fylkeskommunen er i gang med arbeid på fv. 55 ved Høyheimsvik i Luster, med betre sikt og kurvatur og ny stikkrenne ved fruktlageret. Arbeidet varer ut året, og trafikken kan bli stoppa i inntil 20 minutt om gongen. Samstundes held fylket og kommunen fram med detaljreguleringa av om lag 2,4 km veg mellom Høyheimsvik og Nes.",
