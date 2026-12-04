@@ -1,6 +1,150 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-04",
+      "lagt_til": "2026-12-04T05:46:34Z",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Porten (NPK)",
+          "url": "https://www.porten.no/nyheiter/n/7PKxJV/datasenterforlik-paa-stortinget"
+        },
+        {
+          "kjelde": "NRK (berre overskrift)",
+          "url": "https://www.nrk.no/artikkel/flertall-pa-stortinget-for-datasenter-forlik-1534823"
+        },
+        {
+          "kjelde": "Aftenposten",
+          "url": "https://www.aftenposten.no/norge/politikk/i/3B9xxM/datasenter-forlik-paa-stortinget"
+        },
+        {
+          "kjelde": "Europower",
+          "url": "https://www.europower.no/politikk/forlik-om-datasenter-pa-stortinget-ap-samarbeider-med-hoyresiden/2-1-2083828"
+        }
+      ],
+      "bilete": "https://image.tu.no/7191434.webp?imageId=7191434&width=960&height=548&format=jpg",
+      "bilete_kreditering": "Eirik Helland Urke / TU",
+      "betalingsmur": false,
+      "id": "2026-12-04-datasenterforlik-stortinget",
+      "tittel": "Breitt datasenterforlik på Stortinget: nasjonal plan, krav om ny kraft og overgangsregel for konsesjonskraft",
+      "samandrag": "Ap, Høgre, Frp, Sp og KrF (140 av 169 representantar) er samde om eit datasenterforlik. Regjeringa skal mellom anna lage ein nasjonal plan og eit konsesjonssystem, rydde i nettkøen, krevje at store nye forbrukarar ber meir av nettkostnadene og greie ut bruk av overskotsvarme. Prosjekt med endeleg investeringsavgjerd før 6. mai 2026 skal framleis reknast som alminneleg forsyning i konsesjonskraftordninga.",
+      "kvifor": "Overgangsregelen og dei nye krava avgjer kva datasenterplanane i Luster, Vik, Årdal og Lærdal er verdt for kommunane og næringslivet.",
+      "kjelde": "TU",
+      "url": "https://www.tu.no/industri/datasenter-forlik-pa-stortinget-dette-ble-de-enige-om/7191426",
+      "publisert": "2026-12-03",
+      "tema": [
+        "Energi og kraft",
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Nasjonalt",
+        "Sogn"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-04",
+      "lagt_til": "2026-12-04T05:46:34Z",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Porten (meining)",
+          "url": "https://www.porten.no/meiningar/o/yz30ea/om-datasenter-generelt-og-plan-for-haabakken-i-laerdal-spesielt"
+        },
+        {
+          "kjelde": "Lærdal kommune",
+          "url": "https://laerdal.kommune.no/aktuelt/hoyring-framlegg-til-reguleringsendring-for-mogleg-etablering-av-datasenter.6070.aspx"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/14d2f055-156d-3b0a-a8cd-8493bd295e48?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Karoline Guldbæk / Porten",
+      "betalingsmur": true,
+      "id": "2026-12-04-laerdal-nei-datasenter-habakken",
+      "tittel": "Lærdal-politikarar seier nei til datasenter på Håbakken etter delt utval",
+      "samandrag": "Porten melder at det blir sagt nei til å opne for datasenter på Håbakken 2 i Lærdal. Utvalet som handsama reguleringsendringa, var delt på midten. Saka er bak betalingsmur.",
+      "kvifor": "Avgjerda rører ved utviklinga av næringsparken på Håbakken og kva datasenteretableringar som er mogleg i Lærdal.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/ezKkLy/seier-nei-til-datasenter",
+      "publisert": "2026-12-03",
+      "tema": [
+        "Næringsliv og industri",
+        "Energi og kraft",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Lærdal"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-04",
+      "lagt_til": "2026-12-04T05:46:34Z",
+      "nemner_sn": false,
+      "frist": "2026-12-16",
+      "frist_tekst": "Høyringsfrist budsjett Sogndal",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": "",
+      "betalingsmur": false,
+      "id": "2026-12-04-sogndal-budsjett-2027-hoyring",
+      "tittel": "Sogndal legg budsjett 2027 og økonomiplan ut på høyring – frist 16. desember",
+      "samandrag": "Formannskapet i Sogndal handsama framlegget til årsbudsjett 2027 og økonomiplan 2027–2030 torsdag 3. desember, og innstillinga er lagd ut på offentleg høyring. Fristen for uttale er onsdag 16. desember kl. 12, og kommunestyret vedtek budsjettet 17. desember.",
+      "kvifor": "Høyringa er høvet for næringslivet til å påverke prioriteringane i regionsenteret for dei neste fire åra.",
+      "kjelde": "Sogndal kommune",
+      "url": "https://www.sogndal.kommune.no/kunngjeringar/2026-12-03-arsbudsjett-2027-og-okonomiplan-2027-2030",
+      "publisert": "2026-12-03",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Sogndal"
+      ],
+      "type": "Høyring",
+      "prioritet": 2,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-04",
+      "lagt_til": "2026-12-04T05:46:34Z",
+      "nemner_sn": false,
+      "frist": "2026-12-17",
+      "frist_tekst": "Rentemøte i Noregs Bank",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": "",
+      "betalingsmur": false,
+      "id": "2026-12-04-norges-bank-rentemote-17-desember",
+      "tittel": "Norges Bank set renta torsdag 17. desember – ny pengepolitisk rapport",
+      "samandrag": "Norges Bank legg fram rentevedtak og ny pengepolitisk rapport torsdag 17. desember kl. 10. Styringsrenta er no 4,5 prosent etter at ho vart halden uendra i november.",
+      "kvifor": "Rentebanen påverkar investeringsvilje og lånekostnader for bedriftene i Sogn inn i 2027.",
+      "kjelde": "Norges Bank",
+      "url": "https://www.norges-bank.no/aktuelt/kalender/rentemoter/",
+      "publisert": null,
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
       "utgave": "2026-12-03",
       "lagt_til": "2026-12-03T05:48:18Z",
       "nemner_sn": false,
@@ -11,6 +155,10 @@
         {
           "kjelde": "NRK",
           "url": "https://www.nrk.no/artikkel/dette-vet-vi-om-budsjettkrisen-mdg-grasrota-vil-sette-hardt-mot-hardt-1534611"
+        },
+        {
+          "kjelde": "Dagbladet",
+          "url": "https://dagbladet.no/nyheter/har-lukket-veldig-mange-dorer/85503827"
         }
       ],
       "bilete": "https://akamai.vgc.no/v2/images/61c2f183-730b-3c2c-9c25-aea3245a4e01",
@@ -562,7 +710,12 @@
       "frist": null,
       "frist_tekst": "",
       "fra_tips": false,
-      "relaterte": [],
+      "relaterte": [
+        {
+          "kjelde": "Sogn Avis (berre overskrift)",
+          "url": "https://www.sognavis.no/gir-seg-som-toppleiar-me-sette-oss-som-mal-a-dobla-highsoft-og-det-har-me-klart/s/80-115-40995"
+        }
+      ],
       "bilete": "https://vcdn.polarismedia.no/ffea0dd0-5c32-468a-8e30-f70e67e7ce01?fit=crop&q=80&tight=false&w=1200&h=675",
       "bilete_kreditering": "Highsoft / Porten"
     },

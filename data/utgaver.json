@@ -820,6 +820,35 @@
       ],
       "tal_nye": 4,
       "laga": "2026-12-03T05:48:18Z"
+    },
+    {
+      "dato": "2026-12-04",
+      "nr": 30,
+      "merknad": "Datasenter pregar dagen – både på Stortinget og i Lærdal.",
+      "viktigast": [
+        {
+          "sak": "2026-12-04-datasenterforlik-stortinget",
+          "tekst": "Brei semje på Stortinget om datasenter: nasjonal plan, krav om ny kraft og overgangsregel for konsesjonskraft."
+        },
+        {
+          "sak": "2026-12-04-laerdal-nei-datasenter-habakken",
+          "tekst": "Nei til datasenter på Håbakken i Lærdal etter delt utval."
+        },
+        {
+          "sak": "2026-12-03-budsjettstrid-havvern-klima",
+          "tekst": "Statsbudsjettet skal opp måndag 7. desember – Ap og MDG er framleis ikkje samde."
+        },
+        {
+          "sak": "2026-12-04-sogndal-budsjett-2027-hoyring",
+          "tekst": "Sogndal-budsjettet er på høyring med frist 16. desember kl. 12."
+        },
+        {
+          "sak": "2026-11-30-ardal-budsjett-2027-hoyring",
+          "tekst": "Årdal tek imot budsjettinnspel fram til 14. desember."
+        }
+      ],
+      "tal_nye": 4,
+      "laga": "2026-12-04T05:46:34Z"
     }
   ]
 }
