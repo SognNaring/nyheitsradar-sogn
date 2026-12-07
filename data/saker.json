@@ -1,6 +1,263 @@
 {
   "saker": [
     {
+      "id": "2026-12-07-statsbudsjett-forhandlingar-natt-votering",
+      "tittel": "Budsjettforhandlingane med MDG gjekk gjennom natta – Stortinget skal røyste over budsjettrammene i dag",
+      "samandrag": "MDG, Ap og dei andre raudgrøne partia forhandla på statsministerens kontor natt til måndag, og olje i nord var mellom temaa. Om lag kl. 05 var det framleis inga avtale. Stortinget skal måndag røyste over dei økonomiske rammene for statsbudsjettet for 2027.",
+      "kvifor": "Utfallet avgjer kva budsjett – med verkemiddelkutt, drivstoffavgift og distriktstiltak – næringslivet i Sogn får for 2027, og i verste fall kjem det regjeringsskifte.",
+      "kjelde": "Aftenposten",
+      "url": "https://www.aftenposten.no/norge/politikk/i/z0gz1q/klokken-tikker-mdg-tilbake-i-forhandlingsrommet-paa-stortinget",
+      "publisert": "2026-12-06",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "betalingsmur": false,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": "2026-12-07",
+      "frist_tekst": "Røysting over budsjettrammene",
+      "relaterte": [
+        {
+          "kjelde": "VG",
+          "url": "https://www.vg.no/nyheter/i/OypM0l/alt-du-maa-vite-om-budsjettdramaet-paa-stortinget"
+        }
+      ],
+      "bilete": "https://premium.vgc.no/v2/images/b6b0f599-0672-340c-bc98-d9b9e59db59d?fit=crop&format=auto&h=1366&w=2048&s=b0c0529d3ee81b933f2b57dfb2d80f7e4982826a",
+      "bilete_kreditering": "Javad Parsa / NTB",
+      "utgave": "2026-12-07",
+      "lagt_til": "2026-12-07T05:46:30Z",
+      "fra_tips": false
+    },
+    {
+      "id": "2026-12-07-cruiseavgift-50-kroner-vedteken",
+      "tittel": "Cruiseavgifta er vedteken: kommunar kan krevje 50 kroner per passasjer frå 2027",
+      "samandrag": "Forskrifta om kommunal cruiseavgift vart fastsett i statsråd 4. desember. Kommunar med stor reiselivsbelastning kan frå 2027 ta 50 kroner per passasjer per påbyrja døgn skipet ligg i hamn – halvparten av dei 100 kronene som var på høyring. Kommunane må vedta eiga forskrift og ein plan for bruken av inntektene, som Nærings- og fiskeridepartementet skal godkjenne. Skip i fast rute er unnatekne.",
+      "kvifor": "Avgifta rører direkte ved cruisetrafikken i Flåm, Skjolden og Vik og ved cruisekai-debattane i Sogndal og Luster – og Aurland-ordføraren har meint at 100 kroner var for mykje.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/kommunene-kan-innfore-cruiseavgift/id3195815/",
+      "publisert": "2026-12-04",
+      "tema": [
+        "Reiseliv",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Aurland",
+        "Luster",
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "betalingsmur": false,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "relaterte": [
+        {
+          "kjelde": "Regjeringa (forskrifta)",
+          "url": "https://www.regjeringen.no/no/dokumenter/fastsettelse-av-forskrift-om-kommunal-cruiseavgift-cruiseavgiftsforskriften/id3195820/"
+        },
+        {
+          "kjelde": "NRK (berre overskrift, eldre)",
+          "url": "https://www.nrk.no/vestland/nesten-ingen-kommunar-vil-ha-100-kroner-i-cruiseavgift-1.17924708"
+        },
+        {
+          "kjelde": "Porten (eldre)",
+          "url": "https://www.porten.no/nyheiter/n/0p30JB/meiner-100-kroner-per-hovud-er-for-mykje"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": "",
+      "utgave": "2026-12-07",
+      "lagt_til": "2026-12-07T05:46:29Z",
+      "fra_tips": false
+    },
+    {
+      "id": "2026-12-07-lik-konsesjonskraftpris-vasskraftkommunar",
+      "tittel": "Regjeringa vil ha lik konsesjonskraftpris for alle vasskraftkommunar – lovforslag sendt til Stortinget",
+      "samandrag": "Energidepartementet har lagt fram Prop. 30 L (2026–2027). Skiljet mellom konsesjonar gitt før og etter 1959 blir fjerna, og prisen skal reknast ut frå alle kraftverk som avstår konsesjonskraft og betaler grunnrenteskatt. Proposisjonen seier at konsesjonærar med låg sjølvkost får betre betalt for konsesjonskrafta på kostnad av vertskommunen. LVK har bede om endringar òg i reglane for brukstid og uttak.",
+      "kvifor": "Konsesjonskrafta er ei viktig inntekt og eit næringsverktøy for kraftkommunane Luster, Aurland, Årdal, Lærdal og Vik, og prisen påverkar òg debatten om kraft til datasenter og industri.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/lik-pris-pa-konsesjonskraft-for-alle-vasskraftkommunar/id3195810/",
+      "publisert": "2026-12-04",
+      "tema": [
+        "Energi og kraft",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Sogn",
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "relaterte": [
+        {
+          "kjelde": "Regjeringa (Prop. 30 L)",
+          "url": "https://www.regjeringen.no/no/dokumenter/prop.-30-l-20262027/id3195492/?ch=1"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": "",
+      "utgave": "2026-12-07",
+      "lagt_til": "2026-12-07T05:46:28Z",
+      "fra_tips": false
+    },
+    {
+      "id": "2026-12-07-e16-borlaug-stengd-10-desember",
+      "tittel": "E16 ved Borlaug blir stengd i tre periodar torsdag 10. desember",
+      "samandrag": "Statens vegvesen stengjer E16 ved Borlaug i Lærdal i opptil ein time om gongen torsdag 10. desember: kl. 18–19, 20–21 og 21.30–22.30. Arbeidet gjeld informasjonsskilt og stålkonstruksjonen dei står på, og stengingane er tilpassa bussar og arbeidet i Lærdalstunnelen og på Storeskar.",
+      "kvifor": "Kjem i tillegg til nattestenginga av Lærdalstunnelen og rammar kveldstransport og pendlarar over fjellet.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/1vBrXl/e16-blir-stengd-i-tre-periodar",
+      "publisert": "2026-12-05",
+      "tema": [
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Lærdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2026-12-10",
+      "frist_tekst": "E16 stengd ved Borlaug",
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/d7082946-1dec-3c37-8387-5387521cc3c2?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Statens vegvesen webkamera / Porten",
+      "utgave": "2026-12-07",
+      "lagt_til": "2026-12-07T05:46:27Z",
+      "fra_tips": false
+    },
+    {
+      "id": "2026-12-07-porten-han-sa-nei-til-datasenter",
+      "tittel": "Berre overskrift: Han sa nei til datasenter – «eit forsøk på å vera tydeleg»",
+      "samandrag": "Porten har ei sak om Olav Grøttebø, som sa nei til datasenter. Biletet er frå folkemøtet i Gaupne om datasenterutbygginga. Saka er bak betalingsmur.",
+      "kvifor": "Viser at datasenterdebatten i Luster held fram etter at kommunestyret opna for datasenter i Gaupne.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/qOAbj0/han-sa-nei-til-datasenter-eit-forsoek-paa-aa-vera-tydeleg",
+      "publisert": null,
+      "tema": [
+        "Energi og kraft",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "tittel",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/9abde569-2ad8-38ab-a5f0-e89175cc8473?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten",
+      "utgave": "2026-12-07",
+      "lagt_til": "2026-12-07T05:46:26Z",
+      "fra_tips": false
+    },
+    {
+      "id": "2026-12-07-porten-nedleggingar-nyetableringar",
+      "tittel": "Berre overskrift: Frå nedleggingar til nyetableringar i næringslivet",
+      "samandrag": "Porten har ei ny oversikt over kva som skjer i næringslivet i regionen, frå nedleggingar til nyetableringar. Saka er bak betalingsmur.",
+      "kvifor": "Oversikta kan gi tips om nye gründerar og verksemder Sogn Næring bør ta kontakt med.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/M53oBM/fraa-nedleggingar-til-nyetableringar-dette-skjer-i-naeringslivet",
+      "publisert": null,
+      "tema": [
+        "Næringsliv og industri",
+        "Gründer og innovasjon"
+      ],
+      "omrade": [
+        "Årdal",
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "tittel",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/8a371dde-89b2-3260-b8d5-7c2b32ee30cf?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten",
+      "utgave": "2026-12-07",
+      "lagt_til": "2026-12-07T05:46:25Z",
+      "fra_tips": false
+    },
+    {
+      "id": "2026-12-07-porten-cruisekai-eigar-30-millionar",
+      "tittel": "Berre overskrift: Eigar av cruisekai tente over 30 millionar kroner",
+      "samandrag": "Porten skriv at ein eigar av ein cruisekai tente over 30 millionar kroner. Biletet viser eit cruiseskip i Lustrafjorden. Saka er bak betalingsmur.",
+      "kvifor": "Gir eit innblikk i kor mykje pengar som ligg i cruisetrafikken, same veke som cruiseavgifta vart vedteken.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/mMBVR0/eigar-av-cruisekai-tente-over-30-millionar-kroner",
+      "publisert": null,
+      "tema": [
+        "Reiseliv",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Luster",
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "tittel",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/7b93c6d2-3c2a-34ed-8601-a5f23955b296?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten",
+      "utgave": "2026-12-07",
+      "lagt_til": "2026-12-07T05:46:24Z",
+      "fra_tips": false
+    },
+    {
+      "id": "2026-12-07-porten-julekula-kveikja-tangen",
+      "tittel": "Berre overskrift: Julekula frå Kveikja på Årdalstangen selde så godt at dei måtte bruke ekspressfly",
+      "samandrag": "Porten skriv at «Stova-kula» frå butikken Kveikja på Tangen gjekk mykje raskare enn venta, og at dei måtte ty til ekspressfly for å få inn fleire. Saka er bak betalingsmur.",
+      "kvifor": "Døme på lokal handel og produktutvikling som lukkast – relevant for arbeidet med lokale produkt og gründerar.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/PvRd5b/julekula-gjekk-som-ei-kule-maatte-ty-til-ekspressfly-for-aa-faa-inn-fleire",
+      "publisert": null,
+      "tema": [
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "tittel",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/6ccbabb8-5530-3e67-a9ea-cd5ba4f196c6?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Mali Borkhus Nordang / Porten",
+      "utgave": "2026-12-07",
+      "lagt_til": "2026-12-07T05:46:23Z",
+      "fra_tips": false
+    },
+    {
       "utgave": "2026-12-04",
       "lagt_til": "2026-12-04T05:46:34Z",
       "nemner_sn": false,

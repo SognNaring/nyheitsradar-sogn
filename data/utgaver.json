@@ -849,6 +849,35 @@
       ],
       "tal_nye": 4,
       "laga": "2026-12-04T05:46:34Z"
+    },
+    {
+      "dato": "2026-12-07",
+      "nr": 31,
+      "merknad": "Måndagsutgåva dekkjer helga.",
+      "viktigast": [
+        {
+          "sak": "2026-12-07-statsbudsjett-forhandlingar-natt-votering",
+          "tekst": "Stortinget røystar i dag over budsjettrammene for 2027 – MDG forhandla framleis i natt."
+        },
+        {
+          "sak": "2026-12-07-cruiseavgift-50-kroner-vedteken",
+          "tekst": "Cruiseavgifta er vedteken: 50 kroner per passasjer frå 2027 – viktig for Flåm, Skjolden og Vik."
+        },
+        {
+          "sak": "2026-11-25-luster-budsjett-2027-hoyring",
+          "tekst": "I dag er siste frist for innspel til Luster-budsjettet for 2027."
+        },
+        {
+          "sak": "2026-12-07-lik-konsesjonskraftpris-vasskraftkommunar",
+          "tekst": "Lovforslag om lik konsesjonskraftpris kan gi lågare inntekter for kraftkommunane."
+        },
+        {
+          "sak": "2026-11-30-ardal-budsjett-2027-hoyring",
+          "tekst": "Budsjettfristane held fram: Årdal 14. desember, Sogndal og Skjolden cruisekai 16. desember."
+        }
+      ],
+      "tal_nye": 8,
+      "laga": "2026-12-07T05:46:30Z"
     }
   ]
 }
