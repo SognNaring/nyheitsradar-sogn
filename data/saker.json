@@ -1,6 +1,242 @@
 {
   "saker": [
     {
+      "id": "2026-12-08-budsjettsemje-mdg-regjeringskrise-avblast",
+      "utgave": "2026-12-08",
+      "lagt_til": "2026-12-08T05:46:28Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [
+        {
+          "kjelde": "VG",
+          "url": "https://www.vg.no/nyheter/i/nLAr8J/budsjettforhandlingene-fortsetter"
+        }
+      ],
+      "betalingsmur": false,
+      "bilete": "https://vcdn.polarismedia.no/5555c877-3a35-3a0f-9d93-9c83dac5bd1d?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Heiko Junge / NTB / NPK",
+      "kvifor": "Med fleirtal på plass er rammene for 2027 avklarte, med drivstoffavgift, verkemiddelkutt og pengar til kommunane som næringslivet i Sogn må planleggje etter.",
+      "tittel": "Budsjettsemje med MDG: regjeringskrisa er avblåsen og statsbudsjettet for 2027 har fleirtal",
+      "samandrag": "Ap, Sp, SV, Raudt og MDG vart samde om statsbudsjettet måndag morgon, rett før ein felles pressekonferanse på Stortinget. MDG fekk mellom anna 2 mrd. kr til nullutsleppslastebilar og anleggsmaskiner, 2 mrd. kr til eit klimainvesteringsfond, høgare CO₂-pris på sokkelen og ei felles løysing for iskanten.",
+      "kjelde": "Porten (NPK-NTB)",
+      "url": "https://porten.no/nyheiter/n/536l8m/budsjettsemje-regjeringskrisa-er-avblaasen",
+      "publisert": "2026-12-07",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "grunnlag": "heil sak"
+    },
+    {
+      "id": "2026-12-08-laerdal-vil-seie-opp-avtale-visit-sognefjord",
+      "utgave": "2026-12-08",
+      "lagt_til": "2026-12-08T05:46:28Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "betalingsmur": true,
+      "bilete": "https://vcdn.polarismedia.no/26be6216-7a67-303a-8965-be3976ab8462?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten",
+      "kvifor": "Visit Sognefjord er destinasjonsselskapet for kommunane i indre Sogn, og endra kommunale avtalar kan påverke reiselivssamarbeidet og marknadsføringa av regionen.",
+      "tittel": "Berre overskrift: Lærdal vil seie opp avtalen og tenkje nytt – endringar kan vere i vente for Visit Sognefjord",
+      "samandrag": "Porten melder at kommunedirektør Gunn Lerøy i Lærdal vil seie opp ein avtale og tenkje nytt, og at det kan kome endringar for Visit Sognefjord. Saka er bak betalingsmur, og detaljane er ikkje lesne.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/PvRrmz/vil-seia-opp-avtalen-og-tenka-nytt",
+      "publisert": null,
+      "tema": [
+        "Reiseliv",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Lærdal",
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 1,
+      "grunnlag": "tittel"
+    },
+    {
+      "id": "2026-12-08-regjeringa-privat-kapital-vekstbedrifter",
+      "utgave": "2026-12-08",
+      "lagt_til": "2026-12-08T05:46:28Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": "2026-12-09",
+      "frist_tekst": "Regjeringa legg fram grep",
+      "relaterte": [],
+      "betalingsmur": false,
+      "bilete": null,
+      "bilete_kreditering": null,
+      "kvifor": "Tilgang på kapital er ein flaskehals for gründerar og vekstbedrifter i Sogn, så nye grep kan få betydning for oppstartsmiljøet i regionen.",
+      "tittel": "Regjeringa legg onsdag fram grep for å få meir privat kapital til norske vekstbedrifter",
+      "samandrag": "Nærings- og fiskeridepartementet har sendt ut presseinvitasjon til onsdag 9. desember om korleis meir privat kapital kan mobiliserast til norske vekstbedrifter. Innhaldet er ikkje kjent enno.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/presseinvitasjon-vil-mobilisere-mer-privat-kapital-til-norske-vekstbedrifter/id3196019/",
+      "publisert": "2026-12-07",
+      "tema": [
+        "Gründer og innovasjon",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Arrangement",
+      "prioritet": 2,
+      "grunnlag": "tittel"
+    },
+    {
+      "id": "2026-12-08-klingenberg-julebord-1000-gjester",
+      "utgave": "2026-12-08",
+      "lagt_til": "2026-12-08T05:46:28Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "betalingsmur": true,
+      "bilete": "https://vcdn.polarismedia.no/3be501bb-e0ae-3ef9-98c0-a18cb4804434?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Kristian Tangen / Porten",
+      "kvifor": "Viser at lokal etterspurnad held oppe hotell- og serveringsnæringa i Årdal utanom turistsesongen.",
+      "tittel": "Julebordsesongen på Klingenberg Hotel i Årdal vart utseld lokalt – rundt 1000 gjester venta",
+      "samandrag": "Klingenberg Hotel i Årdal fekk juleborda fylte av årdølar før billettane kunne seljast ut av bygda. Marknadssjef Sander Øvstetun ventar om lag 1000 gjester på juleborda denne sesongen.",
+      "kjelde": "Porten",
+      "url": "https://porten.no/nyheiter/n/wdeJJ5/aardoelene-fylte-opp-juleborda-rakk-ikkje-aa-selja-dei-ut-av-bygda",
+      "publisert": null,
+      "tema": [
+        "Reiseliv",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "ingress"
+    },
+    {
+      "id": "2026-12-08-indre-sognbil-25-ar",
+      "utgave": "2026-12-08",
+      "lagt_til": "2026-12-08T05:46:28Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "betalingsmur": true,
+      "bilete": "https://vcdn.polarismedia.no/90efee2c-faf0-38c3-bcf5-cbeb8e298e17?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Kristian Tangen / Porten",
+      "kvifor": "Ei lokal familiebedrift med lang drift er eit døme på stabile arbeidsplassar i handel og service i indre Sogn.",
+      "tittel": "Indre SognBil: Alf Roger Lereng ser attende på 25 år med bilsal",
+      "samandrag": "Porten har ein reportasje om 25 år med bilsal hos Indre SognBil, med dagleg leiar og hovudeigar Alf Roger Lereng, medeigar og serviceleiar Asle Moen og bilseljar Anders Lereng. Saka er bak betalingsmur.",
+      "kjelde": "Porten",
+      "url": "https://porten.no/nyheiter/n/vkAb75/eg-var-knapt-ein-del-av-familien-det-foerste-aaret",
+      "publisert": null,
+      "tema": [
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Årdal",
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "ingress"
+    },
+    {
+      "id": "2026-12-08-vik-fv5600-framfjorden-stenging",
+      "utgave": "2026-12-08",
+      "lagt_til": "2026-12-08T05:46:28Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": "2026-12-19",
+      "frist_tekst": "Vegarbeidet ferdig",
+      "relaterte": [],
+      "betalingsmur": false,
+      "bilete": null,
+      "bilete_kreditering": null,
+      "kvifor": "Bedrifter og pendlarar som brukar vegen gjennom Framfjorden må planleggje rundt ventetid og nattestenging.",
+      "tittel": "Fv. 5600 Framfjorden–Valsvikhammaren i Vik får stopp og nattestenging til 19. desember",
+      "samandrag": "Fylkeskommunen reparerer ein utglidd mur på fv. 5600 i Framfjorden frå 8. til 19. desember. På dagtid må trafikantar rekne med opptil 30 minutt venting, og vegen blir heilt stengd kl. 23–05 dei tre nettene fram til fredag 11. desember.",
+      "kjelde": "Vik kommune",
+      "url": "https://www.vik.kommune.no/aktuelt/vegstenging-framfjorden-valsvikhammaren.6922.aspx",
+      "publisert": "2026-12-07",
+      "tema": [
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Vik"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
+      "id": "2026-12-08-sogn-geodata-gebyrforskrift-hoyring",
+      "utgave": "2026-12-08",
+      "lagt_til": "2026-12-08T05:46:28Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": "2027-01-17",
+      "frist_tekst": "Høyringsfrist gebyrforskrift",
+      "relaterte": [],
+      "betalingsmur": false,
+      "bilete": null,
+      "bilete_kreditering": null,
+      "kvifor": "Gebyra rører ved kostnadene for utbyggarar og bedrifter som skal frådele tomter eller seksjonere eigedom.",
+      "tittel": "Høyring: felles gebyrforskrift for oppmåling og seksjonering i Sogn Geodata – frist 17. januar",
+      "samandrag": "Sogndal formannskap har sendt ut forslag til felles lokal forskrift om gebyr for oppmåling, matrikkelføring og eigarseksjonering på høyring i seks veker frå 7. desember. Luster samordnar innspela frå samarbeidskommunane, og forskrifta er tenkt å gjelde frå 1. mars 2027.",
+      "kjelde": "Sogndal kommune",
+      "url": "https://sogndal.kommune.no/kunngjeringar/2026-12-07-hoyring-av-felles-gebyrforskrift-for-sogn-geodata",
+      "publisert": "2026-12-07",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Sogndal",
+        "Luster",
+        "Sogn"
+      ],
+      "type": "Høyring",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
+      "id": "2026-12-08-nrk-strandrydding-pengekutt-sogn-friluftsrad",
+      "utgave": "2026-12-08",
+      "lagt_til": "2026-12-08T05:46:28Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "betalingsmur": false,
+      "bilete": null,
+      "bilete_kreditering": null,
+      "kvifor": "Strandrydding og marin forsøpling heng saman med fjordomdømmet som reiselivet i Sogn byggjer på.",
+      "tittel": "Berre overskrift: Pengekutt kan føre til stopp i strandryddinga",
+      "samandrag": "NRK melder at pengekutt kan føre til stopp i strandryddinga. Saka gjeld ifølgje søkjeresultatet Sogn Friluftsråd sitt arbeid med å rydde strender og fjord.",
+      "kjelde": "NRK Vestland",
+      "url": "https://www.nrk.no/artikkel/pengekutt-kan-fore-til-strandryddestopp-1534393",
+      "publisert": "2026-12-04",
+      "tema": [
+        "Natur, klima og fjord"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "tittel"
+    },
+    {
       "id": "2026-12-07-statsbudsjett-forhandlingar-natt-votering",
       "tittel": "Budsjettforhandlingane med MDG gjekk gjennom natta – Stortinget skal røyste over budsjettrammene i dag",
       "samandrag": "MDG, Ap og dei andre raudgrøne partia forhandla på statsministerens kontor natt til måndag, og olje i nord var mellom temaa. Om lag kl. 05 var det framleis inga avtale. Stortinget skal måndag røyste over dei økonomiske rammene for statsbudsjettet for 2027.",
