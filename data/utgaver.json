@@ -907,6 +907,35 @@
       ],
       "tal_nye": 8,
       "laga": "2026-12-08T05:46:28Z"
+    },
+    {
+      "dato": "2026-12-09",
+      "nr": 33,
+      "merknad": "",
+      "viktigast": [
+        {
+          "sak": "2026-12-09-naturvernforbundet-klagar-datasenter-gaupne",
+          "tekst": "Naturvernforbundet klagar på datasentervedtaket for Gaupne Datapark og krev konsekvensutgreiing."
+        },
+        {
+          "sak": "2026-12-09-mf-urnes-ute-av-drift-solvorn-ornes",
+          "tekst": "MF Urnes er ute av drift – berre passasjerbåt mellom Solvorn og Ornes inntil vidare."
+        },
+        {
+          "sak": "2026-12-07-e16-borlaug-stengd-10-desember",
+          "tekst": "E16 ved Borlaug blir stengd i tre periodar i morgon, torsdag 10. desember."
+        },
+        {
+          "sak": "2026-11-30-ardal-budsjett-2027-hoyring",
+          "tekst": "Frist for innspel til Årdal-budsjettet er 14. desember, og for Sogndal 16. desember."
+        },
+        {
+          "sak": "2026-12-04-norges-bank-rentemote-17-desember",
+          "tekst": "Norges Bank set renta torsdag 17. desember."
+        }
+      ],
+      "tal_nye": 2,
+      "laga": "2026-12-09T05:45:58Z"
     }
   ]
 }

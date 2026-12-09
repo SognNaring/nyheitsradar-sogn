@@ -1,6 +1,69 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-09",
+      "lagt_til": "2026-12-09T05:45:58Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "id": "2026-12-09-naturvernforbundet-klagar-datasenter-gaupne",
+      "tittel": "Naturvernforbundet klagar på datasentervedtaket for Gaupne Datapark og meiner det er ugyldig",
+      "samandrag": "Naturvernforbundet har klaga på kommunevedtaket om datasenter i Gaupne og hevdar at kommunen har feiltolka lovverket slik at prosjektet slepp unna ei konsekvensutgreiing. Saka er bak betalingsmur, og berre ingressen er lesen.",
+      "kvifor": "Ei klage kan forseinke Gaupne Datapark, som er eit av dei største planlagde næringsprosjekta i indre Sogn med kraft og arbeidsplassar i potten.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/i/wdej04/klagar-paa-datasenter-vedtak-meiner-det-er-ugyldig",
+      "publisert": null,
+      "tema": [
+        "Næringsliv og industri",
+        "Energi og kraft",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 1,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/3c032028-af29-31ea-a8cf-5feedbf0c2ea?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten"
+    },
+    {
+      "utgave": "2026-12-09",
+      "lagt_til": "2026-12-09T05:45:58Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "id": "2026-12-09-mf-urnes-ute-av-drift-solvorn-ornes",
+      "tittel": "MF Urnes er ute av drift – passasjerbåt utan bilplass går Solvorn–Ornes inntil vidare",
+      "samandrag": "Bilferja MF Urnes på sambandet Solvorn–Ornes i Luster er teken ut av drift på grunn av tekniske problem. Frå 8. desember går passasjerbåten MS Fjærlandsfjord i staden, men han tek ikkje bilar. Is på fjorden kan òg gje innstilte avgangar; oppdaterte ruter ligg på lustrabaatane.no.",
+      "kvifor": "Utan bilferje må næringsliv, pendlarar og varetransport mellom Solvorn og Ornes køyre omvegar så lenge ferja står.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/ezKxMM/ferje-ute-av-drift-maa-setja-inn-passasjerbaat",
+      "publisert": "2026-12-08",
+      "tema": [
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "relaterte": [
+        {
+          "kjelde": "Luster kommune",
+          "url": "https://www.luster.kommune.no/nyheiter/tekniske-problem-mf-urnes.13615.aspx"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/14eb8993-f28e-3ab1-81f2-d582b55debcd?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten"
+    },
+    {
       "id": "2026-12-08-budsjettsemje-mdg-regjeringskrise-avblast",
       "utgave": "2026-12-08",
       "lagt_til": "2026-12-08T05:46:28Z",
