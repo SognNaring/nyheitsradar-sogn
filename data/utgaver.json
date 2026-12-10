@@ -936,6 +936,35 @@
       ],
       "tal_nye": 2,
       "laga": "2026-12-09T05:45:58Z"
+    },
+    {
+      "dato": "2026-12-10",
+      "nr": 34,
+      "merknad": "",
+      "viktigast": [
+        {
+          "sak": "2026-12-10-ardal-formannskap-naeringsplan-omstilling",
+          "tekst": "Årdal formannskap handsamar i dag strategisk næringsplan og handlingsplan for omstilling for 2027."
+        },
+        {
+          "sak": "2026-12-10-laerdalstunnelen-ope-i-jula",
+          "tekst": "Lærdalstunnelen er open døgnet rundt frå 19. desember til 3. januar."
+        },
+        {
+          "sak": "2026-12-09-naturvernforbundet-klagar-datasenter-gaupne",
+          "tekst": "Klaga frå Naturvernforbundet på datasentervedtaket i Gaupne er framleis under handsaming."
+        },
+        {
+          "sak": "2026-12-10-fylkesbudsjett-2027-vedteke",
+          "tekst": "Fylkestinget har vedteke eit budsjett på 23,4 milliardar for 2027."
+        },
+        {
+          "sak": "2026-11-30-ardal-budsjett-2027-hoyring",
+          "tekst": "Frist for innspel til Årdal-budsjettet er 14. desember, og for Sogndal 16. desember."
+        }
+      ],
+      "tal_nye": 7,
+      "laga": "2026-12-10T05:47:08Z"
     }
   ]
 }

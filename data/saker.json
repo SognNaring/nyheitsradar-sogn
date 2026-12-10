@@ -1,6 +1,227 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-10",
+      "lagt_til": "2026-12-10T05:47:08Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": "2026-12-19",
+      "frist_tekst": "Tunnelen open døgnet rundt frå kl. 17",
+      "relaterte": [
+        {
+          "kjelde": "Statens vegvesen",
+          "url": "https://www.vegvesen.no/nn/vegprosjekt/prosjekt/e16lardalstunnelen/"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/6e7837d4-0327-3661-8d5b-67fbb1df1750?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten",
+      "publisert": "2026-12-09",
+      "betalingsmur": true,
+      "kvifor": "Reiselivet, handelen og pendlarar mellom Lærdal og Aurland kan planleggje julehelga utan nattestenging, men må førebu seg på at stenginga kjem attende 3. januar.",
+      "id": "2026-12-10-laerdalstunnelen-ope-i-jula",
+      "tittel": "Lærdalstunnelen blir open døgnet rundt frå 19. desember til 3. januar",
+      "samandrag": "Frå laurdag 19. desember kl. 17 er Lærdalstunnelen open heile døgnet i litt over to veker. Fram til då er tunnelen stengd frå kl. 18 om kveldane, og siste stenging før jul startar fredag 18. desember. Nattestenginga kjem attende søndag 3. januar.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/wdeG3d/laerdalstunnelen-dette-skjer-i-jula",
+      "tema": [
+        "Samferdsel og infrastruktur",
+        "Reiseliv"
+      ],
+      "omrade": [
+        "Lærdal",
+        "Aurland"
+      ],
+      "type": "Nyheit",
+      "prioritet": 1,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-10",
+      "lagt_til": "2026-12-10T05:47:08Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": "2026-12-10",
+      "frist_tekst": "Formannskapsmøte",
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "publisert": null,
+      "betalingsmur": false,
+      "kvifor": "Næringsplanen og omstillingsplanen set rammene for kva næringsutvikling Årdal prioriterer og finansierer i 2027.",
+      "id": "2026-12-10-ardal-formannskap-naeringsplan-omstilling",
+      "tittel": "Årdal formannskap handsamar strategisk næringsplan og handlingsplan for omstilling i dag",
+      "samandrag": "Formannskapet i Årdal møtest torsdag 10. desember. På sakslista står strategisk næringsplan med handlingsplan for 2027, handlingsplan for omstilling i Årdal 2027, auka hamneavgifter ved Årdal hamn og budsjett 2027 med økonomiplan.",
+      "kjelde": "Årdal kommune",
+      "url": "https://www.ardal.kommune.no/aktuelt/formannskapsmote-10-desember.12558.aspx",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-10",
+      "lagt_til": "2026-12-10T05:47:08Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": "https://www.vestlandfylke.no/globalassets/foto/2026---nyheitsfoto/fylkestinget-8.-des-foto-silje-alvsaker.jpg/LargeImage",
+      "bilete_kreditering": "Silje Alvsaker / Vestland fylkeskommune",
+      "publisert": "2026-12-09",
+      "betalingsmur": false,
+      "kvifor": "Fylkesbudsjettet styrer ferjer, bussar, fylkesvegar og næringsretta midlar som næringslivet i Sogn er avhengig av.",
+      "id": "2026-12-10-fylkesbudsjett-2027-vedteke",
+      "tittel": "Fylkestinget vedtok budsjett 2027: 23,4 milliardar til kollektiv, skule, tannhelse og vegar",
+      "samandrag": "Fylkestinget i Vestland vedtok 8. desember budsjettet for 2027 med 36 av 65 røyster frå Sp, Ap, SV, V, KrF og MDG. Budsjettet er på om lag 23,4 milliardar kroner, der kollektivtransport får om lag 4,6 milliardar og infrastruktur og vegar om lag 2,1 milliardar. Saka nemner ingen eigne Sogn-prosjekt.",
+      "kjelde": "Vestland fylkeskommune",
+      "url": "https://www.vestlandfylke.no/nyheitsarkiv/2026/fylkesbudsjettet-er-klart/",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Vestland"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 2,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-10",
+      "lagt_til": "2026-12-10T05:47:08Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/f8f6e79d-4faa-3146-8a11-03a4afd1092b?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten",
+      "publisert": null,
+      "betalingsmur": true,
+      "kvifor": "Tala gir ein peikepinn på korleis julehandelen og den lokale handelsnæringa i Sogndal og Luster står seg.",
+      "id": "2026-12-10-black-friday-sentera-sogn",
+      "tittel": "Black Friday tapte kraft – Thon Senter Sogningen omsette for 19 millionar i veke 48",
+      "samandrag": "Porten har sett på korleis Black Friday gjekk for sentera i regionen. Thon Senter Sogningen hadde 19 millionar kroner i omsetnad i veke 48, medan Pyramiden i Gaupne melder om vekst samanlikna med i fjor. Resten av saka er bak betalingsmur.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/536qlm/black-friday-tapte-kraft-slik-gjekk-det-med-sentera",
+      "tema": [
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Sogndal",
+        "Luster",
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-10",
+      "lagt_til": "2026-12-10T05:47:08Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/0a26fdfa-6a92-3459-8dc7-151fa083f36f?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Mali Borkhus Nordang / Porten",
+      "publisert": null,
+      "betalingsmur": true,
+      "kvifor": "Viser etterspurnaden etter lokalmat i Sogn, noko som er relevant for arbeidet med mat og drikke i regionen.",
+      "id": "2026-12-10-sognalam-pinnekjot-tangen",
+      "tittel": "Pinnekjøt frå Sognalam vart utselt på eit kvarter på førjulsdag på Tangen",
+      "samandrag": "Pinnekjøtet som vart selt på ein førjulslaurdag på Årdalstangen forsvann på om lag eit kvarter. Eldrid Grønsberg i Sognalam er med i saka, som elles er bak betalingsmur.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/j3B70q/pinnekjoetet-forsvann-paa-eitt-kvarter",
+      "tema": [
+        "Mat, drikke og landbruk"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-10",
+      "lagt_til": "2026-12-10T05:47:08Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [
+        {
+          "kjelde": "Bevar samfunnsutbyttet",
+          "url": "https://www.bevarsamfunnsutbytte.no/"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/30b03529-7f18-3f3f-a1c5-0ce78d876718?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Ulrik Øen Johnsen / Porten",
+      "publisert": null,
+      "betalingsmur": true,
+      "kvifor": "Gåvemidlar frå lokale sparebankar er ei viktig kjelde til pengar for lag, arrangement og utviklingstiltak i Sogn.",
+      "id": "2026-12-10-luster-sparebank-opprop-stoltenberg",
+      "tittel": "Luster Sparebank-sjef var med og leverte opprop til finansminister Stoltenberg",
+      "samandrag": "Banksjef Jermund Lien Molland i Luster Sparebank var blant dei som leverte eit opprop til finansminister Jens Stoltenberg. Ifølgje oppropskampanjen vil sparebankane at samfunnsutbyttet framleis skal gå til lokalsamfunn og frivilligheit. Porten-saka er bak betalingsmur.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/JnJpy8/braatt-stod-jermund-paa-trappa-til-stoltenberg-ein-oppegaaande-kar",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Luster",
+        "Nasjonalt"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-10",
+      "lagt_til": "2026-12-10T05:47:08Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [
+        {
+          "kjelde": "Vestland fylkeskommune",
+          "url": "https://www.vestlandfylke.no/nyheitsarkiv/2026/garden-buer-i-hardanger-vinn-landbrukspris/"
+        }
+      ],
+      "bilete": "https://www.statsforvalteren.no/contentassets/184cc89e8dee462c9c437b8dc003d5c6/servering-i-buer-restaurant---foto-oystein-grutle-haara.jpeg",
+      "bilete_kreditering": "Øystein Grutle Haara / Statsforvaltaren i Vestland",
+      "publisert": "2026-12-09",
+      "betalingsmur": false,
+      "kvifor": "Prisen løftar fram gardar som kombinerer mat og reiseliv, og er aktuell å nominere bedrifter frå Sogn til neste år.",
+      "id": "2026-12-10-bedriftsutviklingsprisen-landbruk-buer",
+      "tittel": "Garden Buer i Ullensvang vann Bedriftsutviklingsprisen i landbruket for Vestland",
+      "samandrag": "Garden Buer, som har gått frå sesongdrift til heilårsdestinasjon med lokalmat, restaurant og breføring, er fylkesvinnar av Bedriftsutviklingsprisen i landbruket for 2026. Prisen er på 50 000 kroner og blir delt ut av Innovasjon Noreg på vegner av Landbruks- og matdepartementet. Fylkesvinnarane konkurrerer om 250 000 kroner nasjonalt.",
+      "kjelde": "Statsforvaltaren i Vestland",
+      "url": "https://www.statsforvalteren.no/nn/vestland/naringorganisasjon/landbruksforetak/nyheiter/2026/12/buer-vinn-bedriftsutviklingsprisen-i-landbruket/",
+      "tema": [
+        "Mat, drikke og landbruk",
+        "Reiseliv",
+        "Gründer og innovasjon"
+      ],
+      "omrade": [
+        "Vestland"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
       "utgave": "2026-12-09",
       "lagt_til": "2026-12-09T05:45:58Z",
       "fra_tips": false,
@@ -75,6 +296,10 @@
         {
           "kjelde": "VG",
           "url": "https://www.vg.no/nyheter/i/nLAr8J/budsjettforhandlingene-fortsetter"
+        },
+        {
+          "kjelde": "Aftenposten",
+          "url": "https://www.aftenposten.no/norge/politikk/i/9BOdvr/statsbudsjettet-for-2027-er-vedtatt-i-stortinget"
         }
       ],
       "betalingsmur": false,
