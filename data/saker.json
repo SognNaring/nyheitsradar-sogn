@@ -1,6 +1,171 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-11",
+      "lagt_til": "2026-12-11T05:46:00Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [
+        {
+          "kjelde": "NRK Vestland",
+          "url": "https://www.nrk.no/artikkel/stansar-vern-av-sognefjorden-manglar-lokal-stotte-1535588"
+        },
+        {
+          "kjelde": "Porten",
+          "url": "https://www.porten.no/nyheiter/n/Ebp1G5/fleirtal-paa-stortinget-vil-stanse-verneprosessen-i-sognefjorden"
+        },
+        {
+          "kjelde": "Porten",
+          "url": "https://www.porten.no/nyheiter/n/JnJmV8/eit-svaert-viktig-gjennomslag-for-naeringslivet"
+        },
+        {
+          "kjelde": "Stortinget (saksside)",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200579"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "betalingsmur": false,
+      "id": "2026-12-11-stortinget-forslag-stanse-vern-sognefjorden",
+      "tittel": "H, Sp, KrF og Frp vil stanse marint vern av Sognefjorden – har fleirtal på Stortinget",
+      "samandrag": "Ove Trellevik (H), Erling Sande (Sp), Hans Edvard Askjer (KrF) og Stig Even Lillestøl (Frp) fremja 10. desember eit representantforslag om å stanse og avslutte prosessen med Sognefjorden marine verneområde. Dei viser til tiltaksplanen fylkeskommunen har foreslått som alternativ. NHO Vestland og Sogn og Fjordane næringsråd er positive, medan SV, MDG, Raudt og miljøorganisasjonane er kritiske.",
+      "kvifor": "Utfallet avgjer kva rammer hamner, havbruk, industri og cruise langs fjorden får, og næringslivet i Sogn har gått tungt imot vernet.",
+      "kjelde": "Stortinget",
+      "url": "https://www.stortinget.no/no/saker-og-publikasjoner/publikasjoner/representantforslag/2026-2027/dok8-202627-074s/",
+      "publisert": "2026-12-10",
+      "tema": [
+        "Natur, klima og fjord",
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Sogn",
+        "Vestland",
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-11",
+      "lagt_til": "2026-12-11T05:46:00Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/20c98165-c337-3ed5-87f4-97a72340a619?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Sara Lie Hegre / Porten",
+      "betalingsmur": true,
+      "id": "2026-12-11-infraplast-laerdal-ny-direktor",
+      "tittel": "Ny leiar i Infraplast vil gjere fabrikken i Lærdal til ein av dei mest attraktive arbeidsplassane",
+      "samandrag": "Porten har snakka med Cecilie Holst om direktørrolla i Infraplast, som lagar plastrøyr og komponentar til infrastruktur ved fabrikken i Lærdal. Ho har store ambisjonar for verksemda og vil at ho skal vere ein av dei mest attraktive arbeidsplassane i indre Sogn.",
+      "kvifor": "Infraplast er ein av dei største industriarbeidsplassane i Lærdal, og satsinga på å vere ein attraktiv arbeidsplass heng saman med rekrutteringsarbeidet i regionen.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/8PmERd/cecilie-om-direktoerrolla-veldig-glad-eg-tok-utfordringa",
+      "publisert": null,
+      "tema": [
+        "Næringsliv og industri",
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Lærdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-11",
+      "lagt_til": "2026-12-11T05:46:00Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/7c5185d5-6427-3efd-9547-c0f32cf99ffe?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Helse Førde / Porten",
+      "betalingsmur": true,
+      "id": "2026-12-11-helse-forde-ny-direktor-vingsnes",
+      "tittel": "Trine Hunskår Vingsnes blir ny administrerande direktør i Helse Førde",
+      "samandrag": "Trine Hunskår Vingsnes (57) blir ny toppsjef i Helse Førde etter Arve Varden, melder Porten.",
+      "kvifor": "Helse Førde driv sjukehusa i Lærdal og Førde, og leiarskiftet kan få følgjer for sjukehustilbodet som er viktig for busetjing og rekruttering i Sogn.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/QrmVaR/trine-57-blir-ny-toppsjef-i-helse-foerde",
+      "publisert": null,
+      "tema": [
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Sogn",
+        "Vestland"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "tittel"
+    },
+    {
+      "utgave": "2026-12-11",
+      "lagt_til": "2026-12-11T05:46:00Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": "2027-03-10",
+      "frist_tekst": "Kapitaldagen i Førde",
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "betalingsmur": false,
+      "id": "2026-12-11-kapitaldagen-2027-forde",
+      "tittel": "Kapitaldagen 2027 i Førde 10. mars: investorar og gründerar møtest",
+      "samandrag": "Kunnskapsparken Vestland inviterer til Kapitaldagen 10. mars 2027 på Sunnfjord Hotell i Førde. Dagen samlar investorar, gründerar og næringsleiarar til pitchar, foredrag og ein-til-ein-møte mellom investorar og gründerar. Påmelding skjer via kapitaldag.no.",
+      "kvifor": "Ein god arena for gründerar i Sogn som søkjer kapital, og relevant for oppfølginga av Grunderløftet.",
+      "kjelde": "Kunnskapsparken Vestland",
+      "url": "https://www.kpvest.no/nyheiter/kapitaldagen2027",
+      "publisert": "2026-12-10",
+      "tema": [
+        "Gründer og innovasjon"
+      ],
+      "omrade": [
+        "Vestland"
+      ],
+      "type": "Arrangement",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-11",
+      "lagt_til": "2026-12-11T05:46:00Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": "2027-01-22",
+      "frist_tekst": "Høyringsfrist farvassavgift",
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "betalingsmur": false,
+      "id": "2026-12-11-ardal-hamn-farvassavgift-hoyring",
+      "tittel": "Årdal sender ny forskrift om farvassavgift for Årdal Hamn på høyring – frist 22. januar",
+      "samandrag": "Formannskapet i Årdal vedtok 10. desember å sende ut ei ny lokal forskrift om innkrevjing av farvassavgift for Årdal Hamn på høyring. Forskrifta fører i hovudsak vidare dagens ordning, men blir tilpassa hamne- og farvasslova. Høyringsfristen er 22. januar 2027.",
+      "kvifor": "Farvassavgifta rører ved skipstrafikken til industrien i Årdal, og bedrifter som nyttar hamna kan kome med innspel.",
+      "kjelde": "Årdal kommune",
+      "url": "https://www.ardal.kommune.no/aktuelt/hoyring-lokal-forskrift-om-innkrevjing-av-farvassavgift-for-ardal-hamn.12563.aspx",
+      "publisert": "2026-12-10",
+      "tema": [
+        "Samferdsel og infrastruktur",
+        "Næringsliv og industri",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Høyring",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
       "utgave": "2026-12-10",
       "lagt_til": "2026-12-10T05:47:08Z",
       "fra_tips": false,

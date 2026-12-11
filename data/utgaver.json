@@ -965,6 +965,35 @@
       ],
       "tal_nye": 7,
       "laga": "2026-12-10T05:47:08Z"
+    },
+    {
+      "dato": "2026-12-11",
+      "nr": 35,
+      "merknad": "",
+      "viktigast": [
+        {
+          "sak": "2026-12-11-stortinget-forslag-stanse-vern-sognefjorden",
+          "tekst": "Fleirtalet på Stortinget (H, Sp, KrF og Frp) har fremja forslag om å stanse marint vern av Sognefjorden."
+        },
+        {
+          "sak": "2026-11-30-ardal-budsjett-2027-hoyring",
+          "tekst": "Frist for innspel til Årdal-budsjettet er måndag 14. desember, og for Sogndal 16. desember."
+        },
+        {
+          "sak": "2026-12-10-laerdalstunnelen-ope-i-jula",
+          "tekst": "Lærdalstunnelen er open døgnet rundt frå 19. desember til 3. januar."
+        },
+        {
+          "sak": "2026-12-11-infraplast-laerdal-ny-direktor",
+          "tekst": "Ny leiar i Infraplast vil gjere fabrikken i Lærdal til ein av dei mest attraktive arbeidsplassane i indre Sogn."
+        },
+        {
+          "sak": "2026-12-11-ardal-hamn-farvassavgift-hoyring",
+          "tekst": "Årdal har sendt ny forskrift om farvassavgift for Årdal Hamn på høyring, med frist 22. januar."
+        }
+      ],
+      "tal_nye": 5,
+      "laga": "2026-12-11T05:46:00Z"
     }
   ]
 }
