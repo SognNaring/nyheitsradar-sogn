@@ -994,6 +994,35 @@
       ],
       "tal_nye": 5,
       "laga": "2026-12-11T05:46:00Z"
+    },
+    {
+      "dato": "2026-12-14",
+      "nr": 36,
+      "merknad": "Måndagsutgåva dekkjer helga. Roleg nyheitsveke i indre Sogn.",
+      "viktigast": [
+        {
+          "sak": "2026-12-04-sogndal-budsjett-2027-hoyring",
+          "tekst": "Frist for innspel til budsjettet i Sogndal er onsdag 16. desember – Årdal-fristen går ut i dag."
+        },
+        {
+          "sak": "2026-12-04-norges-bank-rentemote-17-desember",
+          "tekst": "Noregs Bank held rentemøte torsdag 17. desember med nye prognosar."
+        },
+        {
+          "sak": "2026-12-14-porten-naeringsloggen-avviklingar",
+          "tekst": "Porten melder om fleire avviklingar enn vanleg i næringslivet i regionen."
+        },
+        {
+          "sak": "2026-12-14-vekstbedrifter-menon-investinor",
+          "tekst": "Regjeringa vil kanalisere meir kapital til vekstbedrifter gjennom Investinor etter ny Menon-kartlegging."
+        },
+        {
+          "sak": "2026-12-10-laerdalstunnelen-ope-i-jula",
+          "tekst": "Lærdalstunnelen er open døgnet rundt frå 19. desember til 3. januar."
+        }
+      ],
+      "tal_nye": 7,
+      "laga": "2026-12-14T05:46:19Z"
     }
   ]
 }

@@ -1,6 +1,208 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-14",
+      "lagt_til": "2026-12-14T05:46:19Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "betalingsmur": false,
+      "id": "2026-12-14-vekstbedrifter-menon-investinor",
+      "tittel": "Regjeringa: Noreg investerer mindre i vekstbedrifter enn nabolanda – Investinor skal få bruke meir kapital",
+      "samandrag": "Nærings- og fiskeridepartementet viser til ei Menon-kartlegging som finn at berre 3,5 prosent av nye oppstartsbedrifter med vekstpotensial har vakse vidare etter fem år. Midlar frå ordningar som blir avvikla skal gå til nye investeringar gjennom Investinor i staden for attende til staten. Næringsministeren og finansministeren møtte næringsliv og finansbransje 9. desember om korleis meir privat kapital kan nå vekstbedriftene.",
+      "kvifor": "Tilgang på risikokapital er ein flaskehals for gründerar i Sogn, og kapitalgrepa er nyttig bakgrunn for gründerarbeidet og Kapitaldagen i mars.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/norge-henger-etter-pa-investeringer-i-nye-vekstbedrifter/id3196643/",
+      "publisert": "2026-12-10",
+      "tema": [
+        "Gründer og innovasjon",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Rapport og analyse",
+      "prioritet": 2,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-14",
+      "lagt_til": "2026-12-14T05:46:19Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/8893d79f-aa27-3ea2-8f98-f4428405316a?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Kristine Haglund / Porten",
+      "betalingsmur": true,
+      "id": "2026-12-14-porten-naeringsloggen-avviklingar",
+      "tittel": "Næringsloggen i Porten: fleire verksemder blir avvikla denne gongen",
+      "samandrag": "Porten melder at det denne gongen er fleire verksemder som blir avvikla enn vanleg i oversikta over endringar i næringslivet i regionen.",
+      "kvifor": "Avviklingar og nyetableringar er ein direkte puls på næringslivet i indre Sogn og kan peike på bedrifter som treng oppfølging.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/LonBOx/denne-gongen-er-det-fleire-som-avviklar",
+      "publisert": null,
+      "tema": [
+        "Næringsliv og industri",
+        "Gründer og innovasjon"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "grunnlag": "tittel"
+    },
+    {
+      "utgave": "2026-12-14",
+      "lagt_til": "2026-12-14T05:46:19Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "betalingsmur": false,
+      "id": "2026-12-14-lofoten-overnattingsavgift",
+      "tittel": "Fem Lofot-kommunar får innføre overnattingsavgift – Vågan fekk ja tidlegare",
+      "samandrag": "Nærings- og fiskeridepartementet har godkjent planane for overnattingsavgift i Vestvågøy, Flakstad, Moskenes, Værøy og Røst, som søkte med ein felles plan. Besøksbidragslova tok til å gjelde 1. juli, og kommunane må sjølve lage plan og lokal forskrift. Vågan kan innføre avgifta frå 2027.",
+      "kvifor": "Godkjenningane viser korleis ordninga blir praktisert, og er relevant for reiselivskommunar som Aurland dersom dei vurderer besøksbidrag.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/ny-side10/id3196636/",
+      "publisert": "2026-12-10",
+      "tema": [
+        "Reiseliv",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 3,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-14",
+      "lagt_til": "2026-12-14T05:46:19Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": "2026-12-16",
+      "frist_tekst": "Endringar i TEK17 blir lagde fram",
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "betalingsmur": false,
+      "id": "2026-12-14-tek17-forenkling-byggereglar",
+      "tittel": "Regjeringa legg fram forenklingar i byggereglane (TEK17) onsdag 16. desember",
+      "samandrag": "Kommunal- og distriktsdepartementet har invitert til presentasjon av endringar i byggteknisk forskrift (TEK17) onsdag 16. desember. Innhaldet i endringane er ikkje kjent enno.",
+      "kvifor": "Enklare byggereglar kan påverke kostnader for bustad- og næringsbygg, som er viktig for tilflytting og etableringar i Sogn.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/presenterer-endringar-i-byggereglane/id3196761/",
+      "publisert": null,
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Arrangement",
+      "prioritet": 3,
+      "grunnlag": "tittel"
+    },
+    {
+      "utgave": "2026-12-14",
+      "lagt_til": "2026-12-14T05:46:19Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/fdd022a8-57d2-3b7c-ac7c-47fb9aa7a19d?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Kristian Tangen / Porten",
+      "betalingsmur": true,
+      "id": "2026-12-14-roset-trafikkskule-sogndal",
+      "tittel": "Roset Trafikkskule vurderer å tilby køyretimar i Sogndal",
+      "samandrag": "Jan Harald Roset, dagleg leiar og trafikklærar i Roset Trafikkskule AS, opnar for å tilby køyretimar i Sogndal dersom nok elevar melder seg.",
+      "kvifor": "Ei lokal verksemd som vil utvide tilbodet over fjorden er eit døme på vekst som styrkjer tenestetilbodet i regionen.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/dJlB2B/jan-harald-vil-utvide-over-fjorden",
+      "publisert": null,
+      "tema": [
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Sogndal",
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-14",
+      "lagt_til": "2026-12-14T05:46:19Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "betalingsmur": true,
+      "id": "2026-12-14-ardalsenteret-julehandel",
+      "tittel": "Porten: Slik går julehandelen på Årdalsenteret når netthandelen utfordrar",
+      "samandrag": "Porten har sett på korleis det går med julehandelen på Årdalsenteret, der netthandelen utfordrar dei lokale butikkane.",
+      "kvifor": "Handelslekkasje til nett rører ved sentrumsutviklinga og handelsnæringa i Årdal.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/Xo8Xrm/netthandelen-utfordrar-foer-jul-slik-gjekk-det-med-aardalsenteret",
+      "publisert": null,
+      "tema": [
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "tittel"
+    },
+    {
+      "utgave": "2026-12-14",
+      "lagt_til": "2026-12-14T05:46:19Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "betalingsmur": false,
+      "id": "2026-12-14-vik-broyteavtalar-2026-2029",
+      "tittel": "Vik har inngått nye brøyteavtalar med lokale entreprenørar for 2026–2029",
+      "samandrag": "Vik kommune har signert nye avtalar om vinterdrift på kommunale vegar for 2026–2029. Skogheim Entreprenørservice (Fresvik), Harbakk Anlegg (Feios), Stokkebø Maskin (Vangsnes) og John Halset (Arnafjord) har fått kontraktane, medan kommunen sjølv tek Vik sentrum.",
+      "kvifor": "Kommunale rammeavtalar gir lokale entreprenørar stabile oppdrag, og vinterdrifta er viktig for næringstransporten i Vik.",
+      "kjelde": "Vik kommune",
+      "url": "https://www.vik.kommune.no/aktuelt/nye-broyteavtalar-for-vik-kommune-2026-2029.6926.aspx",
+      "publisert": "2026-12-11",
+      "tema": [
+        "Samferdsel og infrastruktur",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Vik"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
       "utgave": "2026-12-11",
       "lagt_til": "2026-12-11T05:46:00Z",
       "fra_tips": false,
@@ -142,7 +344,12 @@
       "nemner_sn": false,
       "frist": "2027-01-22",
       "frist_tekst": "Høyringsfrist farvassavgift",
-      "relaterte": [],
+      "relaterte": [
+        {
+          "kjelde": "Porten",
+          "url": "https://www.porten.no/nyheiter/n/8P6ymQ/opnar-for-prisauke-i-aardal-hamn"
+        }
+      ],
       "bilete": null,
       "bilete_kreditering": null,
       "betalingsmur": false,
