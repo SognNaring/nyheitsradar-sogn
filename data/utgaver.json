@@ -1023,6 +1023,35 @@
       ],
       "tal_nye": 7,
       "laga": "2026-12-14T05:46:19Z"
+    },
+    {
+      "dato": "2026-12-15",
+      "nr": 37,
+      "merknad": "Stille dag i indre Sogn – kommunebudsjetta pregar veka.",
+      "viktigast": [
+        {
+          "sak": "2026-12-15-gaupnegrandane-reguleringsplan-klagefrist",
+          "tekst": "Reguleringsplanen for datasentertomta på Gaupnegrandane er kunngjort – klagefristen er 9. januar."
+        },
+        {
+          "sak": "2026-12-04-sogndal-budsjett-2027-hoyring",
+          "tekst": "Frist for innspel til budsjettet i Sogndal er i morgon, onsdag 16. desember."
+        },
+        {
+          "sak": "2026-12-15-kommunestyre-budsjett-17-desember",
+          "tekst": "Lærdal, Luster og Vik held kommunestyremøte torsdag 17. desember."
+        },
+        {
+          "sak": "2026-12-04-norges-bank-rentemote-17-desember",
+          "tekst": "Norges Bank set renta same dag, torsdag 17. desember, med nye prognosar."
+        },
+        {
+          "sak": "2026-12-15-budsjettavtale-rammetilskot-vestland",
+          "tekst": "Budsjettavtalen gir kommunane i Vestland 222 millionar meir i rammetilskot."
+        }
+      ],
+      "tal_nye": 6,
+      "laga": "2026-12-15T05:46:01Z"
     }
   ]
 }

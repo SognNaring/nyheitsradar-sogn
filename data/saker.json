@@ -1,6 +1,195 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-15",
+      "lagt_til": "2026-12-15T05:46:01Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": "2027-01-09",
+      "frist_tekst": "Klagefrist Gaupnegrandane",
+      "relaterte": [
+        {
+          "kjelde": "Porten",
+          "url": "https://www.porten.no/nyheiter/i/wdej04/klagar-paa-datasenter-vedtak-meiner-det-er-ugyldig"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "betalingsmur": false,
+      "publisert": null,
+      "kvifor": "Klagerunden avgjer kor fort datasenterprosjektet i Gaupne kan gå vidare, og Naturvernforbundet har alt varsla at dei meiner vedtaket er ugyldig.",
+      "id": "2026-12-15-gaupnegrandane-reguleringsplan-klagefrist",
+      "tittel": "Luster kunngjer reguleringsplanen for Gaupnegrandane – klagefrist 9. januar",
+      "samandrag": "Luster kommune har kunngjort at kommunestyret eigengodkjende detaljreguleringa for Gaupnegrandane (planID 2021005) 12. november, sak 74/26. Klagefristen er forlengd til 9. januar 2027 på grunn av jula. Gaupnegrandane er området der Sogn Utvikling planlegg Gaupne Datapark.",
+      "kjelde": "Luster kommune",
+      "url": "https://www.luster.kommune.no/nyheiter/reguleringsplan.13622.aspx",
+      "tema": [
+        "Næringsliv og industri",
+        "Energi og kraft",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-15",
+      "lagt_til": "2026-12-15T05:46:01Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": "2026-12-17",
+      "frist_tekst": "Kommunestyremøte",
+      "relaterte": [
+        {
+          "kjelde": "Vik kommune",
+          "url": "https://www.vik.kommune.no/aktuelt/vik-kommunestyre-held-mote-17-12-2026.6925.aspx"
+        },
+        {
+          "kjelde": "Luster kommune",
+          "url": "https://www.luster.kommune.no/nyheiter/kommunestyremote.13620.aspx"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "betalingsmur": false,
+      "publisert": "2026-12-11",
+      "kvifor": "Desembermøta er der budsjettet for 2027 normalt blir vedteke, og vedtaka legg rammene for næringsretta midlar og tenester i kommunane.",
+      "id": "2026-12-15-kommunestyre-budsjett-17-desember",
+      "tittel": "Kommunestyra i Lærdal, Luster og Vik møtest torsdag 17. desember",
+      "samandrag": "Lærdal kommunestyre møtest kl. 10 i Lærdal rådhus, Vik kommunestyre kl. 10 på Blix hotell og Luster kommunestyre kl. 11 i rådhuset i Gaupne, alle 17. desember. Saklistene ligg i innsynsløysingane til kommunane, og møta blir strøymde.",
+      "kjelde": "Lærdal kommune",
+      "url": "https://laerdal.kommune.no/aktuelt/kommunestyremote-torsdag-17-desember-2026.6021.aspx",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Lærdal",
+        "Luster",
+        "Vik"
+      ],
+      "type": "Arrangement",
+      "prioritet": 2,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-15",
+      "lagt_til": "2026-12-15T05:46:01Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "betalingsmur": false,
+      "publisert": "2026-12-14",
+      "kvifor": "Grunnskuletilskotet per skule slår særleg godt ut for små distriktskommunar, og det kan gi litt meir handlingsrom i budsjetta som blir vedtekne denne veka.",
+      "id": "2026-12-15-budsjettavtale-rammetilskot-vestland",
+      "tittel": "Budsjettavtalen gir kommunane i Vestland 222 millionar meir i rammetilskot",
+      "samandrag": "Statsforvaltaren i Vestland skriv at budsjettavtalen for 2027 aukar rammetilskotet til kommunane i fylket med 222,1 millionar kroner, 1,7 milliardar på landsbasis. Grunnskuletilskotet blir 1 million kroner per skule, og 762 millionar blir fordelte som likt tilskot per innbyggjar. Innslagspunktet for ressurskrevjande tenester aukar ikkje meir enn lønsveksten.",
+      "kjelde": "Statsforvaltaren i Vestland",
+      "url": "https://www.statsforvalteren.no/nn/vestland/kommune-og-tenesteaktor/kommuneokonomi/nyheiter/2026/12/budsjettavtalen-for-2027-verkar-inn-pa-rammetilskotet-til-kommunane/",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Vestland",
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 2,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-15",
+      "lagt_til": "2026-12-15T05:46:01Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/dd540f13-604a-38c8-9f47-1ace935a93e5?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten",
+      "betalingsmur": true,
+      "publisert": null,
+      "kvifor": "Ei stram kommuneøkonomi i Luster kan påverke næringsretta tiltak og tenester når budsjettet skal vedtakast 17. desember.",
+      "id": "2026-12-15-luster-okonomisjef-raudt-lys",
+      "tittel": "Berre overskrift: Økonomisjefen i Luster åtvarar mot «eit raudt lys»",
+      "samandrag": "Porten melder at økonomisjefen i Luster åtvara med orda «eit raudt lys». Biletteksten viser til formannskapsmøtet 9. desember. Saka er bak betalingsmur, og berre overskrifta er lesen.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/LonVbp/oekonomisjefen-aatvara-eit-raudt-lys",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "tittel"
+    },
+    {
+      "utgave": "2026-12-15",
+      "lagt_til": "2026-12-15T05:46:01Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/6d0e2988-bd78-3bd2-998a-92f0f6ff4f6b?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten",
+      "betalingsmur": true,
+      "publisert": null,
+      "kvifor": "Gjeld det regionsamarbeidet i Sogn, rører det ved korleis regionen står saman i saker som er viktige for næringslivet.",
+      "id": "2026-12-15-lustraordforar-skjerpa-samarbeid",
+      "tittel": "Berre overskrift: Lustraordføraren meiner samarbeidet må skjerpast for å få gjennomslag",
+      "samandrag": "Porten melder at ordførar Andreas Wollnick Wiese (Sp) i Luster meiner ein må skjerpe samarbeidet, og at ein elles får «null gjennomslag». Kva samarbeid det gjeld, går ikkje fram av det som er ope. Saka er bak betalingsmur.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/3B9rmq/faar-null-gjennomslag-om-me-held-fram-slik",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Luster",
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "tittel"
+    },
+    {
+      "utgave": "2026-12-15",
+      "lagt_til": "2026-12-15T05:46:01Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/d47e4957-c0ba-3abb-bc05-f3aad133501c?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Karoline Guldbæk / Porten",
+      "betalingsmur": true,
+      "publisert": null,
+      "kvifor": "Budsjettprioriteringane i Årdal påverkar kultur- og fritidstilbodet, som er ein del av kva som gjer kommunen attraktiv for arbeidstakarar.",
+      "id": "2026-12-15-ardal-raudt-budsjettkrav-kultur",
+      "tittel": "Årdal Raudt vil ha meir til eldre, ungdom og kulturliv i budsjettet",
+      "samandrag": "Nils Arild Hallanger og Årdal Raudt stiller fleire krav til kommunestyret før budsjettet for neste år blir vedteke, med meir pengar til eldre, ungdom og kulturliv. Saka er bak betalingsmur, og berre ingressen er lesen.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/xJ4PVl/tydeleg-fraa-raudt-vil-ha-meir-til-eldre-ungdom-og-kulturliv",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Kultur og arrangement"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 3,
+      "grunnlag": "ingress"
+    },
+    {
       "utgave": "2026-12-14",
       "lagt_til": "2026-12-14T05:46:19Z",
       "fra_tips": false,
