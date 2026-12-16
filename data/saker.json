@@ -1,6 +1,123 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-16",
+      "lagt_til": "2026-12-16T05:46:10Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "relaterte": [],
+      "betalingsmur": true,
+      "id": "2026-12-16-hvl-universitet-krav",
+      "tittel": "Sakkunnig komité: HVL oppfyller ikkje alle krava for å bli universitet",
+      "samandrag": "Ein sakkunnig komité meiner Høgskulen på Vestlandet oppfyller mange av krava for universitetsstatus, men ikkje kravet om stabil internasjonal forsking av høg kvalitet. Rektor Gunnar Yttri kallar vurderinga svært skuffande. HVL har frist 15. januar til å svare, og NOKUT-styret skal etter planen avgjere saka 10. mars 2027.",
+      "kvifor": "Universitetsstatus for HVL, med campus i Sogndal, rører ved rekruttering av studentar, forskarar og kompetanse til næringslivet i Sogn.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/oM66lV/oppfyller-ikkje-krava-ei-veldig-skuffande-vurdering",
+      "publisert": "2026-12-15",
+      "tema": [
+        "Kompetanse og arbeidsliv",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Sogndal",
+        "Vestland"
+      ],
+      "type": "Nyheit",
+      "prioritet": 1,
+      "grunnlag": "ingress",
+      "frist": "2027-01-15",
+      "frist_tekst": "HVL sitt svar til NOKUT",
+      "bilete": "https://vcdn.polarismedia.no/412ca446-86c0-377e-aec4-5d3f2d9cf133?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Arkiv / Porten"
+    },
+    {
+      "utgave": "2026-12-16",
+      "lagt_til": "2026-12-16T05:46:10Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "relaterte": [],
+      "betalingsmur": true,
+      "id": "2026-12-16-hydro-ardal-historisk-rekord",
+      "tittel": "Hydro går mot historisk produksjonsrekord – Årdal er eitt av fem verk som bidreg",
+      "samandrag": "Porten melder at Hydro går mot historisk rekord i 2026, og at aluminiumsverket i Øvre Årdal er eitt av dei fem norske verka som bidreg til produksjonsrekorden. Saka er bak betalingsmur.",
+      "kvifor": "Rekorddrift ved Hydro Årdal styrkjer den største industriarbeidsplassen i indre Sogn og leverandørane rundt verket.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/Vx19Jl/hydro-mot-historisk-rekord",
+      "publisert": null,
+      "tema": [
+        "Næringsliv og industri",
+        "Energi og kraft"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "grunnlag": "ingress",
+      "frist": null,
+      "frist_tekst": null,
+      "bilete": "https://vcdn.polarismedia.no/bd8b4d6b-cff1-31aa-bbdb-0f5471656167?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten"
+    },
+    {
+      "utgave": "2026-12-16",
+      "lagt_til": "2026-12-16T05:46:10Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "relaterte": [],
+      "betalingsmur": true,
+      "id": "2026-12-16-vegar-opnar-for-jul-rv52",
+      "tittel": "Vegar opnar att for trafikk før jul – mellom anna rv. 52",
+      "samandrag": "Porten skriv om vegar som blir opna for trafikk igjen i juleperioden, med rv. 52 over Hemsedalsfjellet som eitt av døma. Rv. 52 har hatt lange daglege stengingar fram mot jul på grunn av sprengingsarbeid.",
+      "kvifor": "Rv. 52 er ein viktig aust–vest-korridor for transport og reiseliv inn til indre Sogn.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/dJmnAA/heim-til-jul-her-opnar-dei-for-trafikken",
+      "publisert": null,
+      "tema": [
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Sogn",
+        "Vestland"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "ingress",
+      "frist": null,
+      "frist_tekst": null,
+      "bilete": "https://vcdn.polarismedia.no/080ac5b5-df04-37b6-9a8a-51103a4c6bee?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Statens vegvesen / Porten"
+    },
+    {
+      "utgave": "2026-12-16",
+      "lagt_til": "2026-12-16T05:46:10Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "relaterte": [],
+      "betalingsmur": true,
+      "id": "2026-12-16-ardal-matvogn-torget-leige",
+      "tittel": "Thai-matvogn ber Årdal kommune om fast månadsleige på torget",
+      "samandrag": "Suriyo Thai Kitchen AS har bede Årdal kommune vurdere fast månadsleige for ein plass på torget i Øvre Årdal i sommarmånadene.",
+      "kvifor": "Saka viser korleis kommunale vilkår for torg og uteareal påverkar små matgründerar i Sogn.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/oM66xa/matvogna-ber-om-fast-maanadsleige-paa-torget",
+      "publisert": null,
+      "tema": [
+        "Gründer og innovasjon",
+        "Mat, drikke og landbruk"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "ingress",
+      "frist": null,
+      "frist_tekst": null,
+      "bilete": "https://vcdn.polarismedia.no/9d5d10f9-65bc-3b20-aa03-622c955b7d72?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Karoline Guldbæk / Porten"
+    },
+    {
       "utgave": "2026-12-15",
       "lagt_til": "2026-12-15T05:46:01Z",
       "fra_tips": false,
@@ -2250,6 +2367,10 @@
         {
           "kjelde": "Norges Bank – rentemøte 17. desember",
           "url": "https://www.norges-bank.no/en/news-events/calendar/policy-rate-decisions/26-12-17/"
+        },
+        {
+          "kjelde": "Norges Bank",
+          "url": "https://www.norges-bank.no/en/news-events/news/Press-releases/2026/2026-12-10-regional-network/"
         }
       ],
       "bilete": null,

@@ -1052,6 +1052,35 @@
       ],
       "tal_nye": 6,
       "laga": "2026-12-15T05:46:01Z"
+    },
+    {
+      "dato": "2026-12-16",
+      "nr": 38,
+      "merknad": "Rolege dagar før jul – rentemøte og kommunestyre torsdag.",
+      "viktigast": [
+        {
+          "sak": "2026-12-16-hvl-universitet-krav",
+          "tekst": "HVL fekk nei frå sakkunnig komité på eitt av krava til universitetsstatus – NOKUT avgjer i mars."
+        },
+        {
+          "sak": "2026-12-04-norges-bank-rentemote-17-desember",
+          "tekst": "Norges Bank set renta i morgon, torsdag 17. desember, med nye prognosar."
+        },
+        {
+          "sak": "2026-12-15-kommunestyre-budsjett-17-desember",
+          "tekst": "Lærdal, Luster og Vik vedtek budsjett for 2027 i kommunestyra torsdag."
+        },
+        {
+          "sak": "2026-12-16-hydro-ardal-historisk-rekord",
+          "tekst": "Hydro går mot produksjonsrekord i 2026, med Årdal som ein av bidragsytarane."
+        },
+        {
+          "sak": "2026-12-15-gaupnegrandane-reguleringsplan-klagefrist",
+          "tekst": "Klagefristen for reguleringsplanen på datasentertomta i Gaupne er 9. januar."
+        }
+      ],
+      "tal_nye": 4,
+      "laga": "2026-12-16T05:46:10Z"
     }
   ]
 }
