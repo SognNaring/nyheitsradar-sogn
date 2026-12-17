@@ -1081,6 +1081,35 @@
       ],
       "tal_nye": 4,
       "laga": "2026-12-16T05:46:10Z"
+    },
+    {
+      "dato": "2026-12-17",
+      "nr": 39,
+      "merknad": "Rolege dagar før jul – rentemøte og kommunestyre i dag.",
+      "viktigast": [
+        {
+          "sak": "2026-12-04-norges-bank-rentemote-17-desember",
+          "tekst": "Norges Bank kunngjer rentebeslutninga i dag kl. 10, med nye prognosar."
+        },
+        {
+          "sak": "2026-12-17-sogndal-kommuneplan-arealdel-2-hoyring",
+          "tekst": "Arealdelen til kommuneplanen i Sogndal er på ny høyring – frist for innspel 8. februar."
+        },
+        {
+          "sak": "2026-12-15-kommunestyre-budsjett-17-desember",
+          "tekst": "Kommunestyra vedtek budsjett for 2027 i dag."
+        },
+        {
+          "sak": "2026-12-17-ardal-utvikling-handlingsplan-2027",
+          "tekst": "Årdal Utvikling vil satse på bustad og tilflyttarar i 2027, ikkje berre jobbar."
+        },
+        {
+          "sak": "2026-12-15-gaupnegrandane-reguleringsplan-klagefrist",
+          "tekst": "Klagefristen for reguleringsplanen på datasentertomta i Gaupne er 9. januar."
+        }
+      ],
+      "tal_nye": 4,
+      "laga": "2026-12-17T05:45:24Z"
     }
   ]
 }

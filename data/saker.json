@@ -1,6 +1,122 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-17",
+      "lagt_til": "2026-12-17T05:45:24Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "relaterte": [],
+      "frist": "2027-02-08",
+      "frist_tekst": "Høyringsfrist arealdelen Sogndal",
+      "bilete": null,
+      "bilete_kreditering": null,
+      "publisert": "2026-12-16",
+      "kvifor": "Arealdelen avgjer kvar det kan byggjast næring, bustader og reiselivsanlegg i Sogndal dei neste åra, og bedrifter med arealbehov bør sjå over planen før fristen.",
+      "id": "2026-12-17-sogndal-kommuneplan-arealdel-2-hoyring",
+      "tittel": "Arealdelen til kommuneplanen i Sogndal ute på ny høyring – frist 8. februar",
+      "samandrag": "Sogndal kommune har lagt arealdelen av kommuneplanen ut til andre gongs høyring og offentleg ettersyn, etter vedtak i formannskapet 22. oktober. Høyringa omfattar plankart, føresegner, planomtale, konsekvensutgreiing og ROS-analyse. Fristen for innspel er 8. februar 2027.",
+      "kjelde": "Sogndal kommune",
+      "url": "https://www.sogndal.kommune.no/kunngjeringar/2026-12-16-kunngjering-kommuneplanen-arealdelen-til-2.-hoyring-off.ettersyn",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Sogndal"
+      ],
+      "type": "Høyring",
+      "prioritet": 1,
+      "betalingsmur": false,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-17",
+      "lagt_til": "2026-12-17T05:45:24Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "relaterte": [],
+      "frist": null,
+      "frist_tekst": null,
+      "bilete": "https://vcdn.polarismedia.no/4267d4cc-70a0-32b9-8cf2-c89a703ba521?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Sara Lie Hegre / Porten",
+      "publisert": null,
+      "kvifor": "Arbeidet med bustad og mottak av tilflyttarar i Årdal heng tett saman med Sogn Næring sitt arbeid med attraktivitet og rekruttering i regionen.",
+      "id": "2026-12-17-ardal-utvikling-handlingsplan-2027",
+      "tittel": "Årdal Utvikling vil ha fleire til å bli: handlingsplanen for 2027 ser forbi jobbane",
+      "samandrag": "Handlingsplanen til Årdal Utvikling for 2027 skal leggje vekt på fleire arbeidsplassar, bustader for innbyggjarane og hjelp til nytilflytte, skriv Porten. Saka er bak betalingsmur.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/R19VRA/jobb-aaleine-er-ikkje-nok-slik-vil-dei-faa-folk-til-aa-bli",
+      "tema": [
+        "Kompetanse og arbeidsliv",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": true,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-17",
+      "lagt_til": "2026-12-17T05:45:24Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "relaterte": [],
+      "frist": null,
+      "frist_tekst": null,
+      "bilete": "https://vcdn.polarismedia.no/caf72f03-041e-3f43-8191-6e06cd177444?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten",
+      "publisert": null,
+      "kvifor": "Nye kommunale ordningar i Luster kan vere aktuelle for bedrifter og gründerar – verdt å følgje med på i budsjettvedtaket.",
+      "id": "2026-12-17-luster-formannskap-million-ny-ordning",
+      "tittel": "Luster formannskap vil setje av éin million kroner til ei ny ordning",
+      "samandrag": "Formannskapet i Luster vil setje av ein million kroner til ei ny ordning, melder Porten frå møtet 9. desember. Kva ordninga går ut på, går ikkje fram av det som er ope tilgjengeleg.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/Xo6w1r/vil-setja-av-ein-million-til-ny-ordning",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "tittel"
+    },
+    {
+      "utgave": "2026-12-17",
+      "lagt_til": "2026-12-17T05:45:24Z",
+      "fra_tips": false,
+      "nemner_sn": false,
+      "relaterte": [],
+      "frist": null,
+      "frist_tekst": null,
+      "bilete": null,
+      "bilete_kreditering": null,
+      "publisert": null,
+      "kvifor": "Reiselivet i Sogn, særleg cruise og Flåm, står midt i klimaomstillinga, og tilrådingane kan prege rammevilkåra framover.",
+      "id": "2026-12-17-vestlandsforsking-tourrisk-klimaomstilling-reiseliv",
+      "tittel": "Vestlandsforsking samanfattar TourRisk: klimaomstilling og verdiskaping i reiselivet",
+      "samandrag": "Vestlandsforsking har gitt ut ein rapport av Kristin Løseth og Synnøve S. Beitnes som oppsummerer resultata frå forskingsprosjektet TourRisk (2021–2025) om klimaomstilling i norsk reiseliv. Rapporten gir òg politikktilrådingar om utslepp frå reiselivet.",
+      "kjelde": "Vestlandsforsking",
+      "url": "https://www.vestforsk.no/nn/publication/01a27e654907-6ae2a297-023e-47e6-810e-64b9024fd4f0",
+      "tema": [
+        "Reiseliv",
+        "Natur, klima og fjord"
+      ],
+      "omrade": [
+        "Nasjonalt",
+        "Vestland"
+      ],
+      "type": "Rapport og analyse",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "ingress"
+    },
+    {
       "utgave": "2026-12-16",
       "lagt_til": "2026-12-16T05:46:10Z",
       "fra_tips": false,
