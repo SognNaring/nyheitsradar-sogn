@@ -1110,6 +1110,31 @@
       ],
       "tal_nye": 4,
       "laga": "2026-12-17T05:45:24Z"
+    },
+    {
+      "dato": "2026-12-18",
+      "nr": 40,
+      "merknad": "Ein roleg fredag – renta står fast, og fleire fristar nærmar seg i januar.",
+      "viktigast": [
+        {
+          "sak": "2026-12-18-norges-bank-held-renta-4-5",
+          "tekst": "Norges Bank held renta på 4,5 prosent og utelukkar ikkje ein ny auke – neste møte 21. januar."
+        },
+        {
+          "sak": "2026-12-15-gaupnegrandane-reguleringsplan-klagefrist",
+          "tekst": "Klagefristen for reguleringsplanen for Gaupnegrandane er 9. januar."
+        },
+        {
+          "sak": "2026-12-17-sogndal-kommuneplan-arealdel-2-hoyring",
+          "tekst": "Arealdelen til kommuneplanen i Sogndal er ute på ny høyring – frist 8. februar."
+        },
+        {
+          "sak": "2026-12-18-porten-naeringsloggen-nye-og-fusjonar",
+          "tekst": "Næringsloggen viser nye føretak og fleire fusjonar i indre Sogn."
+        }
+      ],
+      "tal_nye": 4,
+      "laga": "2026-12-18T05:46:12Z"
     }
   ]
 }

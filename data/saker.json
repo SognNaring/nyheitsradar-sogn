@@ -1,6 +1,133 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-18",
+      "lagt_til": "2026-12-18T05:46:12Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": "2027-01-21",
+      "frist_tekst": "Neste rentemøte",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Norges Bank – Regionalt nettverk 4/2026",
+          "url": "https://www.norges-bank.no/aktuelt/publikasjoner/Regionalt-nettverk/2026/4-2026/"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "publisert": "2026-12-17",
+      "id": "2026-12-18-norges-bank-held-renta-4-5",
+      "tittel": "Norges Bank held styringsrenta på 4,5 prosent – opnar for ein ny auke",
+      "samandrag": "Norges Bank heldt renta uendra på 4,5 prosent. Rentebana er litt høgare enn i september, og renta er venta å liggje litt over dagens nivå ei tid før ho gradvis går ned. Banken peikar på høg kostnadsvekst i bedriftene, svakare krone og høgare straumprisar. Neste rentemøte er 21. januar 2027.",
+      "kvifor": "Høg rente over lengre tid aukar kostnadene for bedrifter og gründerar som treng lån til investeringar i Sogn.",
+      "kjelde": "Norges Bank",
+      "url": "https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-12-17-rente/",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-18",
+      "lagt_til": "2026-12-18T05:46:12Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/607f3fa6-0584-3af4-b229-c2e06eb5f42d?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Sara Lie Hegre / Porten",
+      "publisert": null,
+      "id": "2026-12-18-porten-naeringsloggen-nye-og-fusjonar",
+      "tittel": "Næringsloggen i Porten: nye føretak og fleire fusjonar i indre Sogn",
+      "samandrag": "Porten si næringslogg samlar dei siste endringane i føretaksregistera i kommunane. Denne gongen kjem det til nye føretak, medan fleire andre går saman i fusjonar.",
+      "kvifor": "Oversikta viser kven som startar opp og omorganiserer, og er nyttig for å fange opp gründerar og bedrifter Sogn Næring kan følgje opp.",
+      "kjelde": "Porten",
+      "url": "https://porten.no/nyheiter/n/4Ezz0g/nye-startar-og-fleire-slaar-seg-saman",
+      "tema": [
+        "Næringsliv og industri",
+        "Gründer og innovasjon"
+      ],
+      "omrade": [
+        "Årdal",
+        "Lærdal",
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-18",
+      "lagt_til": "2026-12-18T05:46:12Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/314d53f6-0f30-45db-9dfa-4db6cb481d82?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten",
+      "publisert": null,
+      "id": "2026-12-18-ardal-pedagogmangel-barnehage",
+      "tittel": "Utdanningsforbundet i Årdal varslar pedagogmangel i barnehagane og vil ha særtiltak i 2027",
+      "samandrag": "Utdanningsforbundet Årdal slår alarm om mangel på barnehagelærarar og ber politikarane om særtiltak i budsjettet for 2027.",
+      "kvifor": "Barnehagetilbodet er avgjerande for å rekruttere og halde på arbeidstakarar til verksemdene i Årdal.",
+      "kjelde": "Porten",
+      "url": "https://porten.no/nyheiter/n/nLw14Q/slaar-alarm-om-alvorleg-barnehagekrise",
+      "tema": [
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-18",
+      "lagt_til": "2026-12-18T05:46:12Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Årdal kommune",
+          "url": "https://www.ardal.kommune.no/aktuelt/arets-ardol-arets-kulturpris-og-ungdommens-kulturstipend-2026.12592.aspx"
+        }
+      ],
+      "bilete": "https://www.sogndal.kommune.no/images/200.4ecfc9cb1a273fd6a261d32/1797507164835/Kulturpris%20Tiberlid.jpg",
+      "bilete_kreditering": "Mariann Skau / Sogndal kommune",
+      "publisert": "2026-12-17",
+      "id": "2026-12-18-kulturprisar-sogndal-ardal",
+      "tittel": "Kulturprisane delte ut: Rune Timberlid i Sogndal, Joacim Styve i Årdal",
+      "samandrag": "Sogndal kommune gav kulturprisen for 2026 til journalist og forfattar Rune Timberlid for formidling av lokal kulturhistorie gjennom bøker, foredrag og guida turar. I Årdal fekk musikar Joacim Styve kulturprisen, og Seimsdal Ungdomslag vart kåra til Årets Årdøl.",
+      "kvifor": "Kulturformidling og lokale arrangement som Påskerock er ein del av det som gjer Sogn attraktivt for tilflyttarar og besøkande.",
+      "kjelde": "Sogndal kommune",
+      "url": "https://www.sogndal.kommune.no/aktuelt/2026-12-17-kulturprisen-2026-til-rune-timberlid",
+      "tema": [
+        "Kultur og arrangement"
+      ],
+      "omrade": [
+        "Sogndal",
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
       "utgave": "2026-12-17",
       "lagt_til": "2026-12-17T05:45:24Z",
       "fra_tips": false,
