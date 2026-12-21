@@ -1135,6 +1135,35 @@
       ],
       "tal_nye": 4,
       "laga": "2026-12-18T05:46:12Z"
+    },
+    {
+      "dato": "2026-12-21",
+      "nr": 41,
+      "merknad": "Måndagsutgåva dekkjer helga. Stille veke før jul med få nye saker.",
+      "viktigast": [
+        {
+          "sak": "2026-12-21-hydro-ardal-elektrolyse-rekord-igjen",
+          "tekst": "Hydro Årdal går mot ny rekord i elektrolysen for andre år på rad – gode tider på verket."
+        },
+        {
+          "sak": "2026-12-21-luster-startlan-35-millionar",
+          "tekst": "Luster aukar startlånramma til 35 millionar – eit grep for bustad og rekruttering."
+        },
+        {
+          "sak": "2026-12-21-nav-ledigheit-desember-aurland",
+          "tekst": "Ledigheita i Vestland er nede i 1,6 prosent, men Aurland ligg på 2,6."
+        },
+        {
+          "sak": "2026-12-15-gaupnegrandane-reguleringsplan-klagefrist",
+          "tekst": "Klagefristen for reguleringsplanen for Gaupnegrandane (datasenter) er 9. januar."
+        },
+        {
+          "sak": "2026-12-21-miljodirektoratet-tilskot-natur-klima",
+          "tekst": "Første frist for natur- og klimatilskot frå Miljødirektoratet er 15. januar."
+        }
+      ],
+      "tal_nye": 6,
+      "laga": "2026-12-21T05:47:25Z"
     }
   ]
 }

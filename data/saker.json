@@ -1,6 +1,189 @@
 {
   "saker": [
     {
+      "utgave": "2026-12-21",
+      "lagt_til": "2026-12-21T05:47:25Z",
+      "betalingsmur": true,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Porten: Hydro mot historisk rekord",
+          "url": "https://www.porten.no/nyheiter/n/Vx19Jl/hydro-mot-historisk-rekord"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/ded81397-6db0-3043-9fda-f4c187943461?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten",
+      "publisert": null,
+      "id": "2026-12-21-hydro-ardal-elektrolyse-rekord-igjen",
+      "tittel": "Hydro Årdal på veg mot ny produksjonsrekord i elektrolysen for andre år på rad",
+      "samandrag": "Hydro Årdal ligg an til å setje ny produksjonsrekord i elektrolysen for andre året på rad. Høge aluminiumsprisar og betre utnytting av anlegga gjer dei ekstra tonna særleg verdifulle. Ordføraren markerte rekorden saman med leiinga ved verket denne veka.",
+      "kvifor": "Gode tider på verket styrkjer heile leverandørkjeda i Årdal og gir eit godt utgangspunkt for omstillings- og attraktivitetsarbeidet.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/i/Br3w3E/det-gaar-godt-paa-verket-no-legg-dei-lista-endaa-hoegare",
+      "tema": [
+        "Næringsliv og industri",
+        "Energi og kraft"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "grunnlag": "ingress"
+    },
+    {
+      "utgave": "2026-12-21",
+      "lagt_til": "2026-12-21T05:47:25Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "publisert": null,
+      "id": "2026-12-21-luster-startlan-35-millionar",
+      "tittel": "Luster aukar ramma for startlån til 35 millionar kroner frå 2027",
+      "samandrag": "Luster kommune vil setje av opptil 35 millionar kroner til startlån frå 2027, mot 20 millionar i dag. Målet er at fleire skal kunne kjøpe, byggje eller tilpasse bustad i kommunen, mellom anna førstegongskjøparar og barnefamiliar. Ordføraren kallar det ei historisk satsing.",
+      "kvifor": "Lettare tilgang til bustad gjer det enklare for bedrifter i Luster å rekruttere og halde på tilsette.",
+      "kjelde": "Luster kommune",
+      "url": "https://www.luster.kommune.no/nyheiter/startlan-auka-ramme.13652.aspx",
+      "tema": [
+        "Kompetanse og arbeidsliv",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 2,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-21",
+      "lagt_til": "2026-12-21T05:47:25Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null,
+      "publisert": "2026-12-18",
+      "id": "2026-12-21-nav-ledigheit-desember-aurland",
+      "tittel": "Nesten 500 færre heilt ledige i Vestland – Aurland blant kommunane med høgast ledigheit",
+      "samandrag": "Nav Vestland melder 5655 heilt ledige i desember, 1,6 prosent av arbeidsstyrken, mot 1,8 prosent for eitt år sidan. Talet på ledige stillingar har auka til 3083, flest innan helse og omsorg, bygg og industri. Aurland har 2,6 prosent ledigheit, nest høgast i fylket. Ny prognose for 2027 kjem i januar.",
+      "kvifor": "Låg ledigheit og fleire ledige stillingar betyr hard kamp om arbeidskraft, medan Aurland skil seg ut med høgare sesongledigheit i reiselivet.",
+      "kjelde": "Nav Vestland",
+      "url": "https://www.nav.no/no/lokalt/vestland/pressemeldinger/nesten-500-faerre-heilt-ledige-i-vestland",
+      "tema": [
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Vestland",
+        "Aurland"
+      ],
+      "type": "Statistikk",
+      "prioritet": 2,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-21",
+      "lagt_til": "2026-12-21T05:47:25Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": "2027-01-15",
+      "frist_tekst": "Første søknadsfrist",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://www.statsforvalteren.no/contentassets/470a455eaa6f4a1b8d84504aed3d22fd/naturrestaurering---2026-11-11---synfaring---web.jpg",
+      "bilete_kreditering": "Linda Herfindal Lien / Statsforvaltaren i Vestland",
+      "publisert": "2026-12-18",
+      "id": "2026-12-21-miljodirektoratet-tilskot-natur-klima",
+      "tittel": "Søk tilskot til natur- og klimatiltak – nytt klima- og naturprogram på 283 millionar",
+      "samandrag": "Statsforvaltaren i Vestland minner om at det er ope for søknader om tilskot frå Miljødirektoratet til naturrestaurering, naturvern, villrein og eit nytt klima- og naturprogram på 283 millionar kroner, som erstattar mellom anna Klimasats. Søknadsfristen er 15. januar eller 15. februar, avhengig av ordninga.",
+      "kvifor": "Ordningane kan finansiere klima- og naturprosjekt i kommunane, også med næringsvinkel som «Villreinfjellet som verdiskapar».",
+      "kjelde": "Statsforvaltaren i Vestland",
+      "url": "https://www.statsforvalteren.no/nn/vestland/kommune-og-tenesteaktor/natur-og-miljovern/nyheiter/2026/12/sok-tilskot-til-natur-fra-miljodirektoratet/",
+      "tema": [
+        "Natur, klima og fjord",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Vestland"
+      ],
+      "type": "Utlysing",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-21",
+      "lagt_til": "2026-12-21T05:47:25Z",
+      "betalingsmur": false,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Luster kommune",
+          "url": "https://www.luster.kommune.no/nyheiter/ferje-solvorn-ornes.13653.aspx"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/8f24cf37-b482-3f04-8af0-620ebf5bc1c0?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten",
+      "publisert": "2026-12-18",
+      "id": "2026-12-21-ferje-solvorn-urnes-bil-att",
+      "tittel": "Bilferja mellom Solvorn og Urnes/Ornes er i gang att med MF Odda som erstatning",
+      "samandrag": "Frå fredag 18. desember kan bilar igjen bli med over Lustrafjorden mellom Solvorn og Urnes. Kaiane er mellombels bygde om slik at MF Odda kan gå som erstatning, medan MF Urnes framleis er ute av drift.",
+      "kvifor": "Sambandet er viktig for næringsliv, pendlarar og reiseliv rundt Urnes på austsida av Lustrafjorden.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/4EzW4R/no-kan-bilen-bli-med-over-fjorden-att",
+      "tema": [
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "heil sak"
+    },
+    {
+      "utgave": "2026-12-21",
+      "lagt_til": "2026-12-21T05:47:25Z",
+      "betalingsmur": true,
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/65f8e18f-c486-3a18-b0e8-2be4bb3b13bc?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten",
+      "publisert": null,
+      "id": "2026-12-21-erling-sande-mogleg-arvtakar",
+      "tittel": "Berre overskrift: Stortingsrepresentant Erling Sande (Sp) blir peika på som mogleg arvtakar",
+      "samandrag": "Porten skriv at Erling Sande (Sp), stortingsrepresentant frå Sogn og Fjordane, blir nemnd som mogleg arvtakar. Saka er bak betalingsmur, og berre overskrifta er lesen.",
+      "kvifor": "",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/4EzRw9/blir-peika-paa-som-mogleg-arvtakar-hyggeleg-aa-bli-nemnd",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Sogn",
+        "Nasjonalt"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "grunnlag": "tittel"
+    },
+    {
       "utgave": "2026-12-18",
       "lagt_til": "2026-12-18T05:46:12Z",
       "betalingsmur": false,
@@ -105,6 +288,10 @@
         {
           "kjelde": "Årdal kommune",
           "url": "https://www.ardal.kommune.no/aktuelt/arets-ardol-arets-kulturpris-og-ungdommens-kulturstipend-2026.12592.aspx"
+        },
+        {
+          "kjelde": "Vik kommune: Årets Vikje 2026 til Gamlekara",
+          "url": "https://www.vik.kommune.no/aktuelt/arets-vikje-2026.6935.aspx"
         }
       ],
       "bilete": "https://www.sogndal.kommune.no/images/200.4ecfc9cb1a273fd6a261d32/1797507164835/Kulturpris%20Tiberlid.jpg",
@@ -614,7 +801,12 @@
       "nemner_sn": false,
       "frist": null,
       "frist_tekst": null,
-      "relaterte": [],
+      "relaterte": [
+        {
+          "kjelde": "Regjeringa: besøksbidrag for Longyearbyen (18. desember)",
+          "url": "https://www.regjeringen.no/no/aktuelt/okt-bidrag-fra-turister-som-besoker-longyearbyen/id3197953/"
+        }
+      ],
       "bilete": null,
       "bilete_kreditering": null,
       "betalingsmur": false,
