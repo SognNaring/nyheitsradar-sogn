@@ -1,6 +1,260 @@
 {
   "saker": [
     {
+      "id": "2026-12-22-habakken-datasenter-trekt",
+      "tittel": "Utbyggjaren har trekt datasentersaka på Håbakken i Lærdal",
+      "samandrag": "Utbyggjaren har trekt saka om datasenter på Håbakken, melder Porten. Ordførar Audun Mo orienterte kort om det i kommunestyret torsdag, og det vart ikkje røysta over saka der. I utvalet skilde det éi røyst.",
+      "kvifor": "Dermed er datasenterplanen teken av bordet i denne omgangen, og spørsmålet om kva næringsarealet på Håbakken skal brukast til, står ope.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/GPQ0GJ/datasenteret-paa-haabakken-tok-ei-uventa-vending",
+      "publisert": "2026-12-21",
+      "utgave": "2026-12-22",
+      "lagt_til": "2026-12-22T05:46:02Z",
+      "tema": [
+        "Næringsliv og industri",
+        "Energi og kraft",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Lærdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 1,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Porten: utvalet sa nei (3. desember)",
+          "url": "https://www.porten.no/nyheiter/n/ezKkLy/seier-nei-til-datasenter"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/ae4aa03c-f11f-3096-98aa-18528a63bad2?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten"
+    },
+    {
+      "id": "2026-12-22-stostad-ny-landbruksminister",
+      "tittel": "Rune Støstad er ny landbruks- og matminister etter Nils Kristen Sandtrøen",
+      "samandrag": "Rune Støstad (Ap) tok over som landbruks- og matminister måndag. Han har vore ordførar i Nord-Fron og leia næringskomiteen på Stortinget. Nils Kristen Sandtrøen har sjølv bede om å gå tilbake til Stortinget.",
+      "kvifor": "Statsråden styrer rammevilkåra for frukt, bær, sider og lokalmat, og har bakgrunn frå både distriktskommune og næringspolitikk.",
+      "kjelde": "Aftenposten",
+      "url": "https://www.aftenposten.no/norge/i/KLpqly/nils-kristen-sandtroeen-ferdig-i-regjeringen",
+      "publisert": "2026-12-21",
+      "utgave": "2026-12-22",
+      "lagt_til": "2026-12-22T05:46:02Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Mat, drikke og landbruk"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Porten: Anette Stegegjerdet Norberg held fram",
+          "url": "https://www.porten.no/nyheiter/n/0v403A/anette-held-fram-eit-klart-ja"
+        }
+      ],
+      "bilete": "https://premium.vgc.no/v2/images/a01dca0f-88a5-3f57-abb8-1af58edec7c4?fit=crop&format=auto&h=1366&w=2048&s=7f284a1eb6e9e79010baebc000a616f741a9c67b",
+      "bilete_kreditering": "Dan P. Neegaard / Aftenposten"
+    },
+    {
+      "id": "2026-12-22-sogn-geodata-startar",
+      "tittel": "Fem kommunar samlar kart og oppmåling i Sogn Geodata frå 1. januar",
+      "samandrag": "Luster, Lærdal, Sogndal, Vik og Årdal går saman om oppmåling, kart og GIS frå 1. januar 2027. Dei tilsette skal i hovudsak framleis sitje i kvar sin kommune. Søknader om deling og grensejustering går som før til eigen kommune, medan generelle spørsmål går til Sogn Geodata.",
+      "kvifor": "Utbyggjarar og bedrifter som treng oppmåling, får eit nytt felles kontaktpunkt frå nyttår.",
+      "kjelde": "Lærdal kommune",
+      "url": "https://laerdal.kommune.no/aktuelt/kommunar-startar-samarbeid-om-kart-oppmaling-og-gis.6192.aspx",
+      "publisert": "2026-12-21",
+      "utgave": "2026-12-22",
+      "lagt_til": "2026-12-22T05:46:02Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Sogndal kommune: gebyrforskrift på høyring",
+          "url": "https://sogndal.kommune.no/kunngjeringar/2026-12-07-hoyring-av-felles-gebyrforskrift-for-sogn-geodata"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-22-hodlekve-koketilrading-oppheva",
+      "tittel": "Slutt på å koke vatnet i Hodlekve etter over to år",
+      "samandrag": "Sogndal kommune har oppheva koketilrådinga for drikkevatnet i Hodlekve, som har vore der sidan august 2024. Vassprøvene i 2026 har vore fri for E. coli. Kommunen prøvepumpar nye grunnvassbrønnar og ventar å kunne vurdere ei langsiktig vasskjelde på nytt våren 2027.",
+      "kvifor": "Trygt drikkevatn til skisesongen er godt nytt for hytteeigarar og reiselivet, men den varige vassløysinga er framleis ikkje på plass.",
+      "kjelde": "Sogndal kommune",
+      "url": "https://www.sogndal.kommune.no/aktuelt/2026-12-21-koketilradinga-i-hodlekve-er-oppheva",
+      "publisert": "2026-12-21",
+      "utgave": "2026-12-22",
+      "lagt_til": "2026-12-22T05:46:02Z",
+      "tema": [
+        "Reiseliv",
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Sogndal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-22-sognafest-2027",
+      "tittel": "Sognafest 29. januar: sju prisar skal delast ut i Sogndal",
+      "samandrag": "Sognafest 2027 blir halden på Quality Hotel Sogndal fredag 29. januar. Sju prisar skal delast ut, mellom anna til årets helsearbeidar og årets reiselivsoppleving. Sogn Næring arrangerer kvelden på vegner av Sognaklynga, og nominasjonsfristen gjekk ut 15. desember.",
+      "kvifor": "Festen løftar fram folk og bedrifter i heile Sogn og er ein møteplass for næringslivet.",
+      "kjelde": "Sogn Næring",
+      "url": "https://www.sognnaring.no/arrangementsliste/2027129-umhm6un48qnsl5m8dibop7n6n9xwf0",
+      "publisert": null,
+      "utgave": "2026-12-22",
+      "lagt_til": "2026-12-22T05:46:02Z",
+      "tema": [
+        "Kultur og arrangement",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Sogndal",
+        "Sogn"
+      ],
+      "type": "Arrangement",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": true,
+      "frist": "2027-01-29",
+      "frist_tekst": "Sognafest 2027",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://images.squarespace-cdn.com/content/v1/611e202c3b0e7c6c9160f7bd/2857b9d7-afa0-418d-afd7-cd717893e69d/Sognafest.jpg",
+      "bilete_kreditering": "Sogn Næring"
+    },
+    {
+      "id": "2026-12-22-luster-solbakken-hafslo-plan",
+      "tittel": "Planarbeid for Solbakken på Hafslo: fleire bustader, hytter og ei næringstomt",
+      "samandrag": "Det er varsla oppstart av detaljregulering for Solbakken på Hafslo. Planen skal gi fleire bustadtomter, to nye hyttetomter og éi næringstomt, og leggje om ein bratt og svingete veg. Innspel kan sendast til 29. januar 2027.",
+      "kvifor": "Nye bustad- og næringstomter på Hafslo kan gjere det lettare å busetje seg og etablere seg i Luster.",
+      "kjelde": "Luster kommune",
+      "url": "https://www.luster.kommune.no/nyheiter/detaljreguleringsplan.13659.aspx",
+      "publisert": null,
+      "utgave": "2026-12-22",
+      "lagt_til": "2026-12-22T05:46:02Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Høyring",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-01-29",
+      "frist_tekst": "Innspelsfrist Solbakken",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://www.luster.kommune.no/handlers/bv.ashx/e1/ia1e4b217-1b21-4514-b26c-625f0d0bd6e5/w1200/h630/q3314/k94eb8c00d970/kart_sobakken.jpg",
+      "bilete_kreditering": "Luster kommune"
+    },
+    {
+      "id": "2026-12-22-villrein-nordfjella-folkemote",
+      "tittel": "Ny villrein i Nordfjella er utsett til neste vinter – digitalt folkemøte 20. januar",
+      "samandrag": "Flyttinga av villrein til Nordfjella sone 1 var planlagd i vinter, men er skoven på til neste vinter. Prosjektgruppa orienterer om arbeidet og vegen vidare på eit digitalt folkemøte onsdag 20. januar kl. 18. Det krevst påmelding.",
+      "kvifor": "Korleis villreinen kjem tilbake, kan få noko å seie for ferdsel, jakt og reiseliv i fjellområda.",
+      "kjelde": "Lærdal kommune",
+      "url": "https://laerdal.kommune.no/aktuelt/digitalt-folkemote-om-reetablering-av-villrein-20-januar.6189.aspx",
+      "publisert": "2026-12-21",
+      "utgave": "2026-12-22",
+      "lagt_til": "2026-12-22T05:46:02Z",
+      "tema": [
+        "Natur, klima og fjord"
+      ],
+      "omrade": [
+        "Lærdal",
+        "Sogn"
+      ],
+      "type": "Arrangement",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-01-20",
+      "frist_tekst": "Digitalt folkemøte om villrein",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Norsk villreinsenter",
+          "url": "https://villrein.no/folkemote-i-januar-2027/"
+        }
+      ],
+      "bilete": "https://laerdal.kommune.no/handlers/bv.ashx/e1/i56e929e3-805e-40b4-9956-af38ae73abce/w1200/h630/k93319039ac0c/villrein.jpg",
+      "bilete_kreditering": "Lærdal kommune"
+    },
+    {
+      "id": "2026-12-22-sogndal-fritidserklaering",
+      "tittel": "Sogndal sluttar seg til fritidserklæring – bedrifter blir inviterte med",
+      "samandrag": "Kommunestyret i Sogndal vedtok 17. desember å slutte seg til ei lokal fritidserklæring. Målet er at alle barn og unge skal kunne delta jamleg i minst éin organisert fritidsaktivitet. Lag, organisasjonar og næringsliv kan skrive under på nyåret.",
+      "kvifor": "Bedrifter kan bidra til eit breiare fritidstilbod, som òg er med på å gjere Sogndal attraktivt for familiar.",
+      "kjelde": "Sogndal kommune",
+      "url": "https://www.sogndal.kommune.no/aktuelt/2026-12-21-sogndal-kommune-sluttar-seg-til-lokal-fritidserklaering",
+      "publisert": "2026-12-21",
+      "utgave": "2026-12-22",
+      "lagt_til": "2026-12-22T05:46:02Z",
+      "tema": [
+        "Kultur og arrangement",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Sogndal"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://www.sogndal.kommune.no/images/200.4ecfc9cb1a273fd6a263d2b/1797854373210/lokal%20fritidserkl%C3%A6ring.jpg",
+      "bilete_kreditering": "Jarle Teo Andersen / Sogndal kommune"
+    },
+    {
       "utgave": "2026-12-21",
       "lagt_til": "2026-12-21T05:47:25Z",
       "betalingsmur": true,
@@ -805,6 +1059,10 @@
         {
           "kjelde": "Regjeringa: besøksbidrag for Longyearbyen (18. desember)",
           "url": "https://www.regjeringen.no/no/aktuelt/okt-bidrag-fra-turister-som-besoker-longyearbyen/id3197953/"
+        },
+        {
+          "kjelde": "Regjeringa: Senja får innføre overnattingsavgift (21. desember)",
+          "url": "https://www.regjeringen.no/no/aktuelt/ny-side13/id3198149/"
         }
       ],
       "bilete": null,

@@ -1164,6 +1164,35 @@
       ],
       "tal_nye": 6,
       "laga": "2026-12-21T05:47:25Z"
+    },
+    {
+      "dato": "2026-12-22",
+      "nr": 42,
+      "merknad": "",
+      "viktigast": [
+        {
+          "sak": "2026-12-22-habakken-datasenter-trekt",
+          "tekst": "Datasentersaka på Håbakken er trekt av utbyggjaren før kommunestyret fekk røyste."
+        },
+        {
+          "sak": "2026-12-22-stostad-ny-landbruksminister",
+          "tekst": "Rune Støstad er ny landbruks- og matminister – viktig for frukt, sider og lokalmat."
+        },
+        {
+          "sak": "2026-12-22-sogn-geodata-startar",
+          "tekst": "Fem kommunar startar Sogn Geodata 1. januar, med felles kart og oppmåling."
+        },
+        {
+          "sak": "2026-12-22-hodlekve-koketilrading-oppheva",
+          "tekst": "Vatnet i Hodlekve treng ikkje kokast lenger."
+        },
+        {
+          "sak": "2026-12-15-gaupnegrandane-reguleringsplan-klagefrist",
+          "tekst": "Klagefristen for reguleringsplanen for Gaupnegrandane er 9. januar."
+        }
+      ],
+      "tal_nye": 8,
+      "laga": "2026-12-22T05:46:02Z"
     }
   ]
 }
