@@ -1,6 +1,336 @@
 {
   "saker": [
     {
+      "id": "2026-12-23-sognefjorden-vernereglar-forlenga",
+      "tittel": "Dei mellombelse vernereglane for Sognefjorden er forlenga til 8. desember 2028",
+      "samandrag": "Miljødirektoratet vedtok 3. desember å forlengje verknaden av § 44 i naturmangfaldlova for Sognefjorden med to år. Så lenge verneprosessen går, kan det berre givast løyve til tiltak som ikkje påverkar verneforslaget nemneverdig. Forslaget på Stortinget om å stanse vernet er til handsaming, men endrar ikkje dette vedtaket.",
+      "kvifor": "Statsforvaltaren skriv at vanlege økonomiske interesser og næringsutvikling normalt ikkje er nok til å få unntak, så bedrifter med planar i fjorden må rekne med dette i søknadene sine.",
+      "kjelde": "Statsforvaltaren i Vestland",
+      "url": "https://www.statsforvalteren.no/nn/vestland/kommune-og-tenesteaktor/natur-og-miljovern/nyheiter/2026/12/reglane-som-sikrar-naturverdiane-i-sognefjorden-blir-forlenga/",
+      "publisert": "2026-12-22",
+      "utgave": "2026-12-23",
+      "lagt_til": "2026-12-23T05:46:27Z",
+      "tema": [
+        "Natur, klima og fjord",
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Vedtaksbrev frå Miljødirektoratet (PDF)",
+          "url": "https://www.statsforvalteren.no/contentassets/8aad39bf1c9e44f0b193cfbb1e7ba1aa/vedtaksbrev-fra-miljodirektoratet.pdf"
+        },
+        {
+          "kjelde": "Stortinget: forslag om å stanse vernet",
+          "url": "https://www.stortinget.no/no/saker-og-publikasjoner/publikasjoner/representantforslag/2026-2027/dok8-202627-074s/"
+        }
+      ],
+      "bilete": "https://www.statsforvalteren.no/contentassets/8aad39bf1c9e44f0b193cfbb1e7ba1aa/fjarlandsfjorden_foto_vegardaasen.jpg",
+      "bilete_kreditering": "Vegard Aasen / Statsforvaltaren i Vestland"
+    },
+    {
+      "id": "2026-12-23-aurland-ambulanse-lardalstunnelen",
+      "tittel": "Helse Førde vil ha bemanna ambulanse i Aurland medan Lærdalstunnelen er stengd",
+      "samandrag": "Helse Førde vil få på plass ein bemanna ambulanse i Aurland i stengingsperioden for Lærdalstunnelen. Det vil koste om lag fem millionar kroner, melder Porten. Resten av saka er bak betalingsmur.",
+      "kvifor": "Beredskapen under tunnelarbeidet er viktig for innbyggjarar, arbeidsgivarar og reiselivet i Aurland og Flåm.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/aGWee7/maa-sikra-beredskapen-vil-kosta-fem-millionar-kroner",
+      "publisert": "2026-12-22",
+      "utgave": "2026-12-23",
+      "lagt_til": "2026-12-23T05:46:27Z",
+      "tema": [
+        "Samferdsel og infrastruktur",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Aurland",
+        "Lærdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 1,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Statens vegvesen: E16 Lærdalstunnelen",
+          "url": "https://www.vegvesen.no/nn/vegprosjekt/prosjekt/e16lardalstunnelen/"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/2e572c73-a3d7-39f7-877a-430cb89fc65e?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Helse Førde / Porten"
+    },
+    {
+      "id": "2026-12-23-vik-forlik-helsesenter",
+      "tittel": "Vik kommune har inngått forlik med entreprenøren for det nye helse- og omsorgssenteret",
+      "samandrag": "Sogn Avis (berre overskrift og ingress): Vik kommune har signert forlik med entreprenøren etter ei ekstrarekning på 30 millionar kroner. Partane møttest på midten, ifølgje overskrifta. Kor mykje kommunen skal betale, går ikkje fram av den opne delen av saka.",
+      "kvifor": "Utfallet påverkar det økonomiske handlingsrommet til Vik kommune, som er ein viktig samarbeidspart for næringsutvikling.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/tok-ekstrarekning-pa-30-millionar-me-mottest-pa-midten/s/80-115-55441",
+      "publisert": "2026-12-22",
+      "utgave": "2026-12-23",
+      "lagt_til": "2026-12-23T05:46:27Z",
+      "tema": [
+        "Næringsliv og industri",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Vik"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-23-siderlauget-alkoholreglar",
+      "tittel": "Leiaren i Sogn Frukt- og Siderlaug støttar forslag om lettare reglar for å vise fram alkohol",
+      "samandrag": "Sogn Avis (berre overskrift og ingress): Strenge reglar gjer det krevjande for produsentane å vise fram det dei lagar. Endre Kleiveland støttar eit representantforslag på Stortinget. Eit forslag frå 20. oktober, Dok. 8:23 S, vil mellom anna la produsentar dele nøktern produktinformasjon i sosiale medium og utvide ordninga med gardssal.",
+      "kvifor": "Lettare reglar for marknadsføring og gardssal kan få mykje å seie for siderprodusentane, Siderlauget og planane for Sogn sider- og matfestival.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/stottar-opp-om-forslaget-kvifor-skal-me-ikkje-fa-visa-fram-det-me-driv-med/s/80-115-50487",
+      "publisert": "2026-12-22",
+      "utgave": "2026-12-23",
+      "lagt_til": "2026-12-23T05:46:27Z",
+      "tema": [
+        "Mat, drikke og landbruk",
+        "Politikk og rammevilkår",
+        "Reiseliv"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Stortinget: Dokument 8:23 S (2026–2027)",
+          "url": "https://www.stortinget.no/no/saker-og-publikasjoner/publikasjoner/representantforslag/2026-2027/dok8-202627-023s/"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-23-vestland-minstegrense-klassar",
+      "tittel": "Nye minstetal for klassar i vidaregåande: 10 søkjarar på yrkesfag og 24 på studieførebuande",
+      "samandrag": "Frå skuleåret 2027/2028 går Vestland bort frå kravet om 85 prosent fulle klassar. Yrkesfag treng minst 10 søkjarar og studieførebuande 24, eller 18 når det berre er éin parallell. Fylket kan bruke skjønn når trongen for fagfolk er stor. Elevtalet er venta å falle om lag 17 prosent til 2035.",
+      "kvifor": "Avgjer kva linjer som blir sette i gang ved skulane i Sogn, og dermed tilgangen på lærlingar og fagfolk for bedriftene.",
+      "kjelde": "Vestland fylkeskommune",
+      "url": "https://www.vestlandfylke.no/nyheitsarkiv/2026/dette-er-nytt-for-deg-som-skal-soke-vidaregaande/",
+      "publisert": "2026-12-21",
+      "utgave": "2026-12-23",
+      "lagt_til": "2026-12-23T05:46:27Z",
+      "tema": [
+        "Kompetanse og arbeidsliv",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Vestland",
+        "Sogn"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://www.vestlandfylke.no/globalassets/foto/2026---nyheitsfoto/siljes-bilder/mwanvik_vlfk_fordevgs_l1040262.jpg/LargeImage",
+      "bilete_kreditering": "Morten Wanvik / Vestland fylkeskommune"
+    },
+    {
+      "id": "2026-12-23-nettleige-industrirabatt",
+      "tittel": "Industrien får mindre rabatt på nettleiga frå 2027 – Hydro er mellom dei som fryktar kostnadene",
+      "samandrag": "Statnett vil at store straumkundar skal betale meir. Rabatten til industrien skal ned frå 50 til 45 prosent frå 2027 og til 20 prosent innan 2030, skriv E24. Norsk Industri, Hydro og Elkem vil behalde rabatten, men energiminister Terje Aasland vil ikkje endre modellen.",
+      "kvifor": "Hydro Årdal er ein stor straumkunde, og høgare nettleige råkar konkurransekrafta til hjørnesteinsbedrifta i Årdal.",
+      "kjelde": "E24",
+      "url": "https://e24.no/i/Wmq77j",
+      "publisert": "2026-12-19",
+      "utgave": "2026-12-23",
+      "lagt_til": "2026-12-23T05:46:27Z",
+      "tema": [
+        "Energi og kraft",
+        "Næringsliv og industri",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt",
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-01-01",
+      "frist_tekst": "Lågare industrirabatt",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://akamai.vgc.no/v2/images/2088dc38-30d2-3466-8204-29b5048a8d64?fit=crop&h=675&upscale=true&w=1200&s=4bba9826971befba6694da06d87b0f656f5d0410",
+      "bilete_kreditering": "Lise Åserud / NTB"
+    },
+    {
+      "id": "2026-12-23-energiledd-nettleige-tak-2027",
+      "tittel": "Nettselskapa kan bruke eit tak på 40 øre i energileddet i nettleiga ut 2027",
+      "samandrag": "Regjeringa lèt nettselskapa avgrense kraftprisen som inngår i energileddet i nettleiga til 40 øre per kWh. Endringa gjeld frå 1. januar og heile 2027, og tek over for eit unntak som går ut ved nyttår. Høyringsforslaget var 45 øre. Omtalen byggjer på utdrag, sidan sida ikkje kunne opnast direkte.",
+      "kvifor": "Departementet peikar på at tiltaket særleg kjem hushald og næringsliv i Sør-Noreg til gode.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/begrenser-energileddet-i-nettleien/id3197320/",
+      "publisert": null,
+      "utgave": "2026-12-23",
+      "lagt_til": "2026-12-23T05:46:27Z",
+      "tema": [
+        "Energi og kraft",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": "2027-01-01",
+      "frist_tekst": "Taket gjeld frå",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Energidepartementet: endringar frå 1. januar 2027",
+          "url": "https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-regler-fra-1.-januar-2027-fra-energidepartementet/id3197963/"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-23-rekneskapslova-forenkling",
+      "tittel": "Enklare rekneskapsreglar frå nyttår – dei fleste gjeld alt for rekneskapsåret 2026",
+      "samandrag": "Endringar i rekneskapslova tek til å gjelde 1. januar 2027. Overgangsreglar gjer at dei fleste forenklingane får verknad alt frå rekneskapsåret 2026. Kravet om berekraftsrapportering blir avgrensa til store føretak. Omtalen byggjer på utdrag, sidan sida ikkje kunne opnast direkte.",
+      "kvifor": "Nyttig å formidle til små og mellomstore bedrifter i Sogn før årsoppgjeret.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/forenklinger-i-regnskapsloven-trer-i-kraft-1.-januar-2027/id3197597/",
+      "publisert": "2026-12-18",
+      "utgave": "2026-12-23",
+      "lagt_til": "2026-12-23T05:46:27Z",
+      "tema": [
+        "Næringsliv og industri",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": "2027-01-01",
+      "frist_tekst": "Endringane tek til å gjelde",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Finansdepartementet: endringar frå 1. januar 2027",
+          "url": "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027-fra-finansdepartementet/id3197601/"
+        },
+        {
+          "kjelde": "Nærings- og fiskeridepartementet: endringar frå 1. januar 2027",
+          "url": "https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-regler-fra-1.-januar-2027-fra-narings-og-fiskeridepartementet/id3197271/"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-23-vy-bergensbanen-2030",
+      "tittel": "Vy får køyre Bergensbanen eitt år til, fram til desember 2030",
+      "samandrag": "Jernbanedirektoratet har forlengt avtalen med Vy for Bergensbanen med eitt år. Avtalen omfattar fjerntoga og regiontoga mellom Bergen, Voss og Myrdal. Vy tek òg mellombels over Sørlandsbanen i desember 2027. Flåmsbana er ikkje nemnd i saka.",
+      "kvifor": "Toga til Myrdal er sambandet til Flåmsbana og viktige for reiselivet i Aurland.",
+      "kjelde": "Aftenposten",
+      "url": "https://www.aftenposten.no/okonomi/i/z0rwPr/vy-faar-forlenget-avtale-om-bergensbanen-og-overtar-soerlandsbanen",
+      "publisert": "2026-12-22",
+      "utgave": "2026-12-23",
+      "lagt_til": "2026-12-23T05:46:27Z",
+      "tema": [
+        "Samferdsel og infrastruktur",
+        "Reiseliv"
+      ],
+      "omrade": [
+        "Vestland",
+        "Aurland"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://premium.vgc.no/v2/images/9950e604-b7bf-3bfe-96d3-c0a72fce1f0f?fit=crop&format=auto&h=1366&w=2048&s=1cdf7a74a44c198fbcc668a54bd585472680cd0d",
+      "bilete_kreditering": "Paul S. Amundsen / NTB"
+    },
+    {
+      "id": "2026-12-23-klima-miljopris-vestland-2027",
+      "tittel": "Nominer kandidatar til klima- og miljøprisen i Vestland – frist 28. februar",
+      "samandrag": "Vestland fylkeskommune tek imot framlegg til klima- og miljøprisen for 2027. Prisen er på 70 000 kroner og kan gå til personar, lag, organisasjonar og bedrifter i fylket som gjer ein klima- og miljøinnsats utanom det vanlege.",
+      "kvifor": "Eit høve til å løfte fram ei grøn bedrift eller eit prosjekt frå Sogn.",
+      "kjelde": "Vestland fylkeskommune",
+      "url": "https://www.vestlandfylke.no/Klima-og-natur/klimaomstilling/nominer-nokon-til-klima--og-miljoprisen-i-vestland/",
+      "publisert": null,
+      "utgave": "2026-12-23",
+      "lagt_til": "2026-12-23T05:46:27Z",
+      "tema": [
+        "Natur, klima og fjord",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Vestland"
+      ],
+      "type": "Utlysing",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-02-28",
+      "frist_tekst": "Nominasjonsfrist",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://www.vestlandfylke.no/globalassets/foto/klima-og-miljo/klimapris-til-fb.jpg/LargeImage",
+      "bilete_kreditering": "Eric Sadorge / Vestland fylkeskommune"
+    },
+    {
       "id": "2026-12-22-habakken-datasenter-trekt",
       "tittel": "Utbyggjaren har trekt datasentersaka på Håbakken i Lærdal",
       "samandrag": "Utbyggjaren har trekt saka om datasenter på Håbakken, melder Porten. Ordførar Audun Mo orienterte kort om det i kommunestyret torsdag, og det vart ikkje røysta over saka der. I utvalet skilde det éi røyst.",
@@ -30,6 +360,10 @@
         {
           "kjelde": "Porten: utvalet sa nei (3. desember)",
           "url": "https://www.porten.no/nyheiter/n/ezKkLy/seier-nei-til-datasenter"
+        },
+        {
+          "kjelde": "Sogn Avis (berre overskrift og ingress)",
+          "url": "https://www.sognavis.no/droppa-sak-om-datasenter-siste-ord-er-nok-ikkje-sagt/s/80-115-53665"
         }
       ],
       "bilete": "https://vcdn.polarismedia.no/ae4aa03c-f11f-3096-98aa-18528a63bad2?fit=crop&q=80&tight=false&w=1200&h=675",
@@ -98,6 +432,14 @@
         {
           "kjelde": "Sogndal kommune: gebyrforskrift på høyring",
           "url": "https://sogndal.kommune.no/kunngjeringar/2026-12-07-hoyring-av-felles-gebyrforskrift-for-sogn-geodata"
+        },
+        {
+          "kjelde": "Sogndal kommune",
+          "url": "https://www.sogndal.kommune.no/aktuelt/2026-12-22-sogndal-kommune-inngar-vertskommunesamarbeid-fra-01.01.2027"
+        },
+        {
+          "kjelde": "Vik kommune",
+          "url": "https://www.vik.kommune.no/aktuelt/sogn-geodata.6938.aspx"
         }
       ],
       "bilete": null,
@@ -128,7 +470,12 @@
       "frist": null,
       "frist_tekst": null,
       "fra_tips": false,
-      "relaterte": [],
+      "relaterte": [
+        {
+          "kjelde": "Sogn Avis",
+          "url": "https://www.sognavis.no/opphevar-koketilradinga-i-hodlekve/s/80-115-56092"
+        }
+      ],
       "bilete": null,
       "bilete_kreditering": null
     },
@@ -416,7 +763,12 @@
       "frist": null,
       "frist_tekst": null,
       "fra_tips": false,
-      "relaterte": [],
+      "relaterte": [
+        {
+          "kjelde": "Porten: Ivar Kvalen om Vedum sin avgang",
+          "url": "https://www.porten.no/nyheiter/n/7P5Qa8/ivar-fekk-ein-uventa-telefon-ein-spesiell-fredagskveld"
+        }
+      ],
       "bilete": "https://vcdn.polarismedia.no/65f8e18f-c486-3a18-b0e8-2be4bb3b13bc?fit=crop&q=80&tight=false&w=1200&h=675",
       "bilete_kreditering": "Inger Helgestad / Porten",
       "publisert": null,

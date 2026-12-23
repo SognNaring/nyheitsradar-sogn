@@ -1193,6 +1193,35 @@
       ],
       "tal_nye": 8,
       "laga": "2026-12-22T05:46:02Z"
+    },
+    {
+      "dato": "2026-12-23",
+      "nr": 43,
+      "merknad": "",
+      "viktigast": [
+        {
+          "sak": "2026-12-23-sognefjorden-vernereglar-forlenga",
+          "tekst": "Dei mellombelse vernereglane for Sognefjorden gjeld i to år til og avgrensar nye tiltak i fjorden."
+        },
+        {
+          "sak": "2026-12-23-aurland-ambulanse-lardalstunnelen",
+          "tekst": "Helse Førde vil bruke om lag fem millionar på ambulanse i Aurland medan Lærdalstunnelen er stengd."
+        },
+        {
+          "sak": "2026-12-23-siderlauget-alkoholreglar",
+          "tekst": "Siderlauget støttar forslag om lettare reglar for å vise fram eigne produkt."
+        },
+        {
+          "sak": "2026-12-23-vestland-minstegrense-klassar",
+          "tekst": "Nye minstetal for klassar i vidaregåande kan avgjere kva yrkesfag Sogn får behalde."
+        },
+        {
+          "sak": "2026-12-15-gaupnegrandane-reguleringsplan-klagefrist",
+          "tekst": "Klagefristen for reguleringsplanen for Gaupnegrandane er 9. januar."
+        }
+      ],
+      "tal_nye": 10,
+      "laga": "2026-12-23T05:46:27Z"
     }
   ]
 }
