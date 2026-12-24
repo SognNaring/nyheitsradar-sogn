@@ -1,6 +1,309 @@
 {
   "saker": [
     {
+      "id": "2026-12-24-altinn-roller-fasa-ut",
+      "tittel": "Gamle Altinn-roller sluttar å verke ved nyttår – verksemder må gi nye fullmakter",
+      "samandrag": "Dei gamle rollene i Altinn blir fasa ut for godt ved utgangen av 2026. Frå 1. januar 2027 må den som brukar skjema på vegner av ei verksemd, ha fått ein tilgangspakke eller tilgang til ei enkeltteneste. Det er verksemda sjølv som gir fullmakta. Meldinga er frå 4. desember, men fristen er no.",
+      "kvifor": "Bedrifter, lag og gründerar som ikkje har ordna nye fullmakter, risikerer at tilsette ikkje får sendt inn skjema etter nyttår.",
+      "kjelde": "Statsforvaltaren i Vestland",
+      "url": "https://www.statsforvalteren.no/nn/vestland/nyheiter/2026/12/brukar-du-altinn-skjema-pa-vegner-av-ei-verksemd/",
+      "publisert": "2026-12-04",
+      "utgave": "2026-12-24",
+      "lagt_til": "2026-12-24T05:46:52Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Vestland",
+        "Nasjonalt"
+      ],
+      "type": "Nyheit",
+      "prioritet": 1,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2026-12-31",
+      "frist_tekst": "Gamle Altinn-roller sluttar å verke",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-24-vik-sogn-utvikling-arbeidsplassar",
+      "tittel": "Ordføraren i Vik ventar færre arbeidsplassar enn det Sogn Utvikling reknar med",
+      "samandrag": "Sogn Avis (berre overskrift og ingress): Sogn Utvikling meiner prosjektet kan gi meir enn 200 arbeidsplassar. Ordføraren trur ikkje på anslaget, men seier seg nøgd med om lag ein firedel.",
+      "kvifor": "Talet på arbeidsplassar er eit nøkkelspørsmål når kommunane skal vurdere store, kraftkrevjande etableringar.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/trur-ikkje-pa-utviklar-sine-anslag-klarar-me-femti-nye-arbeidsplassar-er-det-nok/s/80-115-54607",
+      "publisert": "2026-12-23",
+      "utgave": "2026-12-24",
+      "lagt_til": "2026-12-24T05:46:52Z",
+      "tema": [
+        "Næringsliv og industri",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Vik"
+      ],
+      "type": "Nyheit",
+      "prioritet": 1,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-24-karrierekveld-sogndal",
+      "tittel": "Karrierekveld i Sogndal: mange kom for å bli betre kjende med lokale bedrifter",
+      "samandrag": "Sogn Avis (berre overskrift og ingress): Mange møtte opp på karrierekvelden i Sogndal for å bli kjende med bedriftene i området. Planane om cruisekai blir trekte fram som noko som kan gjere det mindre freistande å flytte heim.",
+      "kvifor": "Saka viser både interessa for jobb i regionen og at arealval som cruisekai kan påverke kor attraktiv bygda er for tilflyttarar.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/lagterskel-karrierekveld-det-er-kjekt-a-komma-her-a-sja-kven-som-gjer-kva/s/80-115-55921",
+      "publisert": "2026-12-23",
+      "utgave": "2026-12-24",
+      "lagt_til": "2026-12-24T05:46:52Z",
+      "tema": [
+        "Kompetanse og arbeidsliv",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Sogndal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-24-norgespris-2027",
+      "tittel": "Norgespris for 2027 er sett til 56,25 øre – må tingast på nytt frå 5. januar",
+      "samandrag": "Norgesprisen blir 56,25 øre per kWh inkludert moms i 2027. Avtalar frå 2026 held ikkje fram av seg sjølv. Tinginga opnar 5. januar kl. 09 hos Elhub, og dei som tingar innan 20. januar, får prisen frå 1. januar. Seinare tingingar gjeld frå 1. februar.",
+      "kvifor": "Straumkostnaden verkar inn på privatøkonomien til folk i Sogn, og det er lett å gløyme at avtalen må fornyast.",
+      "kjelde": "Bergens Tidende",
+      "url": "https://www.bt.no/innenriks/i/vkOdOX/norgespris-paa-stroem-for-neste-aar-er-fastsatt",
+      "publisert": "2026-12-22",
+      "utgave": "2026-12-24",
+      "lagt_til": "2026-12-24T05:46:52Z",
+      "tema": [
+        "Energi og kraft",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-01-20",
+      "frist_tekst": "Ting Norgespris for heile januar",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Sogn Avis",
+          "url": "https://www.sognavis.no/noregspris-pa-straum-for-neste-ar-er-fastsett/s/80-115-56786"
+        }
+      ],
+      "bilete": "https://akamai.vgc.no/v2/images/44d5069e-44b7-3e2a-b347-4aa64f14565d?format=auto&w=480&s=d31a5b4892a27b9014b7209eb137f396a2383b7b",
+      "bilete_kreditering": "Ole Berg-Rusten / NTB"
+    },
+    {
+      "id": "2026-12-24-fv55-jutulsholet-myrane",
+      "tittel": "Vegarbeid på fv. 55 i Luster ut januar – stengingar på inntil 20 minutt",
+      "samandrag": "Fylkeskommunen betrar sikt og kurvatur i to svingar ved Jutulsholet og Myrane. Arbeidet går frå 23. desember til slutten av januar 2027. Vegen kan bli stengd i inntil 20 minutt om gongen, mest ved sprenging og når masse blir køyrd ut.",
+      "kvifor": "Bedrifter med varetransport og pendlarar på fv. 55 bør rekne med litt ekstra køyretid i januar.",
+      "kjelde": "Luster kommune",
+      "url": "https://www.luster.kommune.no/nyheiter/fv-55-jutulsholet-og-myrane.13654.aspx",
+      "publisert": null,
+      "utgave": "2026-12-24",
+      "lagt_til": "2026-12-24T05:46:52Z",
+      "tema": [
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-24-norafjordvegen-opna",
+      "tittel": "Norafjordvegen i Sogndal er open att etter to skred i haust",
+      "samandrag": "Sogndal kommune har opna den kommunale vegen for trafikk. Sikringa er ferdig i det eine skredløpet og nær ferdig i det andre. Kommunen åtvarar om at strekninga framleis er utsett for skred og steinsprang, og vil vurdere fleire tiltak.",
+      "kvifor": "Ein open veg gjer kvardagen lettare for dei som bur og driv verksemd langs fjorden, men risikoen er ikkje borte.",
+      "kjelde": "Sogndal kommune",
+      "url": "https://www.sogndal.kommune.no/aktuelt/2026-12-22-oppdatering-om-kv9900-norafjordvegen",
+      "publisert": "2026-12-22",
+      "utgave": "2026-12-24",
+      "lagt_til": "2026-12-24T05:46:52Z",
+      "tema": [
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Sogndal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Sogn Avis",
+          "url": "https://www.sognavis.no/har-opna-vegen/s/80-115-56101"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-24-luster-organisasjonssjef",
+      "tittel": "Luster kommune søkjer organisasjonssjef til toppleiinga – frist 24. januar",
+      "samandrag": "Organisasjonssjefen skal vere med i den øvste administrative leiinga, arbeide med leiar- og organisasjonsutvikling og styre sentrale støttefunksjonar. Kommunen ser etter folk med erfaring frå offentleg eller privat sektor.",
+      "kvifor": "Ei leiarstilling som kan trekkje kompetanse til regionen.",
+      "kjelde": "Luster kommune",
+      "url": "https://www.luster.kommune.no/nyheiter/organisasjonssjef.13661.aspx",
+      "publisert": null,
+      "utgave": "2026-12-24",
+      "lagt_til": "2026-12-24T05:46:52Z",
+      "tema": [
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Utlysing",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-01-24",
+      "frist_tekst": "Søknadsfrist organisasjonssjef Luster",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-24-luster-prisrekord-einebustad",
+      "tittel": "Prisrekord for einebustad i Luster – kjøparane er lokale",
+      "samandrag": "Sogn Avis (berre overskrift og ingress): Seljaren sette ned prisen med 100.000 kroner, men salet ser likevel ut til å bli det dyraste for ein einebustad i Luster kommune.",
+      "kvifor": "Bustadprisane seier noko om etterspurnaden og om kor lett det er for nye arbeidstakarar å etablere seg.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/denne-utsikta-sette-prisrekord-for-einebustad-i-luster-kjoparane-er-lokale/s/80-115-56290",
+      "publisert": "2026-12-24",
+      "utgave": "2026-12-24",
+      "lagt_til": "2026-12-24T05:46:52Z",
+      "tema": [
+        "Næringsliv og industri",
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-24-alkoholfri-drikke-sider",
+      "tittel": "Salet av alkoholfri drikke aukar kraftig – alkoholfri sider veks mest",
+      "samandrag": "Vinmonopolet selde over 80 prosent meir alkoholfritt i 2025 enn i 2021, og veksten held fram i år. Musserande vin sel mest, medan alkoholfri sider har vakse mest dei siste åra. Bransjen peikar på helse og betre utval som årsaker.",
+      "kvifor": "Alkoholfri sider kan vere ein marknad å sjå nærare på for siderprodusentane i Sogn.",
+      "kjelde": "NRK",
+      "url": "https://www.nrk.no/artikkel/over-80-prosent-auke-i-salet-av-alkoholfri-drikke-1536633",
+      "publisert": "2026-12-23",
+      "utgave": "2026-12-24",
+      "lagt_til": "2026-12-24T05:46:52Z",
+      "tema": [
+        "Mat, drikke og landbruk"
+      ],
+      "omrade": [
+        "Vestland",
+        "Nasjonalt"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-24-laerdalsoren-motor-hotel-nominert",
+      "tittel": "Vertskapet på Lærdalsøren Motor Hotel er nominert til Årets namn 2026",
+      "samandrag": "Porten (berre overskrift og bilettekst): Elin Partenyi og Johannes Einemo er nominerte til Årets namn 2026 og seier at dei ikkje hadde venta det. I november fortalde dei at dei vil selje hotellet og slutte etter 2027-sesongen.",
+      "kvifor": "Merksemda kan hjelpe når hotellet skal finne nye eigarar.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/6PzAJo/elin-og-johannes-om-nominasjonen-hadde-eg-ikkje-forventa",
+      "publisert": null,
+      "utgave": "2026-12-24",
+      "lagt_til": "2026-12-24T05:46:52Z",
+      "tema": [
+        "Reiseliv",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Lærdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "tittel",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Porten: vil selje hotellet",
+          "url": "https://www.porten.no/nyheiter/n/eG9ogO/elin-og-johannes-gir-seg-etter-ti-aar-vi-har-faatt-til-saa-mykje-galskap"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/6dd545ac-e0a7-3dc4-825c-bed47be04781?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten"
+    },
+    {
       "id": "2026-12-23-sognefjorden-vernereglar-forlenga",
       "tittel": "Dei mellombelse vernereglane for Sognefjorden er forlenga til 8. desember 2028",
       "samandrag": "Miljødirektoratet vedtok 3. desember å forlengje verknaden av § 44 i naturmangfaldlova for Sognefjorden med to år. Så lenge verneprosessen går, kan det berre givast løyve til tiltak som ikkje påverkar verneforslaget nemneverdig. Forslaget på Stortinget om å stanse vernet er til handsaming, men endrar ikkje dette vedtaket.",
@@ -767,6 +1070,10 @@
         {
           "kjelde": "Porten: Ivar Kvalen om Vedum sin avgang",
           "url": "https://www.porten.no/nyheiter/n/7P5Qa8/ivar-fekk-ein-uventa-telefon-ein-spesiell-fredagskveld"
+        },
+        {
+          "kjelde": "Sogn Avis: fleire peikar på Sande",
+          "url": "https://www.sognavis.no/desse-peiker-pa-sande-til-partileiinga/s/80-115-56774"
         }
       ],
       "bilete": "https://vcdn.polarismedia.no/65f8e18f-c486-3a18-b0e8-2be4bb3b13bc?fit=crop&q=80&tight=false&w=1200&h=675",

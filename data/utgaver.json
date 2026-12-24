@@ -1222,6 +1222,35 @@
       ],
       "tal_nye": 10,
       "laga": "2026-12-23T05:46:27Z"
+    },
+    {
+      "dato": "2026-12-24",
+      "nr": 44,
+      "merknad": "Julaftansutgåva. God jul!",
+      "viktigast": [
+        {
+          "sak": "2026-12-24-altinn-roller-fasa-ut",
+          "tekst": "Gamle Altinn-roller sluttar å verke ved nyttår, så verksemder må gi nye fullmakter no."
+        },
+        {
+          "sak": "2026-12-24-vik-sogn-utvikling-arbeidsplassar",
+          "tekst": "Ordføraren i Vik trur ikkje på Sogn Utvikling sitt anslag om over 200 arbeidsplassar."
+        },
+        {
+          "sak": "2026-12-24-karrierekveld-sogndal",
+          "tekst": "Mange møtte lokale bedrifter på karrierekveld i Sogndal, og cruisekaien blir ein del av flyttepraten."
+        },
+        {
+          "sak": "2026-12-24-norgespris-2027",
+          "tekst": "Norgespris for 2027 må tingast på nytt frå 5. januar."
+        },
+        {
+          "sak": "2026-12-15-gaupnegrandane-reguleringsplan-klagefrist",
+          "tekst": "Klagefristen for reguleringsplanen for Gaupnegrandane er 9. januar."
+        }
+      ],
+      "tal_nye": 10,
+      "laga": "2026-12-24T05:46:52Z"
     }
   ]
 }
