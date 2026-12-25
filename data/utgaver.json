@@ -1251,6 +1251,35 @@
       ],
       "tal_nye": 10,
       "laga": "2026-12-24T05:46:52Z"
+    },
+    {
+      "dato": "2026-12-25",
+      "nr": 45,
+      "merknad": "Kort utgåve 1. juledag, med få nye saker.",
+      "viktigast": [
+        {
+          "sak": "2026-12-25-klimakrav-offentlege-anlegg",
+          "tekst": "Frå 1. januar må offentlege anleggskontraktar ha minst 10 prosent utsleppsfri energi eller biodrivstoff."
+        },
+        {
+          "sak": "2026-12-24-altinn-roller-fasa-ut",
+          "tekst": "Gamle Altinn-roller sluttar å verke ved nyttår, så nye fullmakter må på plass denne veka eller neste."
+        },
+        {
+          "sak": "2026-12-25-borgund-chili-kjoper-barnehage",
+          "tekst": "Borgund Chili slår til på den tidlegare barnehagen i Borgund."
+        },
+        {
+          "sak": "2026-12-25-yrkesskade-utvida-omgrep",
+          "tekst": "Fleire skadar på jobb kan bli godkjende som yrkesskade frå nyttår."
+        },
+        {
+          "sak": "2026-12-15-gaupnegrandane-reguleringsplan-klagefrist",
+          "tekst": "Klagefristen for reguleringsplanen for Gaupnegrandane er 9. januar."
+        }
+      ],
+      "tal_nye": 6,
+      "laga": "2026-12-25T05:45:32Z"
     }
   ]
 }

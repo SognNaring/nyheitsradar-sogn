@@ -1,6 +1,203 @@
 {
   "saker": [
     {
+      "id": "2026-12-25-klimakrav-offentlege-anlegg",
+      "tittel": "Offentlege anleggskontraktar får krav om minst 10 prosent utsleppsfri energi eller biodrivstoff",
+      "samandrag": "Frå 1. januar 2027 skal minst 10 prosent av energien til anleggsmaskiner, lastebilar og stasjonært utstyr i offentlege byggje- og anleggskontraktar kome frå nullutsleppsløysingar eller biodrivstoff. Omtalen byggjer på utdrag, sidan sida ikkje let seg opne. Sjekk forskrifta for beløpsgrenser og unntak.",
+      "kvifor": "Entreprenørar i Sogn som leverer til kommunar, fylke og stat, må rekne med kravet i nye anbod.",
+      "kjelde": "Klima- og miljødepartementet",
+      "url": "https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-regler-fra-1.-januar-2027-fra-klima-og-miljodepartementet/id3197811/",
+      "publisert": null,
+      "utgave": "2026-12-25",
+      "lagt_til": "2026-12-25T05:45:32Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri",
+        "Natur, klima og fjord"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "betalingsmur": false,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": "2027-01-01",
+      "frist_tekst": "Klimakravet tek til å gjelde",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Regjeringa: lover og reglar frå 1. januar 2027",
+          "url": "https://www.regjeringen.no/no/dokument/lover_regler/endringer-i-lover-og-regler/endringer-i-lover-og-regler-fra-1.-januar-2027/id3195360/"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-25-borgund-chili-kjoper-barnehage",
+      "tittel": "Borgund Chili slår til på den tidlegare barnehagen i Borgund",
+      "samandrag": "Sogn Avis (berre overskrift og ingress): Karane bak Borgund Chili nytta sjansen då barnehagen i Borgund vart lagd ut for sal. Dei ser det som eit høve som kanskje ikkje kjem att på fleire tiår.",
+      "kvifor": "Ein lokal matprodusent overtek eit ledig kommunalt bygg i Lærdal, og det kan gi ny aktivitet i Borgund.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/slo-til-da-barnehagen-kom-for-sal-kanskje-20-eller-50-ar-til-neste-gong/f/80-115-54517",
+      "publisert": "2026-12-25",
+      "utgave": "2026-12-25",
+      "lagt_til": "2026-12-25T05:45:32Z",
+      "tema": [
+        "Mat, drikke og landbruk",
+        "Gründer og innovasjon"
+      ],
+      "omrade": [
+        "Lærdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Lærdal kommune: bygningen til sals",
+          "url": "https://laerdal.kommune.no/aktuelt/no-er-denne-bygningen-til-sals.6147.aspx"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-25-yrkesskade-utvida-omgrep",
+      "tittel": "Fleire skadar på jobb kan bli godkjende som yrkesskade frå nyttår",
+      "samandrag": "Omgrepet arbeidsulykke i folketrygdlova blir utvida frå 1. januar 2027. Då kan òg skadar etter påkjenningar som er vanlege i jobben, bli godkjende. Den nye lista over yrkessjukdomar er derimot forseinka. Omtalen byggjer på utdrag, sidan sida ikkje let seg opne.",
+      "kvifor": "Arbeidsgivarar bør kjenne endringa når dei melder skadar og går gjennom HMS-rutinane, særleg i industri, helse og bygg.",
+      "kjelde": "Arbeids- og inkluderingsdepartementet",
+      "url": "https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-reglar-som-trer-i-kraft-1.-januar-fra-arbeids-og-inkluderingsdepartementet/id3197444/",
+      "publisert": null,
+      "utgave": "2026-12-25",
+      "lagt_til": "2026-12-25T05:45:32Z",
+      "tema": [
+        "Kompetanse og arbeidsliv",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": "2027-01-01",
+      "frist_tekst": "Utvida arbeidsulykkeomgrep gjeld frå",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Regjeringa: ny yrkessjukdomsliste blir forseinka",
+          "url": "https://www.regjeringen.no/no/aktuelt/ny-yrkessjukdomsliste-blir-forsenka/id3195111/"
+        },
+        {
+          "kjelde": "Regjeringa: lover og reglar frå 1. januar 2027",
+          "url": "https://www.regjeringen.no/no/dokument/lover_regler/endringer-i-lover-og-regler/endringer-i-lover-og-regler-fra-1.-januar-2027/id3195360/"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-25-sogndal-idrettshall-halv-million",
+      "tittel": "Halv million kroner til hallprosjektet i Sogndal – byggjestart tidlegast i 2029",
+      "samandrag": "Sogn Avis (berre overskrift, ingress og bilettekst): Sogndal idrettslag er glade for ein halv million frå politikarane til hallprosjektet. I teorien kan bygginga starte i 2029, men avisa minner om at tidlegare erfaringar tilseier varsemd. Fleire tomter nær Kvåle skule er nemnde.",
+      "kvifor": "Ein ny hall kan styrkje tilbodet til innbyggjarar og tilflyttarar og bli eit større byggjeoppdrag.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/takkar-politikarane-for-halv-hallmillion-det-finst-ikkje-ord/s/80-115-55570",
+      "publisert": "2026-12-25",
+      "utgave": "2026-12-25",
+      "lagt_til": "2026-12-25T05:45:32Z",
+      "tema": [
+        "Kultur og arrangement",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Sogndal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-25-ardal-habilitet-eigedomsskatt",
+      "tittel": "Seks måtte ut då kommunestyret i Årdal handsama fritak for eigedomsskatt",
+      "samandrag": "Sogn Avis (berre overskrift, ingress og bilettekst): Seks måtte gå frå bordet i ei sak om fritak for eigedomsskatt i Årdal. Fire representantar frå Ap var mellom dei som bad kommunestyret vurdere habiliteten sin.",
+      "kvifor": "Fritak for eigedomsskatt verkar inn på både kommuneøkonomien og kostnadene for dei som søkjer om fritak.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/seks-matte-ga-fra-bordet-tek-det-pa-alvor/s/80-115-56720",
+      "publisert": "2026-12-24",
+      "utgave": "2026-12-25",
+      "lagt_til": "2026-12-25T05:45:32Z",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-25-kaupanger-vasslekkasje-reparert",
+      "tittel": "Stor vasslekkasje på Kaupanger vart reparert julaftan",
+      "samandrag": "Ein stor lekkasje ved Kaupanger skule tok vatnet frå hushald nedanfor skulen og i Amlabuka julaftan. Kommunen kalla ut alt tilgjengeleg mannskap og sette ut naudvatn ved kaien. Klokka 17 var lekkasjen reparert, og alle hadde fått vatnet tilbake.",
+      "kvifor": "Verksemder på Kaupanger kan òg ha merka lågt trykk, og hendinga viser kor sårbart vassnettet er.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/stor-vasslekkasje-pa-kaupanger/s/80-115-57023",
+      "publisert": "2026-12-24",
+      "utgave": "2026-12-25",
+      "lagt_til": "2026-12-25T05:45:32Z",
+      "tema": [
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Sogndal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Porten",
+          "url": "https://www.porten.no/nyheiter/n/9BEdVM/fleire-utan-vatn-julaftan"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
       "id": "2026-12-24-altinn-roller-fasa-ut",
       "tittel": "Gamle Altinn-roller sluttar å verke ved nyttår – verksemder må gi nye fullmakter",
       "samandrag": "Dei gamle rollene i Altinn blir fasa ut for godt ved utgangen av 2026. Frå 1. januar 2027 må den som brukar skjema på vegner av ei verksemd, ha fått ein tilgangspakke eller tilgang til ei enkeltteneste. Det er verksemda sjølv som gir fullmakta. Meldinga er frå 4. desember, men fristen er no.",
