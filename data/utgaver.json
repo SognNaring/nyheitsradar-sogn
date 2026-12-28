@@ -1280,6 +1280,35 @@
       ],
       "tal_nye": 6,
       "laga": "2026-12-25T05:45:32Z"
+    },
+    {
+      "dato": "2026-12-28",
+      "nr": 46,
+      "merknad": "Måndagsutgåva dekkjer julehelga.",
+      "viktigast": [
+        {
+          "sak": "2026-12-28-skattefunn-strengare-reglar",
+          "tekst": "Skattefunn dekkjer frå nyttår berre kostnader etter godkjenning. Innspelsfristen for vidare endringar er 8. januar."
+        },
+        {
+          "sak": "2026-12-28-ordforarar-vern-sognefjorden",
+          "tekst": "Ordførarar langs fjorden er i utgangspunktet usamde med eigne parti om vernet av Sognefjorden."
+        },
+        {
+          "sak": "2026-12-28-lardalstunnelen-minister-beredskap",
+          "tekst": "Samferdsleministeren har svara om kostnadene til beredskap når Lærdalstunnelen er stengd."
+        },
+        {
+          "sak": "2026-12-24-altinn-roller-fasa-ut",
+          "tekst": "Gamle Altinn-roller sluttar å verke ved nyttår, så nye fullmakter må på plass denne veka."
+        },
+        {
+          "sak": "2026-12-07-cruiseavgift-50-kroner-vedteken",
+          "tekst": "Kommunar som vil ta cruiseavgift i 2027, må sende plan til departementet innan 31. januar."
+        }
+      ],
+      "tal_nye": 8,
+      "laga": "2026-12-28T05:47:58Z"
     }
   ]
 }

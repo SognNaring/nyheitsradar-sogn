@@ -1,6 +1,277 @@
 {
   "saker": [
     {
+      "id": "2026-12-28-skattefunn-strengare-reglar",
+      "tittel": "Skattefunn blir strengare frå nyttår: berre kostnader etter godkjenning tel med",
+      "samandrag": "Frå 2027 gir Skattefunn berre frådrag for kostnader som kjem etter at Forskingsrådet har godkjent prosjektet. Ramma på 25 millionar kroner skal gjelde samla for heile konsernet, med overgangsreglar for prosjekt godkjende før nyttår. Regjeringa tek i tillegg imot innspel til vidare endringar fram til 8. januar. Omtalen byggjer på utdrag, sidan sida ikkje let seg opne.",
+      "kvifor": "Gründerar og bedrifter i Sogn må ha godkjenninga på plass før dei tek på seg utviklingskostnader dei vil ha støtte til.",
+      "kjelde": "Finansdepartementet",
+      "url": "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027-fra-finansdepartementet/id3197601/",
+      "publisert": null,
+      "utgave": "2026-12-28",
+      "lagt_til": "2026-12-28T05:47:58Z",
+      "tema": [
+        "Gründer og innovasjon",
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "betalingsmur": false,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": "2027-01-08",
+      "frist_tekst": "Innspelsfrist Skattefunn",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Regjeringa: innspel om endringar i Skattefunn",
+          "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-onsker-innspill-om-endringer-i-skattefunn/id3191050/"
+        },
+        {
+          "kjelde": "Forskingsrådet: forslaga til endringar",
+          "url": "https://www.forskningsradet.no/nyheter/2026/skattefunn-endringer-foreslatt-2027/"
+        },
+        {
+          "kjelde": "Stortinget: ber om forenkling av ordninga",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Vedtak/Vedtak/Sak/?p=200435"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-28-ordforarar-vern-sognefjorden",
+      "tittel": "Ordførarar er i utgangspunktet usamde med eigne parti om vernet av Sognefjorden",
+      "samandrag": "Porten har snakka med fleire ordførarar etter at eit fleirtal på Stortinget vil stanse vernet av Sognefjorden. Ifølgje ingressen er alle ordførarane lokalt i utgangspunktet usamde med partia sine. Resten av saka er bak betalingsmur.",
+      "kvifor": "Lokalpolitikarane sitt syn kan få noko å seie når Stortinget skal avgjere rammene for næring i og ved fjorden.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/0v4Gz0/fleirtal-for-aa-stoppa-vernet-dette-seier-dei-lokalt",
+      "publisert": "2026-12-27",
+      "utgave": "2026-12-28",
+      "lagt_til": "2026-12-28T05:47:58Z",
+      "tema": [
+        "Natur, klima og fjord",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 1,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Stortinget: forslag om å stanse vernet",
+          "url": "https://www.stortinget.no/no/saker-og-publikasjoner/publikasjoner/representantforslag/2026-2027/dok8-202627-074s/"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/6018b32d-b4eb-3818-881f-f8d4c055fa3f?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten"
+    },
+    {
+      "id": "2026-12-28-lardalstunnelen-minister-beredskap",
+      "tittel": "Samferdsleministeren svarar om kven som skal betale for beredskap under tunnelstenginga",
+      "samandrag": "Samferdsleministeren har svara på om naudetatane må rekne med strengare stengingar i Lærdalstunnelen, og kven som i så fall skal ta kostnaden for auka beredskap. Kva svaret går ut på, står bak betalingsmuren til Porten.",
+      "kvifor": "Svaret har mykje å seie for kommunane, helseføretaket og reiselivet i Aurland og Lærdal så lenge tunnelen er nattestengd.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/M51XmM/laerdalstunnelen-kan-staten-ta-kostnaden-for-auka-beredskap",
+      "publisert": "2026-12-25",
+      "utgave": "2026-12-28",
+      "lagt_til": "2026-12-28T05:47:58Z",
+      "tema": [
+        "Samferdsel og infrastruktur",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Lærdal",
+        "Aurland"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Porten: ambulanse i Aurland vil koste fem millionar",
+          "url": "https://www.porten.no/nyheiter/n/aGWee7/maa-sikra-beredskapen-vil-kosta-fem-millionar-kroner"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/93ff314d-a9e0-3dcf-8711-0e06dbc807d8?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Karoline Guldbæk / Porten"
+    },
+    {
+      "id": "2026-12-28-breheim-nett-nettleige-2027",
+      "tittel": "Breheim Nett held nettleiga uendra i 2027 – berre forbruksavgifta til staten går opp",
+      "samandrag": "Den einaste endringa i nettleiga hos Breheim Nett frå 2026 til 2027 er at forbruksavgifta til staten aukar frå 8,91 til 9,15 øre per kWh, medrekna meirverdiavgift. Selskapet er netteigar i Luster.",
+      "kvifor": "Bedrifter og hushald i Luster slepp prishoppet som fleire store nettselskap har varsla frå nyttår.",
+      "kjelde": "Breheim Nett",
+      "url": "https://www.breheimnett.no/nettleige2027",
+      "publisert": null,
+      "utgave": "2026-12-28",
+      "lagt_til": "2026-12-28T05:47:58Z",
+      "tema": [
+        "Energi og kraft",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Sygnir: nettleiga i Sogn og kampen for endra reglar",
+          "url": "https://sygnir.no/akktuellesaker-arkiv/kampen-for-ei-rettferdig-nettleige-ber-frukter"
+        },
+        {
+          "kjelde": "Bergens Tidende: BKK, Glitre og Elvia aukar",
+          "url": "https://www.bt.no/innenriks/i/OyQgWV/nettleien-oeker-fra-aarsskiftet"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-28-husbanken-lan-ombygging-bustader",
+      "tittel": "Husbanken får lån til ombygging av bygg til bustader – opnar for søknader 1. februar",
+      "samandrag": "Husbanken får eit nytt lån til å gjere om eksisterande bygg til bustader, og nye kriterium gjeld frå 1. januar. For oppgraderingslån held det no med tiltak for anten energi eller tilgjenge. Søknadene for 2027 opnar 1. februar, men datoen gjeld ikkje startlånsmidlar til kommunane eller lån til studentbustader.",
+      "kvifor": "Eigarar av tomme næringsbygg og utbyggjarar i Sogn kan få ein ny veg til finansiering av bustader, som er viktig for å rekruttere folk.",
+      "kjelde": "Husbanken",
+      "url": "https://kommunikasjon.ntb.no/pressemelding/19169374/nye-kriterier-for-lan-husbanken-apner-for-nye-lanesoknader-1-februar?publisherId=2823375",
+      "publisert": "2026-12-08",
+      "utgave": "2026-12-28",
+      "lagt_til": "2026-12-28T05:47:58Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Utlysing",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-02-01",
+      "frist_tekst": "Husbanken opnar for søknader",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Regjeringa: ombygging og klimavennleg bygging",
+          "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-tar-grep-for-mer-ombygging-og-klimavennlig-bygging/id3196244/"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-28-naringsloggen-to-ut-to-inn",
+      "tittel": "Næringsloggen i Porten: to selskap ute i Årdal, to flytta til Luster",
+      "samandrag": "To selskap er ute i Årdal, medan to har fått ny adresse i Luster. Det eine kjem frå Hafslo og det andre frå Ringerike, skriv Porten i ingressen. Namna på selskapa står bak betalingsmur.",
+      "kvifor": "Oversikta viser kva verksemder som kjem og går, og kven Sogn Næring kan ta kontakt med.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/dJmjoq/naeringsloggen-to-ut-i-aardal-og-to-inn-i-luster",
+      "publisert": "2026-12-27",
+      "utgave": "2026-12-28",
+      "lagt_til": "2026-12-28T05:47:58Z",
+      "tema": [
+        "Næringsliv og industri",
+        "Gründer og innovasjon"
+      ],
+      "omrade": [
+        "Årdal",
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/371936bc-f871-3320-909e-d4d8f1439021?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten"
+    },
+    {
+      "id": "2026-12-28-gamle-lardalsoyri-brannvarsling",
+      "tittel": "Branninspektør vil kople brannalarmen på Gamle Lærdalsøyri rett til 110-sentralen",
+      "samandrag": "Lærdal kommune har sett av fleire millionar kroner til å sikre dei gamle trehusa på Øyri. Branninspektør Svein Ove Åmås vil at brannalarmen skal gå direkte til 110-sentralen. Porten spør kven som har ansvaret for varslinga om natta. Resten av saka er bak betalingsmur.",
+      "kvifor": "Den verna trehusstaden er viktig for reiselivet og verksemdene på Lærdalsøyri.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/aGWk3A/om-brannen-i-laerdal-skummelt-for-aa-seie-det-mildt",
+      "publisert": "2026-12-27",
+      "utgave": "2026-12-28",
+      "lagt_til": "2026-12-28T05:47:58Z",
+      "tema": [
+        "Samferdsel og infrastruktur",
+        "Reiseliv"
+      ],
+      "omrade": [
+        "Lærdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/993a55ec-01e7-35cd-a4dc-e2685a433115?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten"
+    },
+    {
+      "id": "2026-12-28-luster-budsjett-veum-skatt",
+      "tittel": "Frp-politikar i Luster ville ha meir skatt og fekk resten med seg",
+      "samandrag": "Ernst Veum (Frp) ville ha meir skatt og fekk dei andre med på laget, skriv Porten i ei sak om budsjettet i Luster kommunestyre. Kva skatt det gjeld, kjem ikkje fram i den opne delen.",
+      "kvifor": "Skattenivået i Luster påverkar innbyggjarar og kan påverke bedrifter, så vedtaket bør sjekkast i møteprotokollen.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/Ebwvr5/ernst-ville-ha-meir-skatt-utruleg-av-ein-frp-politikar",
+      "publisert": "2026-12-27",
+      "utgave": "2026-12-28",
+      "lagt_til": "2026-12-28T05:47:58Z",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/6abb9b77-7962-3731-9dd1-1e22d53cce00?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten"
+    },
+    {
       "id": "2026-12-25-klimakrav-offentlege-anlegg",
       "tittel": "Offentlege anleggskontraktar får krav om minst 10 prosent utsleppsfri energi eller biodrivstoff",
       "samandrag": "Frå 1. januar 2027 skal minst 10 prosent av energien til anleggsmaskiner, lastebilar og stasjonært utstyr i offentlege byggje- og anleggskontraktar kome frå nullutsleppsløysingar eller biodrivstoff. Omtalen byggjer på utdrag, sidan sida ikkje let seg opne. Sjekk forskrifta for beløpsgrenser og unntak.",
@@ -2080,6 +2351,10 @@
         {
           "kjelde": "Stortinget (saksside)",
           "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200579"
+        },
+        {
+          "kjelde": "Porten: dette seier ordførarane",
+          "url": "https://www.porten.no/nyheiter/n/0v4Gz0/fleirtal-for-aa-stoppa-vernet-dette-seier-dei-lokalt"
         }
       ],
       "bilete": null,
@@ -2806,8 +3081,8 @@
       "betalingsmur": false,
       "grunnlag": "ingress",
       "nemner_sn": false,
-      "frist": null,
-      "frist_tekst": "",
+      "frist": "2027-01-31",
+      "frist_tekst": "Frist for plan om cruiseavgift i 2027",
       "relaterte": [
         {
           "kjelde": "Regjeringa (forskrifta)",
@@ -3753,7 +4028,12 @@
       "frist": "2026-12-04",
       "frist_tekst": "Høyringsfrist landstraum Flåm",
       "fra_tips": false,
-      "relaterte": [],
+      "relaterte": [
+        {
+          "kjelde": "Sygnir: sjøkabelen mellom Aurland og Flåm er lagd",
+          "url": "https://sygnir.no/akktuellesaker-arkiv/landstraum-flaamport-aurlandhamnevesen"
+        }
+      ],
       "bilete": null,
       "bilete_kreditering": null
     },
