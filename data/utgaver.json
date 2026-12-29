@@ -1309,6 +1309,35 @@
       ],
       "tal_nye": 8,
       "laga": "2026-12-28T05:47:58Z"
+    },
+    {
+      "dato": "2026-12-29",
+      "nr": 47,
+      "merknad": "",
+      "viktigast": [
+        {
+          "sak": "2026-12-29-sogn-miljokraft-enova-fjernvarme",
+          "tekst": "Sogn Miljøkraft kan få inntil 18 millionar kroner frå Enova til nytt fjernvarmeanlegg i Øvre Årdal."
+        },
+        {
+          "sak": "2026-12-29-e-faktura-krav-nyttar",
+          "tekst": "Frå fredag 1. januar må bedrifter sende e-faktura til bedriftskundar som kan ta imot det."
+        },
+        {
+          "sak": "2026-12-24-altinn-roller-fasa-ut",
+          "tekst": "Gamle Altinn-roller sluttar å verke ved nyttår, så nye fullmakter må på plass innan torsdag."
+        },
+        {
+          "sak": "2026-12-29-klimakrav-materialar-nybygg",
+          "tekst": "Nye hotell, kontor og bustadblokker får grenser for klimaavtrykk frå materialar."
+        },
+        {
+          "sak": "2026-12-28-skattefunn-strengare-reglar",
+          "tekst": "Innspelsfristen for vidare endringar i Skattefunn er 8. januar."
+        }
+      ],
+      "tal_nye": 6,
+      "laga": "2026-12-29T05:46:45Z"
     }
   ]
 }

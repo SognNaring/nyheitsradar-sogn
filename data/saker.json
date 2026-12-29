@@ -1,6 +1,209 @@
 {
   "saker": [
     {
+      "id": "2026-12-29-sogn-miljokraft-enova-fjernvarme",
+      "tittel": "Sogn Miljøkraft kan få inntil 18 millionar frå Enova til fjernvarme i Øvre Årdal",
+      "samandrag": "Enova kan støtte eit nytt fjernvarmeanlegg i Øvre Årdal med inntil 18 millionar kroner. Det er Sogn Miljøkraft som står bak, eit selskap som arbeider med å utnytte spillvarme frå industrien. Resten av saka er bak betalingsmur.",
+      "kvifor": "Spillvarme frå industrien kan gi ny næringsverksemd og lågare straumbruk i Årdal, og er eit godt døme på grøn omstilling i Sogn.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/vkOo3l/dette-er-den-beste-julegaava-me-kunne-faatt",
+      "publisert": "2026-12-29",
+      "utgave": "2026-12-29",
+      "lagt_til": "2026-12-29T05:46:45Z",
+      "tema": [
+        "Energi og kraft",
+        "Næringsliv og industri",
+        "Natur, klima og fjord"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 1,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Årdal Teknologi- og Næringspark: selskapa i Energihuset",
+          "url": "https://www.ardalnaringspark.no/energihuset"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/feb6106d-4ec6-318c-be08-a2dffec5cef0?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Morten Sortland / Porten"
+    },
+    {
+      "id": "2026-12-29-e-faktura-krav-nyttar",
+      "tittel": "Krav om e-faktura mellom bedrifter frå nyttår – PDF på e-post held ikkje alltid lenger",
+      "samandrag": "Frå 1. januar 2027 må bokføringspliktige verksemder sende elektronisk faktura (EHF) til bedriftskundar som er registrerte for å ta imot det. Kan ikkje kunden ta imot, er PDF framleis lov. Verksemder med omsetning på inntil 50 000 kroner er i hovudsak unnatekne. Frå 2030 må alle kunne ta imot EHF. Omtalen byggjer på ei pressemelding frå rekneskapsleverandøren Fiken.",
+      "kvifor": "Gjeld dei fleste aksjeselskap og mange enkeltpersonføretak i Sogn, og gründerar bør sjekke fakturaprogrammet sitt denne veka.",
+      "kjelde": "NTB Kommunikasjon / Fiken",
+      "url": "https://kommunikasjon.ntb.no/pressemelding/19157914/nye-fakturakrav-fra-nyttar-sjekk-om-bedriften-allerede-er-klar",
+      "publisert": "2026-11-29",
+      "utgave": "2026-12-29",
+      "lagt_til": "2026-12-29T05:46:45Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-01-01",
+      "frist_tekst": "E-fakturakravet tek til å gjelde",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Regjeringa: nye reglar frå Nærings- og fiskeridepartementet",
+          "url": "https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-regler-fra-1.-januar-2027-fra-narings-og-fiskeridepartementet/id3197271/"
+        },
+        {
+          "kjelde": "Shifter: nye krav til e-faktura",
+          "url": "https://www.shifter.no/nyheter/nye-krav-til-e-faktura-mellom-bedrifter-fra-nyttar/486002"
+        }
+      ],
+      "bilete": "https://kommunikasjon.ntb.no/data/images/public/17853406/19157914/70ffbfcd-7b8f-4fa7-a659-f0756be50b35-w_960.jpg",
+      "bilete_kreditering": "Hinda Fahre / Fiken"
+    },
+    {
+      "id": "2026-12-29-klimakrav-materialar-nybygg",
+      "tittel": "Nye bygg får tak på klimaavtrykk frå materialar – gjeld mellom anna hotell og bustader",
+      "samandrag": "Frå 1. januar 2027 set byggteknisk forskrift grenser for klimaavtrykket frå materialar i mellom anna bustadblokker, kontor, forretningsbygg, hotell, skular og barnehagar. Grensa for hotell er 465 kilo CO₂-ekvivalentar per kvadratmeter. Søknader som kjem inn til kommunen før 1. juli 2027, kan følgje dei gamle reglane.",
+      "kvifor": "Påverkar kostnader og planlegging for utbyggjarar i Sogn, mellom anna innan reiseliv og bustad.",
+      "kjelde": "Lovdata",
+      "url": "https://lovdata.no/dokument/SF/forskrift/2026-12-15-2880",
+      "publisert": null,
+      "utgave": "2026-12-29",
+      "lagt_til": "2026-12-29T05:46:45Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Natur, klima og fjord",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-07-01",
+      "frist_tekst": "Overgangsperioden er slutt",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Regjeringa: nye reglar frå Kommunal- og distriktsdepartementet",
+          "url": "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027/id3197958/"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-29-tek17-forenkling-hoyring",
+      "tittel": "Enklare byggjereglar for ventilasjon, dagslys og dokumentasjon er på høyring til 16. mars",
+      "samandrag": "Direktoratet for byggkvalitet har sendt forslag til forenklingar i byggteknisk forskrift (TEK17) på høyring. Forslaga gjeld dokumentasjon, ventilasjon, lys og utsyn. Ventilasjonsbransjen åtvarar mot å fjerne minstekrav til friskluft. Omtalen byggjer på utdrag.",
+      "kvifor": "Lågare byggjekostnader kan gjere det lettare å få bygd bustader i Sogn, og lokale entreprenørar kan gi innspel.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/forenkler-og-moderniserer-byggereglene/id3197425/",
+      "publisert": "2026-12-16",
+      "utgave": "2026-12-29",
+      "lagt_til": "2026-12-29T05:46:45Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Høyring",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": "2027-03-16",
+      "frist_tekst": "Høyringsfrist TEK17",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Direktoratet for byggkvalitet: høyringar",
+          "url": "https://www.dibk.no/regelverk/horinger/hoyringar/horinger"
+        },
+        {
+          "kjelde": "Byggmesteren: nye krav til ventilasjon, dagslys og dokumentasjon",
+          "url": "https://byggmesteren.as/2026/12/16/foreslar-nye-krav-til-ventilasjon-dagslys-og-dokumentasjon/"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-29-hushald-trongare-okonomi-2027",
+      "tittel": "Fleire ventar trongare økonomi i 2027 – kvar tredje vil kutte i forbruket",
+      "samandrag": "Ei undersøking frå Respons Analyse for Sparebank 1 viser at 33 prosent fryktar høgare straumrekningar, mot 24 prosent i fjor. 46 prosent fryktar høgare matprisar, og éin av tre vil bruke mindre pengar. Delen som trur på betre økonomi, har falle frå 23 til 17 prosent.",
+      "kvifor": "Lågare forbruk kan merkast i handel, servering og reiseliv i Sogn.",
+      "kjelde": "Aftenposten",
+      "url": "https://www.aftenposten.no/norge/i/Oy3xbO/undersoekelse-flere-frykter-hoeyere-priser-og-oekte-renter",
+      "publisert": "2026-12-29",
+      "utgave": "2026-12-29",
+      "lagt_til": "2026-12-29T05:46:45Z",
+      "tema": [
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Statistikk",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://premium.vgc.no/v2/images/b66f4821-2739-3e58-8342-6692ae6335c0?fit=crop&format=auto&h=1365&w=2048&s=817f83960e1ab0682161ec20ae53bab728921f65",
+      "bilete_kreditering": "Gorm Kallestad / NTB"
+    },
+    {
+      "id": "2026-12-29-laerdal-internasjonal-bygdekveld",
+      "tittel": "Lærdal inviterer til internasjonal bygdekveld 16. februar og søkjer bidragsytarar",
+      "samandrag": "Lærdal kommune arrangerer internasjonal bygdekveld 16. februar, med kulturinnslag og mat frå ulike land. Kommunen treng folk som vil lage mat frå heimlandet sitt eller opptre. Programmet kjem på nettsida til kommunen i januar.",
+      "kvifor": "Slike møteplassar hjelper nye innbyggjarar og arbeidstakarar med å finne seg til rette i Sogn.",
+      "kjelde": "Lærdal kommune",
+      "url": "https://laerdal.kommune.no/aktuelt/internasjonal-bygdekveld-blir-16-februar.6205.aspx",
+      "publisert": "2026-12-28",
+      "utgave": "2026-12-29",
+      "lagt_til": "2026-12-29T05:46:45Z",
+      "tema": [
+        "Kultur og arrangement",
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Lærdal"
+      ],
+      "type": "Arrangement",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-02-16",
+      "frist_tekst": "Internasjonal bygdekveld",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://laerdal.kommune.no/handlers/bv.ashx/e1/i74f25199-fe29-4b6d-8910-167658deb8ad/w1200/h630/q1330/k86b98daabf73/internasjonal-bygdekveld-2026.JPG",
+      "bilete_kreditering": "Ole Ramshus Sælthun / Lærdal kommune"
+    },
+    {
       "id": "2026-12-28-skattefunn-strengare-reglar",
       "tittel": "Skattefunn blir strengare frå nyttår: berre kostnader etter godkjenning tel med",
       "samandrag": "Frå 2027 gir Skattefunn berre frådrag for kostnader som kjem etter at Forskingsrådet har godkjent prosjektet. Ramma på 25 millionar kroner skal gjelde samla for heile konsernet, med overgangsreglar for prosjekt godkjende før nyttår. Regjeringa tek i tillegg imot innspel til vidare endringar fram til 8. januar. Omtalen byggjer på utdrag, sidan sida ikkje let seg opne.",
@@ -1338,6 +1541,10 @@
         {
           "kjelde": "Norsk villreinsenter",
           "url": "https://villrein.no/folkemote-i-januar-2027/"
+        },
+        {
+          "kjelde": "Porten: må vente ein vinter til",
+          "url": "https://www.porten.no/nyheiter/n/QrxAXQ/maa-smoerje-seg-med-tolmod-ein-vinter-til"
         }
       ],
       "bilete": "https://laerdal.kommune.no/handlers/bv.ashx/e1/i56e929e3-805e-40b4-9956-af38ae73abce/w1200/h630/k93319039ac0c/villrein.jpg",
