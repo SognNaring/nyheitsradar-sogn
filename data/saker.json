@@ -1,6 +1,232 @@
 {
   "saker": [
     {
+      "id": "2026-12-30-startlan-arbeidskraft",
+      "tittel": "Kommunane kan bruke startlån til å skaffe og halde på arbeidskraft",
+      "samandrag": "Regjeringa gjer det tydelegare i forskrifta at startlån unntaksvis kan brukast til å rekruttere eller halde på arbeidskraft. Endringa gjeld frå 1. januar 2027. Bakgrunnen er at mange distriktskommunar treng folk, og at moglegheita har vore lite kjend og lite brukt.",
+      "kvifor": "Bustad er ofte avgjerande for rekrutteringa i Sogn, og Luster har alt auka ramma for startlån frå 2027.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/startlan-skal-gjore-det-enklere-a-fa-tak-i-arbeidskraft/id3198614/",
+      "publisert": "2026-12-29",
+      "utgave": "2026-12-30",
+      "lagt_til": "2026-12-30T05:46:14Z",
+      "tema": [
+        "Kompetanse og arbeidsliv",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "betalingsmur": false,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": "2027-01-01",
+      "frist_tekst": "Endringa tek til å gjelde",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Byggeindustrien",
+          "url": "https://www.bygg.no/endrer-forskrift-startlan-skal-gjore-det-enklere-a-fa-tak-i-arbeidskraft/2986157"
+        },
+        {
+          "kjelde": "Regjeringa: høyringsnotat om forskrifta",
+          "url": "https://www.regjeringen.no/contentassets/ba729940f3704c959a6770d3b7bba389/horingsnotat_forskrift_lan_husbanken.pdf"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-30-hydro-hoyanger-60-millionar",
+      "tittel": "Hydro investerer 60 millionar i Høyanger for å auke aluminiumsproduksjonen",
+      "samandrag": "Hydro skal modernisere anodane i Høyanger, slik at verket kan køyre med høgare straumstyrke. Kapasiteten er venta å auke med om lag 6 prosent, til rundt 71 000 tonn i året. Overgangen skal vere ferdig i 2028, og straumstyrken blir auka gradvis fram mot 2031.",
+      "kvifor": "Investeringa viser at Hydro satsar vidare på verka i Sogn, og Hydro peikar på tilgang til kraft som avgjerande for nye investeringar.",
+      "kjelde": "Hydro",
+      "url": "https://www.hydro.com/no/no/media/nyheter/2026/hydro-investerer-60-millioner-kroner-for-a-oke-aluminiumproduksjonen-i-hoyanger/",
+      "publisert": "2026-12-29",
+      "utgave": "2026-12-30",
+      "lagt_til": "2026-12-30T05:46:14Z",
+      "tema": [
+        "Næringsliv og industri",
+        "Energi og kraft"
+      ],
+      "omrade": [
+        "Sogn",
+        "Vestland"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "NRK (berre overskrift): Fryktar råvaremangel i Europa",
+          "url": "https://www.nrk.no/artikkel/fryktar-ravaremangel-i-europa-norsk-industri-gir-full-gass-1536887"
+        },
+        {
+          "kjelde": "Finansavisen",
+          "url": "https://www.finansavisen.no/industri/2026/12/29/8406766/rekordproduksjon-i-sikte-na-gir-hydro-ekstra-gass"
+        }
+      ],
+      "bilete": "https://www.hydro.com/globalassets/07-media/news/2026/12-december/hydro-hoyanger-anode.jpg",
+      "bilete_kreditering": "Jens Christian Boysen / Hydro"
+    },
+    {
+      "id": "2026-12-30-laerdal-historisk-resultat",
+      "tittel": "Lærdal kommune ligg an til eit historisk godt driftsresultat for 2026",
+      "samandrag": "Kommunedirektøren i Lærdal opplyste i kommunestyret 17. desember at netto driftsresultat blir historisk godt i år. Budsjettet for 2026 opna for å låne inntil 66 millionar kroner til investeringar, men no kan kommunen leggje bort låneplanane. Resten av saka er bak betalingsmur.",
+      "kvifor": "Betre kommuneøkonomi og mindre gjeld gir Lærdal større rom for å utvikle tilbod og leggje til rette for næringslivet.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/7P5V0o/gaar-mot-eit-historisk-godt-resultat",
+      "publisert": "2026-12-30",
+      "utgave": "2026-12-30",
+      "lagt_til": "2026-12-30T05:46:14Z",
+      "tema": [
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Lærdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/02406c71-1ab0-3fa4-a330-a12d83745251?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Ole Ramshus Sælthun / Lærdal kommune"
+    },
+    {
+      "id": "2026-12-30-skisenter-romjul-sterk-start",
+      "tittel": "Sterk romjulsstart for Hodlekve og Tyin Filefjell – Sogn Skisenter ventar på snø",
+      "samandrag": "Skianlegga i Hodlekve og på Tyin Filefjell har hatt ein god start på romjula med mange besøkjande, medan Sogn Skisenter ventar på meir snø. Resten av saka er bak betalingsmur.",
+      "kvifor": "Godt besøk i skianlegga er viktig for vinterreiselivet, handelen og overnattingsbedriftene i Sogn.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/8PBdGW/knallstart-paa-romjula-svaert-godt-noegde",
+      "publisert": "2026-12-29",
+      "utgave": "2026-12-30",
+      "lagt_til": "2026-12-30T05:46:14Z",
+      "tema": [
+        "Reiseliv",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Sogndal",
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/9cb62b59-4809-3263-bd32-696aaa5e0598?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Ole Martin Jægersborg / Porten"
+    },
+    {
+      "id": "2026-12-30-endringar-fra-nyttar-privatokonomi",
+      "tittel": "E24: Høgare straumutgifter kan ete opp skattekuttet for mange frå nyttår",
+      "samandrag": "E24 har rekna på endringane frå 1. januar. Ei løn på 600 000 kroner gir om lag 3350 kroner lågare skatt i året, men dyrare Norgespris og nettleige kan ta kuttet for eit hushald med to løner. Reknestykket brukar nettleiga til Elvia på Austlandet. Diesel blir billegare, bensin dyrare.",
+      "kvifor": "Kjøpekrafta til folk verkar inn på handel og reiseliv, men nettleiga i Sogn er ei anna enn i reknestykket.",
+      "kjelde": "E24",
+      "url": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet",
+      "publisert": "2026-12-30",
+      "utgave": "2026-12-30",
+      "lagt_til": "2026-12-30T05:46:14Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Energi og kraft"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Rapport og analyse",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-30-ssb-detaljhandel-november",
+      "tittel": "SSB: Detaljhandelen auka med 1,5 prosent i november",
+      "samandrag": "Salsvolumet i detaljhandelen steig 1,5 prosent frå oktober til november, justert for sesong. Elektronikk og andre hushaldsvarer gjekk opp 4,5 prosent og drivstoff 7,9 prosent, medan klesbutikkane fall 1,5 prosent og daglegvarer 0,2 prosent.",
+      "kvifor": "Tala gir butikkane i Sogn eit nasjonalt samanlikningsgrunnlag for eigen haust- og førjulshandel.",
+      "kjelde": "SSB",
+      "url": "https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen/artikler/detaljhandelen-opp-i-november",
+      "publisert": "2026-12-29",
+      "utgave": "2026-12-30",
+      "lagt_til": "2026-12-30T05:46:14Z",
+      "tema": [
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Statistikk",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": null,
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-30-sogn-barnevern-seks-kommunar",
+      "tittel": "Seks kommunar i Sogn får felles barnevernsteneste frå 1. januar",
+      "samandrag": "Frå 1. januar 2027 blir barnevernet i Sogndal, Aurland, Luster, Lærdal, Vik og Årdal samla i éi interkommunal teneste.",
+      "kvifor": "Samarbeidet samlar fagfolk frå alle dei seks kommunane og er nok eit døme på at kommunane i indre Sogn løyser oppgåver i lag.",
+      "kjelde": "Luster kommune",
+      "url": "https://www.luster.kommune.no/nyheiter/sogn-barnevernsteneste.13662.aspx",
+      "publisert": null,
+      "utgave": "2026-12-30",
+      "lagt_til": "2026-12-30T05:46:14Z",
+      "tema": [
+        "Kompetanse og arbeidsliv",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-01-01",
+      "frist_tekst": "Felles barnevern startar",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Sogndal kommune: det nye fagmiljøet",
+          "url": "https://www.sogndal.kommune.no/aktuelt/2026-07-08-bli-ein-del-av-det-nye-fagmiljoet-i-sogn-barnevern"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
       "id": "2026-12-29-sogn-miljokraft-enova-fjernvarme",
       "tittel": "Sogn Miljøkraft kan få inntil 18 millionar frå Enova til fjernvarme i Øvre Årdal",
       "samandrag": "Enova kan støtte eit nytt fjernvarmeanlegg i Øvre Årdal med inntil 18 millionar kroner. Det er Sogn Miljøkraft som står bak, eit selskap som arbeider med å utnytte spillvarme frå industrien. Resten av saka er bak betalingsmur.",
@@ -788,6 +1014,10 @@
         {
           "kjelde": "Sogn Avis",
           "url": "https://www.sognavis.no/noregspris-pa-straum-for-neste-ar-er-fastsett/s/80-115-56786"
+        },
+        {
+          "kjelde": "Aftenposten: så mykje dyrare blir straumen",
+          "url": "https://www.aftenposten.no/okonomi/i/7P52BB/saa-mye-dyrere-blir-stroemmen-neste-aar"
         }
       ],
       "bilete": "https://akamai.vgc.no/v2/images/44d5069e-44b7-3e2a-b347-4aa64f14565d?format=auto&w=480&s=d31a5b4892a27b9014b7209eb137f396a2383b7b",

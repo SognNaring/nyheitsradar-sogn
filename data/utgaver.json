@@ -1338,6 +1338,35 @@
       ],
       "tal_nye": 6,
       "laga": "2026-12-29T05:46:45Z"
+    },
+    {
+      "dato": "2026-12-30",
+      "nr": 48,
+      "merknad": "",
+      "viktigast": [
+        {
+          "sak": "2026-12-30-startlan-arbeidskraft",
+          "tekst": "Frå fredag 1. januar blir det tydelegare at kommunane kan bruke startlån til å skaffe arbeidskraft."
+        },
+        {
+          "sak": "2026-12-30-hydro-hoyanger-60-millionar",
+          "tekst": "Hydro investerer 60 millionar kroner i Høyanger og aukar kapasiteten med om lag 6 prosent."
+        },
+        {
+          "sak": "2026-12-30-laerdal-historisk-resultat",
+          "tekst": "Lærdal kommune ligg an til eit historisk godt resultat og kan leggje bort låneplanar."
+        },
+        {
+          "sak": "2026-12-24-altinn-roller-fasa-ut",
+          "tekst": "Siste frist i morgon: gamle Altinn-roller sluttar å verke ved nyttår."
+        },
+        {
+          "sak": "2026-12-10-laerdalstunnelen-ope-i-jula",
+          "tekst": "Lærdalstunnelen er open døgnet rundt berre fram til søndag 3. januar."
+        }
+      ],
+      "tal_nye": 7,
+      "laga": "2026-12-30T05:46:14Z"
     }
   ]
 }
