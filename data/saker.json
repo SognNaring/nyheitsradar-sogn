@@ -1,6 +1,294 @@
 {
   "saker": [
     {
+      "id": "2026-12-31-laerdal-eu-midlar-seks-kommunar",
+      "tittel": "Lærdal blir med fem andre kommunar i Sogn på jakt etter EU-midlar",
+      "samandrag": "To månader etter at ordførar Audun Mo var i Brussel, har Lærdal sagt ja til å søkje EU-midlar saman med fem andre kommunar i Sogn. Kommunedirektør Gunn Lerøy skal følgje opp samarbeidet med nabokommunane.",
+      "kvifor": "Saka går rett inn i Brussel-arbeidet og kan opne for felles søknader der òg næringslivet i Sogn er med.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/pMpGdj/meir-enn-ein-kjekk-tur-til-brussel",
+      "publisert": "2026-12-30",
+      "utgave": "2026-12-31",
+      "lagt_til": "2026-12-31T05:47:47Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Gründer og innovasjon"
+      ],
+      "omrade": [
+        "Lærdal",
+        "Sogn",
+        "Internasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 1,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Porten: ordføraren i Brussel i oktober",
+          "url": "https://www.porten.no/nyheiter/n/VgpE26/tok-turen-til-brussel-med-haap-om-paafyll-i-kommunekassa"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/bf60a451-6e41-3a5c-b2c3-45870c88679f?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten"
+    },
+    {
+      "id": "2026-12-31-jafs-sogndal-konkurs",
+      "tittel": "Jafs i Sogndal er konkurs etter sviktande omsetnad",
+      "samandrag": "Serveringsstaden Jafs i Sogndal stengde dørene tre dagar før jul, og no er selskapet konkurs. Porten skriv at omsetnaden hadde svikta over ein periode, og at staden hadde ei kort levetid.",
+      "kvifor": "Konkursen gir eit tomrom i serveringstilbodet i Sogndal og viser kor krevjande marknaden er for nye serveringsstader.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/Qrx1m8/stengde-doerene-tre-dagar-foer-jul-no-er-selskapet-konkurs",
+      "publisert": "2026-12-30",
+      "utgave": "2026-12-31",
+      "lagt_til": "2026-12-31T05:47:47Z",
+      "tema": [
+        "Næringsliv og industri",
+        "Mat, drikke og landbruk"
+      ],
+      "omrade": [
+        "Sogndal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 1,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Sogn Avis (berre overskrift)",
+          "url": "https://www.sognavis.no/jafs-i-sogndal-er-konkurs/s/80-115-57644"
+        }
+      ],
+      "bilete": "https://vcdn.polarismedia.no/a5fde9f1-80c1-3b96-9a28-e30290333b7b?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten"
+    },
+    {
+      "id": "2026-12-31-korttidsutleige-kommunar-forbod-hoyring",
+      "tittel": "Kommunar kan få avgrense korttidsutleige av bustader – høyringsfrist 15. januar",
+      "samandrag": "Regjeringa føreslår at kommunar kan be departementet om forskrift som forbyr eller avgrensar korttidsutleige i heile eller delar av kommunen. Utleige inntil 90 døgn i året i ledige periodar er unnateke. E24 skriv at målet er eit lovforslag før kommunevalet i 2027, og at lokalpolitikarar er usamde om grepet.",
+      "kvifor": "I reiselivskommunar som Aurland kan reglane påverke både overnattingstilbodet og tilgangen på bustader for tilsette.",
+      "kjelde": "E24",
+      "url": "https://e24.no/i/dJmPkB",
+      "publisert": "2026-12-27",
+      "utgave": "2026-12-31",
+      "lagt_til": "2026-12-31T05:47:47Z",
+      "tema": [
+        "Reiseliv",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Høyring",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-01-15",
+      "frist_tekst": "Høyringsfrist korttidsutleige",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Regjeringa: høyringa",
+          "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-plan-og-bygningslovgivningen-om-regulering-av-korttidsutleie/id3194550/"
+        }
+      ],
+      "bilete": "https://akamai.vgc.no/v2/images/31a8f1fe-7758-3c34-8aba-e9f4e87b357e?fit=crop&h=675&upscale=true&w=1200&s=d07a757e031fdebad9d49c87621f366b1465c127",
+      "bilete_kreditering": "Eivind H. Natvig / E24"
+    },
+    {
+      "id": "2026-12-31-konsesjonskraftpris-2027",
+      "tittel": "Prisen på konsesjonskraft går ned til 13,48 øre i 2027",
+      "samandrag": "Energidepartementet har sett konsesjonskraftprisen for 2027 til 13,48 øre per kWh, ned 1,22 øre frå 14,7 øre i 2026. Prisen gjeld kraftverk som fekk konsesjon etter 10. april 1959. For eldre konsesjonar blir prisen rekna ut frå sjølvkosten til det einskilde verket.",
+      "kvifor": "Lågare innkjøpspris kan gi kraftkommunane i Sogn betre margin når dei sel konsesjonskrafta vidare.",
+      "kjelde": "Regjeringa",
+      "url": "https://www.regjeringen.no/no/aktuelt/konsesjonskraftprisen-for-2027-er-fastsett/id3198288/",
+      "publisert": "2026-12-21",
+      "utgave": "2026-12-31",
+      "lagt_til": "2026-12-31T05:47:47Z",
+      "tema": [
+        "Energi og kraft",
+        "Politikk og rammevilkår"
+      ],
+      "omrade": [
+        "Sogn",
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": "2027-01-01",
+      "frist_tekst": "Ny konsesjonskraftpris gjeld",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-31-ferjetakstar-riksveg-2027",
+      "tittel": "Nye takstar på riksvegferjene frå nyttår – bedrifter kan få 40 prosent rabatt",
+      "samandrag": "Nytt AutoPASS-regulativ for riksvegferjer gjeld frå 1. januar 2027. Bedrifter med ferjeavtale og førehandsbetaling kan få 40 prosent rabatt, og privatkundar 50 prosent. Elektriske køyretøy over 6 meter betaler halv takst før rabatt, medan mindre elbilar betaler 70 prosent.",
+      "kvifor": "Transportørar og reiselivsbedrifter som nyttar riksvegferjene i Sogn, bør sjekke at ferjeavtalen er på plass.",
+      "kjelde": "Statens vegvesen",
+      "url": "https://www.vegvesen.no/globalassets/fag/trafikk/ferje/autopass-reg.-for-ferje-fra-01.01.2027-v2.pdf",
+      "publisert": null,
+      "utgave": "2026-12-31",
+      "lagt_til": "2026-12-31T05:47:47Z",
+      "tema": [
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Sogn",
+        "Nasjonalt"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-01-01",
+      "frist_tekst": "Nye ferjetakstar gjeld",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Statens vegvesen: prisliste 2027",
+          "url": "https://www.vegvesen.no/globalassets/fag/trafikk/ferje/pris-fullpris-autopass-reg-1.-januar-2027.pdf"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-31-flamsbrygga-hotell-sal-150-millionar",
+      "tittel": "Berre overskrift: Salet av Flåmsbrygga Hotell gav 150 millionar kroner",
+      "samandrag": "Finansavisen skriv at dei tidlegare eigarane tente 150 millionar kroner på å selje Flåmsbrygga Hotell til Brødrene Wangen. Sogn Avis har ei overskrift om eit livsverk selt for same sum, som ser ut til å gjelde same sal. Sakene er ikkje lesne.",
+      "kvifor": "Summen seier noko om verdiane i reiselivet i Flåm og interessa frå større aktørar.",
+      "kjelde": "Finansavisen",
+      "url": "https://www.finansavisen.no/reise-og-fritid/2026/12/19/8401687/aud-melas-og-evan-lewis-tjente-150-millioner-kroner-pa-salget-av-flamsbrygga-hotell-til-brodrene-wangen",
+      "publisert": "2026-12-19",
+      "utgave": "2026-12-31",
+      "lagt_til": "2026-12-31T05:47:47Z",
+      "tema": [
+        "Reiseliv",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Aurland"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": true,
+      "grunnlag": "tittel",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Sogn Avis (berre overskrift)",
+          "url": "https://www.sognavis.no/finansavisen-selde-livsverket-for-150-millionar-kroner/s/80-115-57818"
+        }
+      ],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2026-12-31-kveikja-rekorddesember",
+      "tittel": "Kveikja på Årdalstangen avsluttar desember med rekordomsetnad",
+      "samandrag": "Butikken Kveikja heldt ope ein ekstra kveld før jul, etter at julekuler for nesten 20 000 kroner ikkje var henta. Dei siste ti gjekk til folk på venteliste. Dei fire som driv butikken, tek litt fri etter ein desember med rekordomsetnad.",
+      "kvifor": "Viser at lokale produkt kan trekkje handel til bygdesentrum.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/Qrx2gq/hadde-uhenta-julekuler-for-nesten-20-000-kroner",
+      "publisert": "2026-12-31",
+      "utgave": "2026-12-31",
+      "lagt_til": "2026-12-31T05:47:47Z",
+      "tema": [
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Årdal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/d3e1d395-367b-3320-979e-2dea7df1fe86?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Mali Borkhus Nordang / Porten"
+    },
+    {
+      "id": "2026-12-31-faa-inneklemde-dagar-2027",
+      "tittel": "Få inneklemde dagar i 2027: 17. mai fell saman med pinsa",
+      "samandrag": "Porten har sett på kalenderen for 2027. 17. mai er same dag som 2. pinsedag, og julaftan er ein fredag. Det blir dermed uvanleg få inneklemde dagar.",
+      "kvifor": "Greitt å vite for bedrifter som planlegg bemanning, ferie og arrangement, og for reiselivet som lever av langhelger.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/GPQk14/ingen-bonusfridagar-i-2027",
+      "publisert": "2026-12-30",
+      "utgave": "2026-12-31",
+      "lagt_til": "2026-12-31T05:47:47Z",
+      "tema": [
+        "Kompetanse og arbeidsliv",
+        "Reiseliv"
+      ],
+      "omrade": [
+        "Sogn",
+        "Nasjonalt"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/c354159f-e8f3-3c6d-9dda-3fffb91720ab?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Lasse Styve Andersen / Porten"
+    },
+    {
+      "id": "2026-12-31-sogn-avis-folk-som-vil-heim",
+      "tittel": "Berre overskrift: Stor interesse frå folk som vil heim",
+      "samandrag": "Sogn Avis melder om stor interesse frå folk som vil heim, og at det kan ta tid før ting fell på plass. Berre overskrifta er lesen.",
+      "kvifor": "Tilflytting og rekruttering er viktig for bedriftene i Sogn.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/stor-interesse-fra-folk-som-vil-heim-det-er-ikkje-uvanleg-at-det-tek-tid-for-ting-dett-pa-plass/s/80-115-57923",
+      "publisert": null,
+      "utgave": "2026-12-31",
+      "lagt_til": "2026-12-31T05:47:47Z",
+      "tema": [
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "tittel",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
       "id": "2026-12-30-startlan-arbeidskraft",
       "tittel": "Kommunane kan bruke startlån til å skaffe og halde på arbeidskraft",
       "samandrag": "Regjeringa gjer det tydelegare i forskrifta at startlån unntaksvis kan brukast til å rekruttere eller halde på arbeidskraft. Endringa gjeld frå 1. januar 2027. Bakgrunnen er at mange distriktskommunar treng folk, og at moglegheita har vore lite kjend og lite brukt.",
@@ -160,7 +448,12 @@
       "frist": null,
       "frist_tekst": null,
       "fra_tips": false,
-      "relaterte": [],
+      "relaterte": [
+        {
+          "kjelde": "Aftenposten/NTB: så mykje dyrare blir straumen",
+          "url": "https://www.aftenposten.no/okonomi/i/7P52BB/saa-mye-dyrere-blir-stroemmen-neste-aar"
+        }
+      ],
       "bilete": null,
       "bilete_kreditering": null
     },

@@ -1367,6 +1367,35 @@
       ],
       "tal_nye": 7,
       "laga": "2026-12-30T05:46:14Z"
+    },
+    {
+      "dato": "2026-12-31",
+      "nr": 49,
+      "merknad": "Siste utgåva i 2026.",
+      "viktigast": [
+        {
+          "sak": "2026-12-31-laerdal-eu-midlar-seks-kommunar",
+          "tekst": "Lærdal har sagt ja til å jakte EU-midlar saman med fem andre kommunar i Sogn."
+        },
+        {
+          "sak": "2026-12-31-jafs-sogndal-konkurs",
+          "tekst": "Jafs i Sogndal er konkurs etter sviktande omsetnad."
+        },
+        {
+          "sak": "2026-12-24-altinn-roller-fasa-ut",
+          "tekst": "Siste dag i dag: gamle Altinn-roller sluttar å verke ved nyttår."
+        },
+        {
+          "sak": "2026-12-10-laerdalstunnelen-ope-i-jula",
+          "tekst": "Nattestenginga av Lærdalstunnelen startar att søndag 3. januar."
+        },
+        {
+          "sak": "2026-12-31-korttidsutleige-kommunar-forbod-hoyring",
+          "tekst": "Frist 15. januar for innspel om kommunar skal få avgrense korttidsutleige."
+        }
+      ],
+      "tal_nye": 9,
+      "laga": "2026-12-31T05:47:47Z"
     }
   ]
 }
