@@ -1396,6 +1396,35 @@
       ],
       "tal_nye": 9,
       "laga": "2026-12-31T05:47:47Z"
+    },
+    {
+      "dato": "2027-01-01",
+      "nr": 50,
+      "merknad": "Første utgåva i 2027.",
+      "viktigast": [
+        {
+          "sak": "2027-01-01-aurland-kommuneplan-arealdel-hoyring",
+          "tekst": "Ny arealplan i Aurland opnar for meir turisme og næring – gi innspel innan 31. januar."
+        },
+        {
+          "sak": "2026-12-10-laerdalstunnelen-ope-i-jula",
+          "tekst": "Lærdalstunnelen blir nattestengd att frå søndag 3. januar kl. 18."
+        },
+        {
+          "sak": "2027-01-01-nho-oppseiingar-hogast-sidan-2020",
+          "tekst": "Meir enn kvar femte NHO-bedrift ventar å måtte seie opp folk innan tre månader."
+        },
+        {
+          "sak": "2027-01-01-laerdal-flyttar-40-millionar",
+          "tekst": "Lærdal tek med seg prosjekt for 40,1 millionar kroner inn i 2027."
+        },
+        {
+          "sak": "2026-12-28-skattefunn-strengare-reglar",
+          "tekst": "Strengare Skattefunn-reglar gjeld frå i dag, og innspelsfristen er 8. januar."
+        }
+      ],
+      "tal_nye": 8,
+      "laga": "2027-01-01T05:46:56Z"
     }
   ]
 }

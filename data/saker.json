@@ -1,6 +1,244 @@
 {
   "saker": [
     {
+      "id": "2027-01-01-aurland-kommuneplan-arealdel-hoyring",
+      "tittel": "Aurland har ny arealplan på høyring: fleire område for turisme – frist 31. januar",
+      "samandrag": "Arealdelen for 2026–2038 aukar areala til fritid og turisme frå 107 til 274 dekar, medan reine næringsområde går ned frå 420 til 322. Låvishagen og eit område ved E16 mot Undredal er peika ut for større næring. Kommunen vil òg hindre at bustader blir kjøpte for korttidsutleige. Folkekontor på rådhuset 8., 15., 22. og 29. januar.",
+      "kvifor": "Planen avgjer kvar bedrifter og overnatting kan etablere seg i Aurland og Flåm i åra framover, og no kan næringslivet gi innspel.",
+      "kjelde": "Aurland kommune",
+      "url": "https://www.aurland.kommune.no/artikkel/hoeyring---kommuneplanen-sin-arealdel",
+      "publisert": "2026-12-14",
+      "utgave": "2027-01-01",
+      "lagt_til": "2027-01-01T05:46:56Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Reiseliv",
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Aurland"
+      ],
+      "type": "Høyring",
+      "prioritet": 1,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": "2027-01-31",
+      "frist_tekst": "Høyringsfrist arealdelen Aurland",
+      "fra_tips": false,
+      "relaterte": [
+        {
+          "kjelde": "Aurland kommune: planomtalen (PDF)",
+          "url": "https://aimblob.blob.core.windows.net/aimfiles/e4a81166-d088-4259-b595-83d263566938.pdf"
+        },
+        {
+          "kjelde": "Folkekontor om planen",
+          "url": "https://aurland.friskus.com/events/cb80f00b-32d3-4b12-8fbf-1c717b5697aa"
+        }
+      ],
+      "bilete": "https://res.cloudinary.com/ssp/image/fetch/c_fill,w_1200,ar_16:9,g_auto:subject/c_limit,w_1200/https://api.aimcms.no/proxy/ntbpreview/v2/dam/2-79d369-N3rrtrb4Yi9Fw/4KB2ER89y58?v=1776087164086",
+      "bilete_kreditering": "Ole Christian Flåm / Aurland kommune"
+    },
+    {
+      "id": "2027-01-01-laerdal-flyttar-40-millionar",
+      "tittel": "Lærdal flyttar prosjekt for 40,1 millionar kroner til 2027",
+      "samandrag": "Asfaltering, skulegarderobar og ein sykkelpark er blant prosjekta Lærdal kommune tek med seg inn i det nye budsjettåret. Av 15 millionar til rådhuset blir 14 først brukte neste år. Resten av saka er bak betalingsmur.",
+      "kvifor": "Utsette kommunale prosjekt kan gi oppdrag til lokale entreprenørar og handverkarar i 2027.",
+      "kjelde": "Porten",
+      "url": "https://www.porten.no/nyheiter/n/z0rPqq/flyttar-40-millionar-over-nyttaar-sjaa-heile-lista",
+      "publisert": "2026-12-31",
+      "utgave": "2027-01-01",
+      "lagt_til": "2027-01-01T05:46:56Z",
+      "tema": [
+        "Politikk og rammevilkår",
+        "Samferdsel og infrastruktur"
+      ],
+      "omrade": [
+        "Lærdal"
+      ],
+      "type": "Politikk og vedtak",
+      "prioritet": 2,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://vcdn.polarismedia.no/6d8cb5f9-5b30-32a8-bcb8-1fb422aba39f?fit=crop&q=80&tight=false&w=1200&h=675",
+      "bilete_kreditering": "Inger Helgestad / Porten"
+    },
+    {
+      "id": "2027-01-01-nho-oppseiingar-hogast-sidan-2020",
+      "tittel": "E24-kommentar: 22 prosent av NHO-bedriftene ventar oppseiingar innan tre månader",
+      "samandrag": "Delen er den høgaste sidan 2020, ifølgje ei medlemsundersøking NHO gjorde i midten av desember. Høg rente, høge straumkostnader og usikre rammevilkår er nemnde som årsaker. SSB ventar ei arbeidsløyse på rundt 4,5 prosent og reallønsvekst på 1 prosent i 2027.",
+      "kvifor": "Tala er nasjonale, men dei same kostnadene råkar bedrifter i Sogn og kan verke inn på investeringar og rekruttering.",
+      "kjelde": "E24",
+      "url": "https://e24.no/norsk-oekonomi/i/kM35lA/lave-forventninger",
+      "publisert": "2026-12-31",
+      "utgave": "2027-01-01",
+      "lagt_til": "2027-01-01T05:46:56Z",
+      "tema": [
+        "Næringsliv og industri",
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Debatt",
+      "prioritet": 2,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://akamai.vgc.no/v2/images/2e9308a6-6a25-3075-a5f0-cd26f55b7798?fit=crop&h=675&upscale=true&w=1200&s=5bae427369016044ccdf10e92b994c608a3f2056",
+      "bilete_kreditering": "Halvard Alvik / NTB"
+    },
+    {
+      "id": "2027-01-01-fotefar-ny-dagleg-leiar",
+      "tittel": "Fotefar i Leikanger får ny dagleg leiar frå nyttår",
+      "samandrag": "Victor Aguiar tek over ansvaret for drifta av Fotefar 1. januar, medan Yngve Sunde tek eit steg til sides. Skiftet kjem når verksemda går inn i eit jubileumsår. Resten av saka er bak betalingsmur.",
+      "kvifor": "Leiarskifte i ei lokal verksemd, og ein ny kontakt for Sogn Næring i Leikanger.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/victor-tek-taumane-i-fotefar-eg-gler-meg-til-a-setja-i-gang/s/80-115-56690",
+      "publisert": "2026-12-31",
+      "utgave": "2027-01-01",
+      "lagt_til": "2027-01-01T05:46:56Z",
+      "tema": [
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Sogndal"
+      ],
+      "type": "Nyheit",
+      "prioritet": 2,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2027-01-01-jostedalen-dataspel-brage",
+      "tittel": "18-åring frå Jostedalen tener pengar på eige spel om heimplassen",
+      "samandrag": "Brage Norberg har laga eit spel om Jostedalen med hjelp av KI, og har byrja å tene pengar på det. Resten av saka er bak betalingsmur.",
+      "kvifor": "Eit døme på ungt gründerskap i Luster som kan vere aktuelt å følgje opp i arbeidet med unge gründerar.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/brage-18-har-laga-spel-om-heimplassen-sin/s/80-115-58772",
+      "publisert": "2026-12-31",
+      "utgave": "2027-01-01",
+      "lagt_til": "2027-01-01T05:46:56Z",
+      "tema": [
+        "Gründer og innovasjon"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2027-01-01-gaupne-heimflyttar-jobb",
+      "tittel": "Kjærast og ny jobb i Gaupne fekk 28-åring til å flytte heim til Sogn",
+      "samandrag": "Emma Gabrielle Berg (28) har fått det Sogn Avis kallar draumejobben i Gaupne. Resten av saka er bak betalingsmur.",
+      "kvifor": "Historier om heimflyttarar viser kva som skal til for å rekruttere unge arbeidstakarar til Sogn.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/kjarast-og-jobb-lokka-ho-heim-til-sogn-det-kulaste-selskapet/f/80-115-56545",
+      "publisert": "2026-12-30",
+      "utgave": "2027-01-01",
+      "lagt_til": "2027-01-01T05:46:56Z",
+      "tema": [
+        "Kompetanse og arbeidsliv"
+      ],
+      "omrade": [
+        "Luster"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2027-01-01-eigedomshandel-desember-sogndal",
+      "tittel": "Bustad i Sogndal til ti millionar toppa eigedomshandelen i desember",
+      "samandrag": "Eit hus i Fjellvegen i Sogndal ligg øvst på prislista i Sogn Avis si oversikt over eigedomshandelen i Sogn i desember. Resten av saka er bak betalingsmur.",
+      "kvifor": "Bustadprisane seier noko om etterspurnaden, og om kor lett det er for nye arbeidstakarar å etablere seg.",
+      "kjelde": "Sogn Avis",
+      "url": "https://www.sognavis.no/ti-blanke-millionar-for-denne-bustaden-me-rundar-av-med-arets-siste-fra-eigedomshandelen-i-sogn/s/80-115-58775",
+      "publisert": "2027-01-01",
+      "utgave": "2027-01-01",
+      "lagt_til": "2027-01-01T05:46:56Z",
+      "tema": [
+        "Næringsliv og industri"
+      ],
+      "omrade": [
+        "Sogndal",
+        "Sogn"
+      ],
+      "type": "Nyheit",
+      "prioritet": 3,
+      "betalingsmur": true,
+      "grunnlag": "ingress",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": null,
+      "bilete_kreditering": null
+    },
+    {
+      "id": "2027-01-01-vinmonopolet-sal-ned-2026",
+      "tittel": "Vinmonopolet selde om lag 3 millionar liter mindre i 2026",
+      "samandrag": "Salet ligg an til å falle rundt 3,5 prosent, til litt under 87 millionar liter. Polet peikar på svakare kjøpekraft, helsetrendar og grensehandel, og ser at kundane gradvis byter til drikke med mindre alkohol, sukker og kaloriar.",
+      "kvifor": "Utviklinga er verd å følgje for siderprodusentane i Sogn, både for pris, utval og satsing på lettare produkt.",
+      "kjelde": "Aftenposten/NTB",
+      "url": "https://www.aftenposten.no/okonomi/i/wd8aWL/vinmonopolet-har-solgt-3-millioner-liter-mindre-i-aar-hoesten-overrasket",
+      "publisert": "2026-12-31",
+      "utgave": "2027-01-01",
+      "lagt_til": "2027-01-01T05:46:56Z",
+      "tema": [
+        "Mat, drikke og landbruk"
+      ],
+      "omrade": [
+        "Nasjonalt"
+      ],
+      "type": "Statistikk",
+      "prioritet": 3,
+      "betalingsmur": false,
+      "grunnlag": "heil sak",
+      "nemner_sn": false,
+      "frist": null,
+      "frist_tekst": "",
+      "fra_tips": false,
+      "relaterte": [],
+      "bilete": "https://premium.vgc.no/v2/images/26d62f48-774f-3ec9-bef4-ebef08338fbc?fit=crop&format=auto&h=1365&w=2048&s=7dfe01f1e55d89a7f083adb2525a72b5e87af730",
+      "bilete_kreditering": "Javad Parsa / NTB"
+    },
+    {
       "id": "2026-12-31-laerdal-eu-midlar-seks-kommunar",
       "tittel": "Lærdal blir med fem andre kommunar i Sogn på jakt etter EU-midlar",
       "samandrag": "To månader etter at ordførar Audun Mo var i Brussel, har Lærdal sagt ja til å søkje EU-midlar saman med fem andre kommunar i Sogn. Kommunedirektør Gunn Lerøy skal følgje opp samarbeidet med nabokommunane.",
@@ -452,6 +690,10 @@
         {
           "kjelde": "Aftenposten/NTB: så mykje dyrare blir straumen",
           "url": "https://www.aftenposten.no/okonomi/i/7P52BB/saa-mye-dyrere-blir-stroemmen-neste-aar"
+        },
+        {
+          "kjelde": "NRK: endringane som slår ut i lommeboka i 2027",
+          "url": "https://www.nrk.no/artikkel/desse-endringane-slar-ut-i-lommeboka-di-i-2027-1536754"
         }
       ],
       "bilete": null,
@@ -514,6 +756,10 @@
         {
           "kjelde": "Sogndal kommune: det nye fagmiljøet",
           "url": "https://www.sogndal.kommune.no/aktuelt/2026-07-08-bli-ein-del-av-det-nye-fagmiljoet-i-sogn-barnevern"
+        },
+        {
+          "kjelde": "Porten: Elin Pettersen leiar den nye tenesta",
+          "url": "https://www.porten.no/nyheiter/n/z0rny5/i-dag-er-ein-merkedag-for-elin-og-gjengen-me-er-komne-i-maal"
         }
       ],
       "bilete": null,
